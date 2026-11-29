@@ -17,7 +17,9 @@ Các thành phần chi tiết được tách nhỏ thành các module trong thư
 - price_calculator.py: Tính toán giá trung bình và phân chia vùng miền
 """
 
+import os
 import sys
+import shutil
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -57,6 +59,7 @@ from youtube_crawler import (
     fetch_all_channel_videos,
     get_transcript_via_ytdlp,
     get_video_transcript,
+    download_video_audio,
 )
 
 from ai_extractor import (
@@ -156,14 +159,22 @@ def main():
             video_url = f"https://www.youtube.com/watch?v={video_id}"
 
             if not transcript:
-                print("       -> Phụ đề text chưa sẵn sàng. Kích hoạt Gemini Multimodal phân tích trực tiếp video YouTube...")
+                print("       -> Phụ đề text chưa sẵn sàng (YouTube rate-limit). Tải luồng âm thanh nhẹ để Gemini nghe trực tiếp...")
+                audio_file = download_video_audio(video_id)
                 prompt = f"""
 KÊNH: {channel_name} (Khu vực mặc định: {default_region})
 TIÊU ĐỀ VIDEO: {title}
 NGÀY ĐĂNG: {pub_at_iso}
 Hãy nghe âm thanh và xem thông tin video để trích xuất bảng giá sầu riêng cắt xô tại vườn chuẩn xác nhất.
 """
-                extracted = call_gemini_api(prompt, video_url=video_url)
+                extracted = None
+                if audio_file and os.path.exists(audio_file):
+                    extracted = call_gemini_api(prompt, audio_path=audio_file)
+                    try:
+                        shutil.rmtree(os.path.dirname(audio_file), ignore_errors=True)
+                    except Exception:
+                        pass
+
                 if not extracted:
                     prev_retries = processed_videos.get(video_id, {}).get("transcript_retries", 0)
                     print(f"       -> Chưa thể phân tích video (Lần thử {prev_retries + 1}/5). Sẽ tự động quét lại ở phiên kế tiếp.")
@@ -179,6 +190,8 @@ Hãy nghe âm thanh và xem thông tin video để trích xuất bảng giá s�
                     consecutive_errors += 1
                     safe_sleep(2.0, 4.0, msg="chờ an toàn sau khi chưa có phụ đề")
                     continue
+                else:
+                    consecutive_errors = 0
             else:
                 consecutive_errors = 0
 

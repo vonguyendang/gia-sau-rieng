@@ -365,6 +365,32 @@ def get_transcript_via_ytdlp(video_id: str) -> str:
     return ""
 
 
+def download_video_audio(video_id: str) -> str:
+    """
+    Tải luồng âm thanh nén nhẹ (~1-2MB) bằng yt-dlp khi YouTube chặn lấy phụ đề.
+    Dùng để gửi trực tiếp cho Gemini Multimodal nghe và bóc tách giá chuẩn xác.
+    """
+    tmpdir = tempfile.mkdtemp(prefix="ytdlp_audio_")
+    try:
+        import yt_dlp
+        outtmpl = os.path.join(tmpdir, "%(id)s.%(ext)s")
+        ydl_opts = {
+            "format": "ba/b",
+            "outtmpl": outtmpl,
+            "quiet": True,
+            "no_warnings": True,
+            "max_filesize": 25 * 1024 * 1024,
+        }
+        with yt_dlp.YoutubeDL(ydl_opts) as ydl:
+            ydl.download([f"https://www.youtube.com/watch?v={video_id}"])
+        files = glob.glob(os.path.join(tmpdir, "*"))
+        if files:
+            return files[0]
+    except Exception as e:
+        print(f"        [DEBUG audio download] {type(e).__name__}: {e}")
+    return ""
+
+
 def get_video_transcript(video_id: str) -> str:
     """
     Lấy phụ đề tiếng Việt của video bằng youtube-transcript-api.

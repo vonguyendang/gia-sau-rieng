@@ -17,7 +17,7 @@ import requests
 
 # Cấu hình Gemini
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
 
 PRICE_SCHEMA = {
     "type": "OBJECT",
@@ -187,11 +187,13 @@ def normalize_bulk_prices(prices: dict) -> dict:
     return cleaned
 
 
-def call_gemini_api(prompt_text: str, video_url: str = None) -> dict:
+def call_gemini_api(prompt_text: str, video_url: str = None, audio_path: str = None) -> dict:
     """
     Gọi Gemini API với Structured Outputs (JSON Schema).
-    Hỗ trợ phân tích trực tiếp video YouTube qua video_url (Gemini Multimodal)
-    nếu không lấy được phụ đề text.
+    - Hỗ trợ phân tích phụ đề văn bản
+    - Hỗ trợ Gemini Multimodal nghe trực tiếp file âm thanh nhẹ (audio_path) qua Google File API
+      nếu không lấy được phụ đề text do YouTube rate limit
+    - Tự động xóa file trên Google Cloud sau khi phân tích
     """
     api_key = os.getenv("GEMINI_API_KEY", "").strip() or GEMINI_API_KEY
     if not api_key:
@@ -202,7 +204,7 @@ def call_gemini_api(prompt_text: str, video_url: str = None) -> dict:
     candidate_models = []
     if env_model:
         candidate_models.append(env_model)
-    candidate_models.extend(["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"])
+    candidate_models.extend(["gemini-3.5-flash", "gemini-flash-latest", "gemini-3.5-flash-lite", "gemini-3.8-flash"])
     # Loại bỏ trùng lặp giữ nguyên thứ tự
     seen = set()
     candidate_models = [m for m in candidate_models if not (m in seen or seen.add(m))]
@@ -213,9 +215,18 @@ def call_gemini_api(prompt_text: str, video_url: str = None) -> dict:
         from google.genai import types
 
         client = genai.Client(api_key=api_key)
+        uploaded_file = None
+        if audio_path and os.path.exists(audio_path):
+            try:
+                uploaded_file = client.files.upload(file=audio_path)
+            except Exception as e:
+                print(f"[WARN] Lỗi tải audio lên Gemini File API: {e}")
+
         for model in candidate_models:
             try:
-                if video_url:
+                if uploaded_file:
+                    contents = [uploaded_file, prompt_text]
+                elif video_url:
                     contents = [
                         types.Part(
                             file_data=types.FileData(
@@ -244,9 +255,21 @@ def call_gemini_api(prompt_text: str, video_url: str = None) -> dict:
                 parsed = json.loads(raw_text)
                 if isinstance(parsed, list):
                     parsed = parsed[0] if len(parsed) > 0 and isinstance(parsed[0], dict) else {}
+
+                if uploaded_file:
+                    try:
+                        client.files.delete(name=uploaded_file.name)
+                    except Exception:
+                        pass
                 return parsed
             except Exception as e:
                 print(f"[WARN] SDK model {model} lỗi ({type(e).__name__}): {e}. Đang thử tiếp...")
+
+        if uploaded_file:
+            try:
+                client.files.delete(name=uploaded_file.name)
+            except Exception:
+                pass
     except ImportError:
         pass
 
