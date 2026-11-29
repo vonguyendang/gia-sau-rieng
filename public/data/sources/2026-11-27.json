@@ -47,17 +47,19 @@
     "video_url": "https://www.youtube.com/watch?v=XMP6bcMH72M",
     "published_at": "2026-11-27T04:21:47+07:00",
     "region": "Chung",
-    "summary": "Bản tin giá sầu riêng ngày 27/11/2026 ghi nhận Black Thorn tăng mạnh, Chuồng Bò giảm nhẹ. Mức giá xô quy đổi từ giá loại B dao động từ 25.000 - 59.000 đ/kg đối với Ri6 và 71.000 - 96.000 đ/kg đối với sầu Thái tùy từng khu vực.",
+    "summary": "Giá sầu riêng ngày 27/11/2026 tại Miền Tây: Thái loại A tăng lên 116.000đ/kg, loại B 96.000đ/kg; Ri6 loại A 74.000đ/kg, loại B 59.000đ/kg. Giá xô tại vườn tính theo tỉ lệ 7:3 hoặc 8:2 tương ứng với mức giá loại B.",
     "prices": {
-      "ri6_a": 30000,
-      "ri6_b": 25000,
-      "monthong_a": 76000,
-      "monthong_b": 71000,
-      "musang_king": 110000,
+      "ri6_a": 74000,
+      "ri6_b": 59000,
+      "monthong_a": 116000,
+      "monthong_b": 96000,
+      "musang_king": 130000,
       "black_thorn": null,
       "chuong_bo": null,
       "sau_huu": null
-    }
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sầu riêng Thái loại A bật tăng mạnh 20.000đ/kg từ đáy giữa tháng do lực đẩy từ nhóm giống Đắk Lắk và nhu cầu xuất khẩu."
   },
   {
     "video_id": "ysPtk2DJUIg",

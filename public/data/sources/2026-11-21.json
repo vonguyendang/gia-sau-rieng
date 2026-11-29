@@ -107,17 +107,19 @@
     "video_url": "https://www.youtube.com/watch?v=Q60MtSPitnQ",
     "published_at": "2026-11-21T08:28:46+07:00",
     "region": "Chung",
-    "summary": "Giá sầu riêng ngày 21/11/2026 ghi nhận sầu Thái loại A chạm mốc 100.000 - 110.000 đ/kg tại Miền Tây. Giá cắt xô mua tại vườn dao động rộng từ 58.000 - 90.000 đ/kg đối với Thái và 20.000 - 52.000 đ/kg đối với Ri6 tùy vùng.",
+    "summary": "Giá sầu riêng ngày 21/11/2026 ghi nhận sầu Thái loại A dao động quanh mốc 100.000 đồng/kg tại khu vực Đông Bằng Sông Cửu Long, trong khi các giống khác duy trì ổn định.",
     "prices": {
-      "ri6_a": 25000,
-      "ri6_b": 20000,
-      "monthong_a": 63000,
-      "monthong_b": 58000,
+      "ri6_a": 52000,
+      "ri6_b": 52000,
+      "monthong_a": 70000,
+      "monthong_b": 70000,
       "musang_king": 100000,
       "black_thorn": 110000,
       "chuong_bo": 49000,
       "sau_huu": 58000
-    }
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Thị trường sầu riêng ổn định, giá các loại duy trì ở mức khá cao."
   },
   {
     "video_id": "EmWA87crYfU",

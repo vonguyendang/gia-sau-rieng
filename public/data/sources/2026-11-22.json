@@ -67,17 +67,19 @@
     "video_url": "https://www.youtube.com/watch?v=CqZ9xQMLNdk",
     "published_at": "2026-11-22T04:23:02+07:00",
     "region": "Chung",
-    "summary": "Giá sầu riêng ngày 22/11/2026 khởi sắc chủ yếu tại Miền Tây (Đồng bằng sông Cửu Long) khi giá Thái B tăng mạnh lên 90.000 đ/kg và Ri6 B đạt 52.000 đ/kg, trong khi giá sầu riêng tại Tây Nguyên phần lớn đi ngang.",
+    "summary": "Giá sầu riêng hôm nay tại miền Tây đồng loạt tăng, với sầu Thái loại B ở mức 90.000 đ/kg và Ri6 loại B ở mức 52.000 đ/kg.",
     "prices": {
-      "ri6_a": 30000,
-      "ri6_b": 25000,
-      "monthong_a": 76000,
-      "monthong_b": 71000,
+      "ri6_a": 67000,
+      "ri6_b": 52000,
+      "monthong_a": 110000,
+      "monthong_b": 90000,
       "musang_king": 100000,
       "black_thorn": null,
       "chuong_bo": null,
       "sau_huu": null
-    }
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sức mua tại miền Tây đang tập trung tăng tốt, cần theo dõi liệu Tây Nguyên có đuổi kịp nhịp tăng này không."
   },
   {
     "video_id": "dSSL5XKU7MM",

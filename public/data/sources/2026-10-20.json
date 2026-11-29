@@ -27,16 +27,18 @@
     "video_url": "https://www.youtube.com/watch?v=ekdGmoZYfY0",
     "published_at": "2026-11-22T02:18:48.231471+07:00",
     "region": "Tây Nguyên",
-    "summary": "Giá sầu riêng ngày 20/10/2026 ghi nhận Thái loại A tăng tại Đắk Lắk và Miền Tây. Theo quy tắc giá xô tại vườn (bằng giá loại B), Thái xô tại Đắk Lắk dao động từ 65.000 - 70.000 đ/kg, Ri6 xô khoảng 25.000 đ/kg và Musang King loại B đạt 56.000 đ/kg.",
+    "summary": "Giá sầu riêng Thái loại A tại Đắk Lắk lên đến 90.000 đồng/kg. Tại miền Tây, sầu riêng Thái loại A dao động từ 82.000 - 87.000 đồng/kg, Ri6 loại A từ 60.000 - 63.000 đồng/kg, xu hướng thị trường đang nhích lên.",
     "prices": {
-      "ri6_a": 25000,
-      "ri6_b": 25000,
-      "monthong_a": 70000,
-      "monthong_b": 65000,
+      "ri6_a": 63000,
+      "ri6_b": 60000,
+      "monthong_a": 87000,
+      "monthong_b": 82000,
       "musang_king": 56000,
       "black_thorn": null,
       "chuong_bo": null,
       "sau_huu": null
-    }
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Lực mua còn duy trì, giá hàng Thái nhiều khả năng giữ nhịp vài ngày tới."
   }
 ]

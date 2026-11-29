@@ -167,16 +167,18 @@
     "video_url": "https://www.youtube.com/watch?v=sf8MN-GKtHQ",
     "published_at": "2026-11-16T04:20:42+07:00",
     "region": "Tây Nguyên",
-    "summary": "Giá sầu riêng ngày 16/11/2026 đi ngang tại Tây Nguyên với Thái loại A giữ mốc 95.000 đ/kg. Giá cắt xô tại vườn ghi nhận Thái xô từ 71.000 - 76.000 đ/kg, Ri6 xô từ 20.000 - 25.000 đ/kg, Musang King B giảm mạnh.",
+    "summary": "Cập nhật giá sầu riêng cắt xô ngày 16/11: Sầu Thái miền Tây dao động 74.000-98.000 đ/kg, Ri6 từ 45.000-65.000 đ/kg tuỳ loại A/B.",
     "prices": {
-      "ri6_a": 25000,
-      "ri6_b": 20000,
-      "monthong_a": 76000,
-      "monthong_b": 71000,
-      "musang_king": 75000,
+      "ri6_a": 65000,
+      "ri6_b": 45000,
+      "monthong_a": 98000,
+      "monthong_b": 74000,
+      "musang_king": 100000,
       "black_thorn": null,
       "chuong_bo": null,
       "sau_huu": null
-    }
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Sức mua hàng Thái khá ổn định, giá các giống đặc sản và Ri6 phân hoá chiều giảm do giao dịch chậm lại."
   }
 ]

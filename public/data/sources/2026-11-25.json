@@ -127,17 +127,19 @@
     "video_url": "https://www.youtube.com/watch?v=GTOxEUM-ZZs",
     "published_at": "2026-11-25T04:21:27+07:00",
     "region": "Tây Nguyên",
-    "summary": "Giá sầu riêng ngày 25/11/2026 nhìn chung đi ngang ở hầu hết các vùng, riêng Musang King và Chuồng Bò có xu hướng giảm nhẹ.",
+    "summary": "Giá sầu riêng tại Miền Tây hôm nay nhìn chung đi ngang, Ri6 xô vườn (loại B) dao động từ 55.000 - 60.000 đ/kg, Monthong xô vườn (loại B) đạt 95.000 - 100.000 đ/kg, Musang King loại B đạt 110.000 đ/kg.",
     "prices": {
-      "ri6_a": 25000,
-      "ri6_b": 25000,
-      "monthong_a": 80000,
-      "monthong_b": 71000,
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 100000,
+      "monthong_b": 95000,
       "musang_king": 110000,
       "black_thorn": null,
       "chuong_bo": null,
       "sau_huu": null
-    }
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Giá sầu riêng Thái dự kiến tiếp tục đi ngang trong vài ngày tới, sức mua ở các nhóm giống giá cao có phần chậm lại."
   },
   {
     "video_id": "TwxRCOt2UJw",

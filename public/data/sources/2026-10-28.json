@@ -27,16 +27,18 @@
     "video_url": "https://www.youtube.com/watch?v=K3FtxGLtGkM",
     "published_at": "2026-11-17T09:31:52.988406+07:00",
     "region": "Tây Nguyên",
-    "summary": "Bản tin ngày 28/10/2026 ghi nhận giá sầu riêng Thái tại Tây Nguyên bật tăng mạnh, mức giá mua xô (tỉ lệ A/B) dao động từ 65.000 - 80.000 đ/kg. Trong khi đó, giá Ri6 xô duy trì ở mức thấp từ 20.000 - 25.000 đ/kg.",
+    "summary": "Giá sầu riêng ngày 28/10/2026 ghi nhận sầu Thái tại Tây Nguyên và các tỉnh miền Tây bật tăng mạnh, trong khi Ri6 duy trì ổn định. Sầu Thái loại B dao động từ 71k-75k, loại A từ 91k-95k.",
     "prices": {
-      "ri6_a": 25000,
+      "ri6_a": 35000,
       "ri6_b": 20000,
-      "monthong_a": 70000,
-      "monthong_b": 65000,
+      "monthong_a": 95000,
+      "monthong_b": 75000,
       "musang_king": 130000,
       "black_thorn": null,
       "chuong_bo": null,
       "sau_huu": null
-    }
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Lực mua hàng Thái đang lan rộng, giá sầu riêng có thể còn biến động mạnh trong vài ngày tới."
   }
 ]

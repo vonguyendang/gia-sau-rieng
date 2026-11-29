@@ -47,16 +47,18 @@
     "video_url": "https://www.youtube.com/watch?v=6ZuKMAbC0Jw",
     "published_at": "2026-11-16T06:28:06.510563+07:00",
     "region": "Tây Nguyên",
-    "summary": "Giá sầu riêng Thái tại Đắk Lắk giảm mạnh 17.000 đ/kg ở cả hàng loại A và loại B, trong khi các vùng khác phần lớn đi ngang.",
+    "summary": "Giá sầu riêng hôm nay có xu hướng giảm nhẹ do Thái tại Đắk Lắk tụt 17.000 đ/kg. Tại Miền Tây giá cắt xô Ri6 đạt 64.000 - 68.000 đ/kg, Monthong xô đạt 73.000 - 77.000 đ/kg.",
     "prices": {
-      "ri6_a": 25000,
-      "ri6_b": 20000,
-      "monthong_a": 75000,
-      "monthong_b": 63000,
+      "ri6_a": 68000,
+      "ri6_b": 64000,
+      "monthong_a": 77000,
+      "monthong_b": 73000,
       "musang_king": 130000,
       "black_thorn": null,
       "chuong_bo": null,
       "sau_huu": null
-    }
+    },
+    "market_sentiment": "giam",
+    "forecast_notes": "Thị trường nghiêng về phía giảm do hàng Thái Đắk Lắk giảm mạnh, cần theo dõi thêm vài phiên về nhịp thu mua của các kho vựa."
   }
 ]

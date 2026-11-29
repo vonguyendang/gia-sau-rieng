@@ -27,17 +27,19 @@
     "video_url": "https://www.youtube.com/watch?v=IihRsws0m3s",
     "published_at": "2026-11-13T04:20:33+07:00",
     "region": "Tây Nguyên & Miền Tây",
-    "summary": "Giá sầu riêng ngày 13/11/2026 có sự phân hóa mạnh. Tại miền Tây, Ri6 loại B (giá xô) dao động 45.000-50.000đ/kg, Thái loại B (giá xô) 72.000-77.000đ/kg. Tại Đắk Lắk, Ri6 loại B (giá xô) 25.000đ/kg, Thái loại B (giá xô) 73.000-74.000đ/kg. Tại Gia Lai, Ri6 loại B (giá xô) 20.000đ/kg, Thái loại B (giá xô) 71.000-75.000đ/kg. Giá xô tại vườn được xác định dựa trên mức giá loại B theo quy tắc thu mua thực tế.",
+    "summary": "Giá sầu riêng hôm nay 13/11 ghi nhận Ri6 miền Tây giảm mạnh 9.000 đồng/kg, trong khi hàng Thái giữ giá ổn định hơn.",
     "prices": {
-      "ri6_a": 25000,
-      "ri6_b": 20000,
-      "monthong_a": 75000,
-      "monthong_b": 71000,
-      "musang_king": 100000,
-      "black_thorn": 110000,
-      "chuong_bo": 45000,
-      "sau_huu": 50000
-    }
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 97000,
+      "monthong_b": 72000,
+      "musang_king": 128000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    },
+    "market_sentiment": "giam",
+    "forecast_notes": "Áp lực hàng dồn vào đi sâu và giống đặc sản, giá miền Tây có thể tiếp tục dao động."
   },
   {
     "video_id": "-fgAHGzYhzk",

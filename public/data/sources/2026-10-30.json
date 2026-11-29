@@ -7,17 +7,19 @@
     "video_url": "https://www.youtube.com/watch?v=z_bnp0uGnD0",
     "published_at": "2026-11-17T01:38:22.686025+07:00",
     "region": "Tây Nguyên",
-    "summary": "Giá sầu riêng ngày 30/10/2026 tại Tây Nguyên ghi nhận Thái loại A nhích nhẹ. Giá mua xô quy đổi theo giá loại B đạt 65.000 - 75.000 đ/kg đối với sầu Thái và 20.000 - 25.000 đ/kg đối với Ri6.",
+    "summary": "Gia sau rieng Thai loai A tai Gia Lai dat 95.000 dong/kg, tang 4.000 dong. Tai mien Tay, sau rieng Thai loai A dat 95.000 dong/kg, loai B 71.000 den 75.000 dong/kg.",
     "prices": {
-      "ri6_a": 25000,
-      "ri6_b": 20000,
-      "monthong_a": 75000,
-      "monthong_b": 65000,
-      "musang_king": 130000,
+      "ri6_a": 35000,
+      "ri6_b": 35000,
+      "monthong_a": 95000,
+      "monthong_b": 71000,
+      "musang_king": 150000,
       "black_thorn": null,
       "chuong_bo": null,
       "sau_huu": null
-    }
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Gia hang dep van giu duoc nhip trong vai ngay toi nhung hang loai B can theo doi them."
   },
   {
     "video_id": "Xd-i32Nd9sY",

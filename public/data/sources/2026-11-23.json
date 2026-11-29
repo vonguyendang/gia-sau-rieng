@@ -27,17 +27,19 @@
     "video_url": "https://www.youtube.com/watch?v=Y3xbICtmtvY",
     "published_at": "2026-11-23T04:20:34+07:00",
     "region": "Tây Nguyên",
-    "summary": "Giá sầu riêng ngày 23/11/2026 phần lớn đi ngang, hàng Thái ổn định trong khi nhóm giống đặc sản như Black Thorn và Musang King chịu áp lực giảm giá.",
+    "summary": "Black Thorn và một số giống đặc sản giảm mạnh, trong khi sầu riêng Thái và Ri6 tại Miền Tây duy trì ổn định với giá loại B lần lượt là 90k và 52k.",
     "prices": {
-      "ri6_a": 25000,
-      "ri6_b": 25000,
-      "monthong_a": 80000,
-      "monthong_b": 71000,
+      "ri6_a": 67000,
+      "ri6_b": 52000,
+      "monthong_a": 110000,
+      "monthong_b": 90000,
       "musang_king": 100000,
       "black_thorn": null,
       "chuong_bo": null,
       "sau_huu": null
-    }
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Sức mua hàng Thái khá ổn định, các nhóm giống đặc sản đang chịu áp lực điều chỉnh riêng."
   },
   {
     "video_id": "LVliOBolSIY",

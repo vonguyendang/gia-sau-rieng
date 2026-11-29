@@ -27,16 +27,18 @@
     "video_url": "https://www.youtube.com/watch?v=Sc-3u59aKa8",
     "published_at": "2026-11-20T15:27:10.939644+07:00",
     "region": "Chung",
-    "summary": "Giá sầu riêng ngày 27/10/2026 có xu hướng giảm, đặc biệt áp lực giảm mạnh ở sầu Thái loại B tại khu vực Tây Nguyên (Gia Lai giảm 14.000 đ/kg xuống còn 61.000 đ/kg). Trong khi đó, giá sầu riêng tại khu vực Miền Tây giữ mức tương đối ổn định.",
+    "summary": "Giá sầu riêng có xu hướng giảm, đặc biệt là hàng Thái tại khu vực Tây Nguyên. Tại Miền Tây, giá xô Ri6 ở mức 64.000 - 65.000 đ/kg và Monthong ở mức 67.000 - 70.000 đ/kg (tính theo giá loại B tại vườn).",
     "prices": {
-      "ri6_a": 25000,
-      "ri6_b": 20000,
-      "monthong_a": 63000,
-      "monthong_b": 58000,
+      "ri6_a": 65000,
+      "ri6_b": 64000,
+      "monthong_a": 70000,
+      "monthong_b": 67000,
       "musang_king": null,
       "black_thorn": null,
       "chuong_bo": null,
       "sau_huu": null
-    }
+    },
+    "market_sentiment": "giam",
+    "forecast_notes": "Sức mua của thương lái đang chậm lại tạo áp lực lên giá hàng Thái, dự báo thị trường còn dao động trong vài ngày tới."
   }
 ]

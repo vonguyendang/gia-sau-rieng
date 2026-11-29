@@ -204,7 +204,7 @@ def call_gemini_api(prompt_text: str, video_url: str = None, audio_path: str = N
     candidate_models = []
     if env_model:
         candidate_models.append(env_model)
-    candidate_models.extend(["gemini-3.5-flash", "gemini-flash-latest", "gemini-3.5-flash-lite", "gemini-3.8-flash"])
+    candidate_models.extend(["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.8-flash"])
     # Loại bỏ trùng lặp giữ nguyên thứ tự
     seen = set()
     candidate_models = [m for m in candidate_models if not (m in seen or seen.add(m))]

@@ -27,17 +27,19 @@
     "video_url": "https://www.youtube.com/watch?v=sBA9Yx41IDg",
     "published_at": "2026-11-16T15:21:29.305777+07:00",
     "region": "Tây Nguyên",
-    "summary": "Giá sầu riêng ngày 04/11/2026 tại Tây Nguyên có sự phân hóa: sầu Thái loại B (tính làm giá xô tại vườn) dao động từ 71.000 - 80.000 đ/kg, Ri6 loại B dao động từ 20.000 - 25.000 đ/kg, Musang King loại B đạt 130.000 đ/kg.",
+    "summary": "Giá sầu riêng ngày 04/11 có sự phân hóa theo vùng. Tại Miền Tây, giá sầu Thái xô (loại B) dao động từ 73.000 - 77.000 đ/kg, Ri6 xô (loại B) dao động từ 64.000 - 68.000 đ/kg; Musang King loại B đạt 103.000 đ/kg.",
     "prices": {
-      "ri6_a": 25000,
-      "ri6_b": 20000,
-      "monthong_a": 80000,
-      "monthong_b": 71000,
-      "musang_king": 130000,
+      "ri6_a": 68000,
+      "ri6_b": 64000,
+      "monthong_a": 77000,
+      "monthong_b": 73000,
+      "musang_king": 103000,
       "black_thorn": null,
       "chuong_bo": null,
       "sau_huu": null
-    }
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Giá sầu riêng Thái tại Tây Nguyên có xu hướng tăng nhẹ do sức mua tốt, trong khi giá có thể tiếp tục phân hóa theo từng khu vực."
   },
   {
     "video_id": "qQf7UWimUc4",

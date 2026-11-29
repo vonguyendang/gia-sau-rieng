@@ -47,16 +47,18 @@
     "video_url": "https://www.youtube.com/watch?v=-suCtIgoDFo",
     "published_at": "2026-11-20T08:23:25.241782+07:00",
     "region": "Tây Nguyên",
-    "summary": "Giá sầu riêng Thái tại Tây Nguyên nhích tăng, giá Thái cắt xô dao động từ 71.000 - 77.000 đ/kg. Giá Ri6 cắt xô tại vườn duy trì ở mức 20.000 - 25.000 đ/kg.",
+    "summary": "Cập nhật giá sầu riêng ngày 02/11/2026: Sầu riêng Thái tại các tỉnh Miền Tây và khu vực khác ghi nhận mức tăng nhẹ, dao động loại xô từ 71.000 đến 75.000 đ/kg trong khi Ri6 tiếp đà ổn định.",
     "prices": {
-      "ri6_a": 25000,
-      "ri6_b": 20000,
-      "monthong_a": 77000,
+      "ri6_a": 35000,
+      "ri6_b": 25000,
+      "monthong_a": 75000,
       "monthong_b": 71000,
-      "musang_king": 130000,
+      "musang_king": 103000,
       "black_thorn": null,
       "chuong_bo": null,
       "sau_huu": null
-    }
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Giá hàng Thái tiếp tục nhích tăng nhẹ ở một số khu vực do thương lái đẩy mạnh thu mua."
   }
 ]

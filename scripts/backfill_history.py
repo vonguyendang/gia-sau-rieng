@@ -15,6 +15,7 @@ import sys
 import json
 import time
 import re
+import shutil
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -47,6 +48,7 @@ from fetch_prices import (
     fetch_channel_videos,
     fetch_all_channel_videos,
     get_video_transcript,
+    download_video_audio,
     call_gemini_api,
     calculate_daily_average,
     calculate_regional_data,
@@ -116,13 +118,21 @@ def main():
             video_url = v.get("link") or f"https://www.youtube.com/watch?v={vid}"
 
             if not transcript:
-                print(f"       -> Phụ đề text chưa sẵn sàng. Kích hoạt Gemini Multimodal phân tích trực tiếp video YouTube...")
+                print(f"       -> Phụ đề text chưa sẵn sàng (YouTube rate-limit). Tải luồng âm thanh nhẹ để Gemini nghe trực tiếp...")
+                audio_file = download_video_audio(vid)
                 prompt = f"""
 KÊNH: {name} (Khu vực mặc định: {region})
 TIÊU ĐỀ VIDEO: {title}
 Hãy nghe âm thanh và xem thông tin video để trích xuất bảng giá sầu riêng cắt xô tại vườn chuẩn xác nhất.
 """
-                extracted = call_gemini_api(prompt, video_url=video_url)
+                extracted = None
+                if audio_file and os.path.exists(audio_file):
+                    extracted = call_gemini_api(prompt, audio_path=audio_file)
+                    try:
+                        shutil.rmtree(os.path.dirname(audio_file), ignore_errors=True)
+                    except Exception:
+                        pass
+
                 if not extracted:
                     print("       -> Không thể phân tích video qua Gemini. Ghi nhận bỏ qua.")
                     processed_videos[vid] = {
