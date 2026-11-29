@@ -75,7 +75,7 @@ PRICE_SCHEMA = {
                     "description": "Giá sầu riêng Sáu Hữu (VNĐ/kg), null nếu không nhắc tới.",
                 },
             },
-            "required": ["ri6_a", "ri6_b", "monthong_a", "monthong_b", "musang_king"],
+            "required": ["ri6_a", "ri6_b", "monthong_a", "monthong_b", "musang_king", "black_thorn", "chuong_bo", "sau_huu"],
         },
         "market_sentiment": {
             "type": "STRING",
@@ -111,19 +111,34 @@ QUY TẮC BẮT BUỘC VỀ GIÁ CẮT XÔ TẠI VƯỜN (FARM-GATE BULK PRICE):
      + TUYỆT ĐỐI KHÔNG lấy giá loại A (hàng tuyển) gán vào khoảng giá xô vườn, vì nông dân bán xô nguyên vườn không thể tính bằng giá loại A!
    - Tương tự với sầu riêng Thái (Monthong / Dona): nếu video nói "Thái loại A 92k-98k, loại B 72k-78k" thì giá xô vườn tỉ lệ 7/3 8/2 là 72k-78k (gán `monthong_b: 72000`, `monthong_a: 78000`).
 
-2. KHI VIDEO BÁO TRỰC TIẾP KHOẢNG GIÁ XÔ:
+2. BẮT BUỘC BÓC TÁCH ĐẦY ĐỦ CẢ 6 GIỐNG SẦU RIÊNG (KHÔNG CHỈ LẤY RI6 VÀ THÁI):
+   - Thương lái và vựa thu mua tại Việt Nam thường báo giá lần lượt cả 6 giống chính:
+     (1) Ri6: xô đẹp 8:2 gán `ri6_a`, xô thường 7:3 gán `ri6_b`.
+     (2) Monthong / Thái / Dona: xô đẹp 8:2 gán `monthong_a`, xô thường 7:3 gán `monthong_b`.
+     (3) Musang King: gán vào `musang_king`.
+     (4) Black Thorn / Gai Đen: gán vào `black_thorn`.
+     (5) Chuồng Bò: gán vào `chuong_bo`.
+     (6) Sáu Hữu: gán vào `sau_huu`.
+   - Các giống đặc sản (Musang King, Black Thorn, Chuồng Bò, Sáu Hữu) thường được người đọc báo giá ở giữa hoặc cuối video:
+     * "Gai đen 130 - 150k" -> lấy giá xô vườn (130000 hoặc mức loại B) gán vào `black_thorn`.
+     * "Chuồng bò 48k - 55k" -> lấy giá xô vườn gán vào `chuong_bo`.
+     * "Sáu hữu 55k - 60k" -> lấy giá xô vườn gán vào `sau_huu`.
+     * "Musang King 105k - 120k" -> lấy giá xô vườn gán vào `musang_king`.
+   - Hãy rà soát kỹ từ đầu đến cuối nội dung video, tuyệt đối KHÔNG bỏ sót các giống này nếu video có đề cập!
+
+3. KHI VIDEO BÁO TRỰC TIẾP KHOẢNG GIÁ XÔ:
    - "Ri6 xô A/B tỉ lệ 7:3 8:2 giá 48-53" có nghĩa là giá mua xô cả vườn dao động từ MIN 48.000 đến MAX 53.000 đ/kg:
      * Giá thấp hơn trong khoảng (vd 48.000) là min/sàn tỉ lệ 7:3: gán vào `ri6_b`.
      * Giá cao hơn trong khoảng (vd 53.000) là max/trần tỉ lệ 8:2: gán vào `ri6_a`.
    - "Thái xô 70 - 75" gán min vào `monthong_b` (70000), max vào `monthong_a` (75000).
    - Với các giống đặc sản (Musang King, Black Thorn, Chuồng Bò, Sáu Hữu): nếu video có nói giá loại B thì lấy giá loại B làm giá xô tại vườn.
 
-3. LƯU Ý VỀ TỈ LỆ CẮT XÔ & XU HƯỚNG DỰ BÁO:
+4. LƯU Ý VỀ TỈ LỆ CẮT XÔ & XU HƯỚNG DỰ BÁO:
    - TỈ LỆ TRÁI (8:2, 7:3...): Là tỉ lệ phân loại trái khi mua xô cả vườn (8:2 = 80% A và 20% B). Tuyệt đối KHÔNG nhầm tỉ lệ thành giá tiền!
    - Đưa chi tiết tỉ lệ xô vào phần 'summary' để người nông dân hiểu rõ.
    - NHẬN ĐỊNH XU HƯỚNG (market_sentiment & forecast_notes): Lắng nghe kỹ nhận xét của thương lái hoặc chủ vườn về sức mua của vựa, tình hình biên giới/xuất khẩu Trung Quốc, nguồn cung sầu đang rộ hay khan hiếm để dự báo xu hướng (tang, on_dinh, giam).
 
-4. NHẬN DIỆN GIỌNG NÓI ĐỊA PHƯƠNG & QUY ĐỔI TIỀN:
+5. NHẬN DIỆN GIỌNG NÓI ĐỊA PHƯƠNG & QUY ĐỔI TIỀN:
    - "di sáu", "zi sáu", "ri 6", "sáu ri" -> Ri6.
    - "mỏn thon", "mỏn", "mon thong", "thái", "dona" -> Thái (Monthong/Dona).
    - "mút sang kinh", "musang" -> Musang King.
@@ -132,7 +147,7 @@ QUY TẮC BẮT BUỘC VỀ GIÁ CẮT XÔ TẠI VƯỜN (FARM-GATE BULK PRICE):
    - "sáu hữu", "6 hữu" -> Sáu Hữu.
    - "tám lăm", "85k" -> 85000; "trăm hai", "120k" -> 120000; "hai trăm rưỡi", "250k" -> 250000.
 
-5. BẮT BUỘC:
+6. BẮT BUỘC:
    - Nếu giống sầu riêng nào không được nhắc đến, giá trị BẮT BUỘC là null (tuyệt đối không để 0).
    - is_price_video: false nếu không phải video báo giá sầu riêng.
    - Trả về JSON đúng định dạng theo schema đã yêu cầu.
