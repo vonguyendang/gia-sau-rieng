@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "c1821cc0-a2a6-45ab-824b-fc74c74249b3",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "/Users/dangvo/Projects/gia-sr/.archify/explainer-system-20261129-151600/candidate.archify.md",
+  "output": "/Users/dangvo/Projects/gia-sr/.archify/explainer-system-20261129-151600/he-thong-gia-sau-rieng.html",
+  "specification": {
+    "sha256": "52637fbdbc19172ae6ed5053e0ac6966e6a49e5ed5e1cd5d1c5da23d76f97881",
+    "bytes": 4519
+  },
+  "artifact": {
+    "sha256": "ce83c118a248a435992b7483588997125061406293481d4b2c67c262b8d7e74c",
+    "bytes": 602670
+  },
+  "explainer": {
+    "preparedSha256": "5e6976c095102401d88e8c2e7ac65451b6eac05fc1a4ccd9f9077a863003dd9b",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "system-flow",
+        "inline": true,
+        "sha256": "a537079ea4b32618a15e02aac82d43462edc802c0d2680d05b4a2dcf2064e5e4",
+        "bytes": 1326
+      }
+    ]
+  }
+}
