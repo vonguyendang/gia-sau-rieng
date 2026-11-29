@@ -154,17 +154,20 @@ function generateSpeechScript() {
   script += formatRangeSpeech('Chuồng bò', prices.chuong_bo, prices.chuong_bo);
   script += formatRangeSpeech('Sáu Hữu', prices.sau_huu, prices.sau_huu);
 
-  // Tích hợp tóm tắt dự báo xu hướng 3 ngày tới nếu có dữ liệu
+  // Tích hợp tóm tắt dự báo xu hướng 3 ngày tới nếu có dữ liệu cho đầy đủ cả 6 giống
   if (typeof calculatePriceForecast === 'function') {
     try {
       const forecastData = calculatePriceForecast(currentRegion);
-      if (forecastData && forecastData.forecasts && forecastData.forecasts.length >= 2) {
-        const ri6F = forecastData.forecasts.find(f => f.keyMin.includes('ri6'));
-        const moF = forecastData.forecasts.find(f => f.keyMin.includes('monthong'));
-        if (ri6F || moF) {
-          script += `Dự báo xu hướng 3 ngày tới: `;
-          if (ri6F) script += `Ri Sáu ${ri6F.trendText.toLowerCase()}, `;
-          if (moF) script += `Thái ${moF.trendText.toLowerCase()}. `;
+      if (forecastData && Array.isArray(forecastData.forecasts) && forecastData.forecasts.length > 0) {
+        const fcParts = [];
+        forecastData.forecasts.forEach(f => {
+          let speechName = f.name.replace(' Xô', '');
+          if (f.keyMin.includes('ri6')) speechName = 'Ri Sáu';
+          else if (f.keyMin.includes('monthong')) speechName = 'Thái';
+          fcParts.push(`${speechName} dự báo ${f.trendText.toLowerCase()}`);
+        });
+        if (fcParts.length > 0) {
+          script += `Dự báo xu hướng 3 đến 5 ngày tới: ${fcParts.join(', ')}. `;
         }
       }
     } catch (e) {

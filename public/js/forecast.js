@@ -166,7 +166,8 @@ function calculatePriceForecast(region = 'all') {
   } else if (giamCount > tangCount && giamCount >= 2) {
     marketOverview = 'Sản lượng thu hoạch tại một số khu vực tăng dần, thương lái siết chuẩn phân loại, giá có chiều hướng hạ nhiệt nhẹ.';
   } else if (forecasts.some(f => f.trendCode === 'tang')) {
-    marketOverview = 'Xu hướng ngắn hạn ghi nhận lực cầu tốt ở các giống chủ lực (Thái, Ri6), giá dự báo duy trì đà tăng nhẹ.';
+    const tangNames = forecasts.filter(f => f.trendCode === 'tang').map(f => f.name.replace(' Xô', '')).join(', ');
+    marketOverview = `Xu hướng ngắn hạn ghi nhận lực cầu tốt ở các giống (${tangNames}), giá dự báo duy trì đà tăng ổn định.`;
   }
 
   currentForecastResults = {
@@ -197,10 +198,6 @@ function renderForecastCard() {
     return;
   }
 
-  // Lọc lấy 2 giống chủ lực (Ri6 và Thái) lên đầu bảng dự báo
-  const mainVarieties = data.forecasts.filter(f => f.keyMin.includes('ri6') || f.keyMin.includes('monthong'));
-  const otherVarieties = data.forecasts.filter(f => !f.keyMin.includes('ri6') && !f.keyMin.includes('monthong'));
-
   let html = `
     <!-- Header Thẻ Dự Báo -->
     <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-3.5 mb-4 border-b border-slate-100 dark:border-slate-800 gap-2">
@@ -210,14 +207,14 @@ function renderForecastCard() {
             <i class="fa-solid fa-chart-line text-sm"></i>
           </span>
           <h2 class="text-base sm:text-lg font-black text-slate-800 dark:text-slate-100">
-            Dự Báo Xu Hướng Giá 3 – 5 Ngày Tới
+            Dự Báo Xu Hướng Giá 3 – 5 Ngày Tới (Đầy Đủ 6 Giống)
           </h2>
           <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 dark:bg-amber-950/80 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-700">
             AI & Động Lượng
           </span>
         </div>
         <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 mt-1">
-          Tính toán dựa trên hồi quy động lượng giá cắt xô 14 ngày & tổng hợp nhận định thương lái
+          Tính toán dựa trên hồi quy động lượng giá cắt xô 14 ngày & tổng hợp nhận định thương lái cho toàn bộ 6 giống
         </p>
       </div>
 
@@ -243,12 +240,12 @@ function renderForecastCard() {
       </div>
     </div>
 
-    <!-- Lưới hiển thị các thẻ dự báo theo giống -->
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+    <!-- Lưới hiển thị đầy đủ 6 thẻ dự báo theo từng giống -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
   `;
 
-  // Render thẻ dự báo cho từng giống chủ lực (Ri6, Thái)
-  mainVarieties.forEach(item => {
+  // Render thẻ dự báo đầy đủ cho tất cả 6 giống sầu riêng
+  data.forecasts.forEach(item => {
     const isSinglePrice = item.currentMin === item.currentMax;
     const currentPriceText = isSinglePrice
       ? `${formatNumber(item.currentMax)} đ/kg`
@@ -264,7 +261,7 @@ function renderForecastCard() {
       : '(Ổn định)';
 
     html += `
-      <div class="bg-slate-50/70 dark:bg-slate-800/50 rounded-xl p-3.5 border border-slate-200 dark:border-slate-700/80 hover:shadow-sm transition-all">
+      <div class="bg-slate-50/70 dark:bg-slate-800/50 rounded-xl p-3.5 border border-slate-200 dark:border-slate-700/80 hover:shadow-sm transition-all flex flex-col justify-between">
         <div class="flex items-center justify-between mb-2.5">
           <div class="flex items-center gap-2">
             <span class="w-6 h-6 rounded-md bg-${item.color}-100 dark:bg-${item.color}-950 text-${item.color}-700 dark:text-${item.color}-400 flex items-center justify-center text-xs">
@@ -306,57 +303,6 @@ function renderForecastCard() {
   });
 
   html += `</div>`;
-
-  // Bảng mở rộng cho các giống còn lại (Musang King, Black Thorn, Chuồng Bò, Sáu Hữu)
-  if (otherVarieties.length > 0) {
-    html += `
-      <div class="mt-3.5 pt-3 border-t border-slate-200/70 dark:border-slate-800">
-        <details class="group cursor-pointer">
-          <summary class="text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-emerald-700 dark:hover:text-emerald-400 flex items-center justify-between py-1">
-            <span class="flex items-center gap-1.5">
-              <i class="fa-solid fa-list-check text-slate-400 group-open:rotate-90 transition-transform"></i>
-              Xem thêm dự báo các giống khác (Musang King, Black Thorn, Chuồng Bò, Sáu Hữu)
-            </span>
-            <span class="text-[11px] text-emerald-600 dark:text-emerald-400 underline font-normal">Chi tiết</span>
-          </summary>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2.5 pt-1">
-    `;
-
-    otherVarieties.forEach(item => {
-      const isSinglePrice = item.currentMin === item.currentMax;
-      const currentPriceText = isSinglePrice
-        ? `${formatNumber(item.currentMax)} đ`
-        : `${formatNumber(item.currentMin)} - ${formatNumber(item.currentMax)} đ`;
-
-      const projPriceText = isSinglePrice
-        ? `${formatNumber(item.projectedMax3d)} đ`
-        : `${formatNumber(item.projectedMin3d)} - ${formatNumber(item.projectedMax3d)} đ`;
-
-      html += `
-        <div class="bg-white dark:bg-slate-800/80 p-2.5 rounded-lg border border-slate-200 dark:border-slate-700 flex items-center justify-between text-xs">
-          <div>
-            <div class="font-bold text-slate-800 dark:text-slate-200 text-xs">${item.name}</div>
-            <div class="text-[11px] font-mono text-slate-500 dark:text-slate-400">Hiện tại: ${currentPriceText}</div>
-          </div>
-          <div class="text-right">
-            <span class="inline-flex items-center gap-1 text-[10px] font-bold px-1.5 py-0.5 rounded border ${item.trendBadgeClass}">
-              ${item.trendText}
-            </span>
-            <div class="text-[11px] font-mono font-bold text-emerald-700 dark:text-emerald-400 mt-0.5">
-              Dự báo: ${projPriceText}
-            </div>
-          </div>
-        </div>
-      `;
-    });
-
-    html += `
-          </div>
-        </details>
-      </div>
-    `;
-  }
 
   // Khuyến cáo an toàn / Miễn trừ trách nhiệm
   html += `
