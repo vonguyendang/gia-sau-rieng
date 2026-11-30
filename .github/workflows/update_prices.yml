@@ -39,6 +39,7 @@ jobs:
       - name: Chạy script lấy và cập nhật giá
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           GEMINI_MODEL: "gemini-3.5-flash-lite"
         run: |
           python scripts/fetch_prices.py

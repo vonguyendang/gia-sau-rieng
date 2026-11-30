@@ -202,189 +202,282 @@ def normalize_bulk_prices(prices: dict) -> dict:
     return cleaned
 
 
-def call_gemini_api(prompt_text: str, video_url: str = None, audio_path: str = None) -> dict:
+def get_gemini_api_keys() -> list:
+    """Lấy danh sách Gemini API Key (hỗ trợ nhiều key GEMINI_API_KEYS cách nhau bằng dấu phẩy)."""
+    raw_keys = os.getenv("GEMINI_API_KEYS", "").strip() or os.getenv("GEMINI_API_KEY", "").strip() or GEMINI_API_KEY
+    if not raw_keys:
+        return []
+    keys = [k.strip() for k in re.split(r"[,;\n]+", raw_keys) if k.strip()]
+    return keys
+
+
+def extract_prices_heuristic(text: str) -> dict:
     """
-    Gọi Gemini API với Structured Outputs (JSON Schema).
-    - Hỗ trợ phân tích phụ đề văn bản
-    - Hỗ trợ Gemini Multimodal nghe trực tiếp file âm thanh nhẹ (audio_path) qua Google File API
-      nếu không lấy được phụ đề text do YouTube rate limit
-    - Tự động xóa file trên Google Cloud sau khi phân tích
+    Bộ bóc tách dự phòng Rule-Based (Heuristic Fallback) dùng regex.
+    Được kích hoạt khi Google Gemini API gặp sự cố (503/429/mất mạng),
+    đảm bảo video có số liệu giá rõ ràng không bao giờ bị bỏ sót.
     """
-    api_key = os.getenv("GEMINI_API_KEY", "").strip() or GEMINI_API_KEY
-    if not api_key:
-        print("[WARN] Chưa cấu hình GEMINI_API_KEY. Bỏ qua bước gọi AI.")
+    content = text.lower()
+    prices = {
+        "ri6_a": None, "ri6_b": None,
+        "monthong_a": None, "monthong_b": None,
+        "musang_king": None, "black_thorn": None,
+        "chuong_bo": None, "sau_huu": None
+    }
+    found = False
+
+    # 1. Ri6: ri6 ... 55 - 60 hoặc ri6 55k - 60k hoặc 55.000 - 60.000
+    m_ri6 = re.search(r'ri\s*6[^\d]{1,30}(\d{2,3})(?:\s*k|\.000)?\s*(?:-|đến|tới|\/)\s*(\d{2,3})', content)
+    if m_ri6:
+        v1 = int(m_ri6.group(1)) * (1000 if int(m_ri6.group(1)) < 1000 else 1)
+        v2 = int(m_ri6.group(2)) * (1000 if int(m_ri6.group(2)) < 1000 else 1)
+        prices["ri6_b"], prices["ri6_a"] = min(v1, v2), max(v1, v2)
+        found = True
+    else:
+        m_ri6_single = re.search(r'ri\s*6[^\d]{1,20}(\d{2,3})(?:\s*k|\.000)', content)
+        if m_ri6_single:
+            v = int(m_ri6_single.group(1)) * (1000 if int(m_ri6_single.group(1)) < 1000 else 1)
+            prices["ri6_a"], prices["ri6_b"] = v, v
+            found = True
+
+    # 2. Thái / Monthong / Dona
+    m_th = re.search(r'(?:thái|monthong|dona)[^\d]{1,30}(\d{2,3})(?:\s*k|\.000)?\s*(?:-|đến|tới|\/)\s*(\d{2,3})', content)
+    if m_th:
+        v1 = int(m_th.group(1)) * (1000 if int(m_th.group(1)) < 1000 else 1)
+        v2 = int(m_th.group(2)) * (1000 if int(m_th.group(2)) < 1000 else 1)
+        prices["monthong_b"], prices["monthong_a"] = min(v1, v2), max(v1, v2)
+        found = True
+    else:
+        m_th_single = re.search(r'(?:thái|monthong|dona)[^\d]{1,20}(\d{2,3})(?:\s*k|\.000)', content)
+        if m_th_single:
+            v = int(m_th_single.group(1)) * (1000 if int(m_th_single.group(1)) < 1000 else 1)
+            prices["monthong_a"], prices["monthong_b"] = v, v
+            found = True
+
+    # 3. Musang King
+    m_mk = re.search(r'(?:musang\s*king|mushang|musang)[^\d]{1,25}(\d{2,3})', content)
+    if m_mk:
+        v = int(m_mk.group(1)) * (1000 if int(m_mk.group(1)) < 1000 else 1)
+        prices["musang_king"] = v
+        found = True
+
+    # 4. Black Thorn / Gai Đen
+    m_bt = re.search(r'(?:black\s*thorn|gai\s*đen)[^\d]{1,25}(\d{2,3})', content)
+    if m_bt:
+        v = int(m_bt.group(1)) * (1000 if int(m_bt.group(1)) < 1000 else 1)
+        prices["black_thorn"] = v
+        found = True
+
+    # 5. Chuồng Bò
+    m_cb = re.search(r'(?:chuồng\s*bò)[^\d]{1,25}(\d{2,3})', content)
+    if m_cb:
+        v = int(m_cb.group(1)) * (1000 if int(m_cb.group(1)) < 1000 else 1)
+        prices["chuong_bo"] = v
+        found = True
+
+    # 6. Sáu Hữu
+    m_sh = re.search(r'(?:sáu\s*hữu|6\s*hữu)[^\d]{1,25}(\d{2,3})', content)
+    if m_sh:
+        v = int(m_sh.group(1)) * (1000 if int(m_sh.group(1)) < 1000 else 1)
+        prices["sau_huu"] = v
+        found = True
+
+    if not found:
         return None
 
+    # Xác định khu vực
+    region = "Chung"
+    if "miền tây" in content:
+        region = "Miền Tây"
+    elif "tây nguyên" in content or "đắk lắk" in content:
+        region = "Tây Nguyên"
+    elif "miền đông" in content or "đông nam bộ" in content:
+        region = "Đông Nam Bộ"
+
+    return {
+        "is_price_video": True,
+        "region": region,
+        "prices": prices,
+        "summary": "Tự động trích xuất bảng giá dự phòng (Heuristic Fallback)",
+        "market_sentiment": "on_dinh",
+        "forecast_notes": "Số liệu được ghi nhận dự phòng khi dịch vụ AI gặp tải cao."
+    }
+
+
+def call_gemini_api(prompt_text: str, video_url: str = None, audio_path: str = None) -> dict:
+    """
+    Gọi Gemini API với kiến trúc Bulletproof Resilience:
+    - Hỗ trợ xoay vòng Key (Multi-Key Pool qua GEMINI_API_KEYS)
+    - Tự động chuyển Model khi gặp 503 High Demand hoặc 429 Quota Exceeded
+    - Nhúng trực tiếp Inline Audio Bytes (không phụ thuộc File API)
+    - Phao cứu sinh cuối cùng: Bộ bóc tách dự phòng Heuristic Regex
+    """
+    api_keys = get_gemini_api_keys()
+    if not api_keys:
+        print("[WARN] Chưa cấu hình GEMINI_API_KEY. Bỏ qua bước gọi AI.")
+        return extract_prices_heuristic(prompt_text)
+
     env_model = os.environ.get("GEMINI_MODEL")
-    candidate_models = [
-        "gemini-3.5-flash-lite",
-        "gemini-3.1-flash-lite",
-    ]
+    candidate_models = []
     if env_model:
         candidate_models.append(env_model)
     candidate_models.extend([
-        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite",
         "gemini-3.8-flash",
-        "gemini-3.7-flash",
-        "gemini-3.6-flash"
+        "gemini-3.5-flash",
+        "gemini-3.1-flash-lite",
     ])
-    # Loại bỏ trùng lặp giữ nguyên thứ tự
     seen = set()
     candidate_models = [m for m in candidate_models if not (m in seen or seen.add(m))]
 
-    # Cách 1: Thử sử dụng google-genai SDK mới nhất
-    try:
-        from google import genai
-        from google.genai import types
-
-        client = genai.Client(api_key=api_key)
-        uploaded_file = None
-        audio_part = None
-        if audio_path and os.path.exists(audio_path):
-            file_size = os.path.getsize(audio_path)
-            # ƯU TIÊN 1: Truyền trực tiếp inline Part.from_bytes nếu audio <= 15MB.
-            # Không qua Google File API -> loại bỏ hoàn toàn lỗi 503 Service Unavailable và thời gian chờ ACTIVE.
-            if file_size <= 15 * 1024 * 1024:
-                try:
-                    with open(audio_path, "rb") as af:
-                        audio_bytes = af.read()
-                    mime = "audio/mp4" if audio_path.endswith(".m4a") else "audio/webm"
-                    audio_part = types.Part.from_bytes(data=audio_bytes, mime_type=mime)
-                except Exception as e:
-                    print(f"[WARN] Lỗi đọc audio inline: {e}")
-
-            # ƯU TIÊN 2: Nếu file > 15MB hoặc inline thất bại, mới dùng Google File API
-            if not audio_part:
-                try:
-                    uploaded_file = client.files.upload(file=audio_path)
-                    # Đợi file audio chuyển sang trạng thái ACTIVE
-                    import time
-                    max_wait = 20
-                    waited = 0
-                    while getattr(uploaded_file, "state", None) and getattr(uploaded_file.state, "name", "") == "PROCESSING" and waited < max_wait:
-                        time.sleep(1.5)
-                        waited += 1.5
-                        uploaded_file = client.files.get(name=uploaded_file.name)
-                except Exception as e:
-                    print(f"[WARN] Lỗi tải audio lên Gemini File API: {e}")
-
-            # BẢO VỆ CHẶT CHẼ: Nếu cần phân tích audio mà không đính kèm được audio, TUYỆT ĐỐI không gửi prompt text trọc!
-            if not audio_part and not uploaded_file:
-                print("[WARN] Không thể đính kèm file audio vào request AI. Bỏ qua để quét lại ở phiên kế tiếp.")
-                return None
-
-        for model in candidate_models:
+    # Chuẩn bị audio inline nếu có
+    audio_bytes = None
+    audio_mime = None
+    if audio_path and os.path.exists(audio_path):
+        file_size = os.path.getsize(audio_path)
+        if file_size <= 15 * 1024 * 1024:
             try:
-                if audio_part:
-                    contents = [audio_part, prompt_text]
-                elif uploaded_file:
-                    contents = [uploaded_file, prompt_text]
-                elif video_url:
-                    contents = [
-                        types.Part(
-                            file_data=types.FileData(
-                                file_uri=video_url,
-                                mime_type="video/mp4"
-                            )
-                        ),
-                        types.Part(text=prompt_text)
-                    ]
-                else:
-                    contents = prompt_text
-
-                response = client.models.generate_content(
-                    model=model,
-                    contents=contents,
-                    config=types.GenerateContentConfig(
-                        system_instruction=SYSTEM_INSTRUCTION,
-                        response_mime_type="application/json",
-                        response_schema=PRICE_SCHEMA,
-                        temperature=0.1,
-                    ),
-                )
-                raw_text = response.text.strip()
-                raw_text = re.sub(r"^```(?:json)?\s*", "", raw_text)
-                raw_text = re.sub(r"\s*```$", "", raw_text)
-                parsed = json.loads(raw_text)
-                if isinstance(parsed, list):
-                    parsed = parsed[0] if len(parsed) > 0 and isinstance(parsed[0], dict) else {}
-
-                if uploaded_file:
-                    try:
-                        client.files.delete(name=uploaded_file.name)
-                    except Exception:
-                        pass
-                return parsed
-            except Exception as e:
-                print(f"[WARN] SDK model {model} lỗi ({type(e).__name__}): {e}. Đang thử tiếp...")
-
-        if uploaded_file:
-            try:
-                client.files.delete(name=uploaded_file.name)
-            except Exception:
-                pass
-    except ImportError:
-        pass
-
-    # Cách 2: Gọi trực tiếp Google Gemini REST API qua danh sách model
-    for model in candidate_models:
-        try:
-            endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-            parts = []
-            if audio_path and os.path.exists(audio_path) and os.path.getsize(audio_path) <= 15 * 1024 * 1024:
-                import base64
                 with open(audio_path, "rb") as af:
-                    b64_data = base64.b64encode(af.read()).decode("utf-8")
-                mime = "audio/mp4" if audio_path.endswith(".m4a") else "audio/webm"
-                parts.append({
-                    "inlineData": {
-                        "mimeType": mime,
-                        "data": b64_data
+                    audio_bytes = af.read()
+                audio_mime = "audio/mp4" if audio_path.endswith(".m4a") else "audio/webm"
+            except Exception as e:
+                print(f"[WARN] Lỗi đọc audio inline: {e}")
+
+        # BẢO VỆ CHẶT CHẼ: Nếu cần phân tích audio mà không đọc được file, TUYỆT ĐỐI không gửi prompt text trọc!
+        if not audio_bytes:
+            print("[WARN] Không thể nạp file audio. Bỏ qua để quét lại ở phiên kế tiếp.")
+            return None
+
+    import time
+    for key_idx, current_key in enumerate(api_keys):
+        # Cách 1: Thử sử dụng google-genai SDK
+        try:
+            from google import genai
+            from google.genai import types
+
+            client = genai.Client(api_key=current_key)
+            audio_part = None
+            if audio_bytes and audio_mime:
+                audio_part = types.Part.from_bytes(data=audio_bytes, mime_type=audio_mime)
+
+            for model in candidate_models:
+                for retry in range(2):
+                    try:
+                        if audio_part:
+                            contents = [audio_part, prompt_text]
+                        elif video_url:
+                            contents = [
+                                types.Part(
+                                    file_data=types.FileData(
+                                        file_uri=video_url,
+                                        mime_type="video/mp4"
+                                    )
+                                ),
+                                types.Part(text=prompt_text)
+                            ]
+                        else:
+                            contents = prompt_text
+
+                        response = client.models.generate_content(
+                            model=model,
+                            contents=contents,
+                            config=types.GenerateContentConfig(
+                                system_instruction=SYSTEM_INSTRUCTION,
+                                response_mime_type="application/json",
+                                response_schema=PRICE_SCHEMA,
+                                temperature=0.1,
+                            ),
+                        )
+                        raw_text = response.text.strip()
+                        raw_text = re.sub(r"^```(?:json)?\s*", "", raw_text)
+                        raw_text = re.sub(r"\s*```$", "", raw_text)
+                        parsed = json.loads(raw_text)
+                        if isinstance(parsed, list):
+                            parsed = parsed[0] if len(parsed) > 0 and isinstance(parsed[0], dict) else {}
+                        return parsed
+                    except Exception as e:
+                        err_str = str(e)
+                        is_503 = "503" in err_str or "UNAVAILABLE" in err_str
+                        is_429 = "429" in err_str or "RESOURCE_EXHAUSTED" in err_str
+
+                        if is_503 and retry == 0:
+                            print(f"[WARN] Gemini model {model} đang tải cao (503). Đợi 2.5s rồi thử lại...")
+                            time.sleep(2.5)
+                            continue
+                        elif is_429 and len(api_keys) > 1:
+                            print(f"[WARN] Key #{key_idx + 1} hết quota (429). Chuyển sang key tiếp theo...")
+                            break
+                        print(f"[WARN] SDK model {model} lỗi ({type(e).__name__}): {e}. Đang thử model tiếp theo...")
+                        break
+        except ImportError:
+            pass
+
+        # Cách 2: REST API fallback qua endpoint direct
+        for model in candidate_models:
+            for retry in range(2):
+                try:
+                    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={current_key}"
+                    parts = []
+                    if audio_bytes and audio_mime:
+                        import base64
+                        b64_data = base64.b64encode(audio_bytes).decode("utf-8")
+                        parts.append({
+                            "inlineData": {
+                                "mimeType": audio_mime,
+                                "data": b64_data
+                            }
+                        })
+                    elif video_url:
+                        parts.append({
+                            "fileData": {
+                                "mimeType": "video/mp4",
+                                "fileUri": video_url
+                            }
+                        })
+                    parts.append({"text": prompt_text})
+
+                    payload = {
+                        "contents": [{"parts": parts}],
+                        "systemInstruction": {"parts": [{"text": SYSTEM_INSTRUCTION}]},
+                        "generationConfig": {
+                            "responseMimeType": "application/json",
+                            "responseSchema": PRICE_SCHEMA,
+                            "temperature": 0.1,
+                        },
                     }
-                })
-            elif video_url:
-                parts.append({
-                    "fileData": {
-                        "mimeType": "video/mp4",
-                        "fileUri": video_url
-                    }
-                })
-            parts.append({"text": prompt_text})
 
-            payload = {
-                "contents": [
-                    {
-                        "parts": parts
-                    }
-                ],
-                "systemInstruction": {
-                    "parts": [{"text": SYSTEM_INSTRUCTION}]
-                },
-                "generationConfig": {
-                    "responseMimeType": "application/json",
-                    "responseSchema": PRICE_SCHEMA,
-                    "temperature": 0.1,
-                },
-            }
+                    resp = requests.post(endpoint, json=payload, timeout=30)
+                    if resp.status_code == 503 and retry == 0:
+                        print(f"[WARN] REST model {model} gặp HTTP 503. Đợi 2.5s rồi thử lại...")
+                        time.sleep(2.5)
+                        continue
+                    elif resp.status_code == 429 and len(api_keys) > 1:
+                        print(f"[WARN] REST API Key #{key_idx + 1} hết quota (HTTP 429). Đổi key...")
+                        break
+                    elif resp.status_code != 200:
+                        print(f"[ERR] Gemini REST API model {model} HTTP {resp.status_code}. Thử model tiếp theo...")
+                        break
 
-            resp = requests.post(endpoint, json=payload, timeout=45)
-            if resp.status_code != 200:
-                print(f"[ERR] Gemini REST API model {model} lỗi HTTP {resp.status_code}. Đang thử model tiếp theo...")
-                continue
+                    result = resp.json()
+                    candidates = result.get("candidates", [])
+                    if not candidates:
+                        break
 
-            result = resp.json()
-            candidates = result.get("candidates", [])
-            if not candidates:
-                continue
+                    part_text = candidates[0]["content"]["parts"][0]["text"]
+                    part_text = re.sub(r"^```(?:json)?\s*", "", part_text.strip())
+                    part_text = re.sub(r"\s*```$", "", part_text)
+                    parsed = json.loads(part_text)
+                    if isinstance(parsed, list):
+                        parsed = parsed[0] if len(parsed) > 0 and isinstance(parsed[0], dict) else {}
+                    return parsed
+                except Exception as e:
+                    print(f"[ERR] REST API model {model} lỗi: {e}")
+                    break
 
-            part_text = candidates[0]["content"]["parts"][0]["text"]
-            part_text = re.sub(r"^```(?:json)?\s*", "", part_text.strip())
-            part_text = re.sub(r"\s*```$", "", part_text)
-            parsed = json.loads(part_text)
-            if isinstance(parsed, list):
-                parsed = parsed[0] if len(parsed) > 0 and isinstance(parsed[0], dict) else {}
-            return parsed
-        except Exception as e:
-            print(f"[ERR] Không thể trích xuất qua Gemini REST API model {model}: {e}")
+    # Phao cứu sinh cuối cùng: Trích xuất Heuristic Regex nếu AI hoàn toàn không phản hồi
+    heuristic_res = extract_prices_heuristic(prompt_text)
+    if heuristic_res:
+        print("[THÀNH CÔNG DỰ PHÒNG] AI gặp sự cố nhưng đã cứu nguy bóc tách thành công qua Heuristic Fallback!")
+        return heuristic_res
 
     return None

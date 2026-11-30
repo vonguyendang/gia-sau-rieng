@@ -43,6 +43,7 @@ jobs:
       - name: Chạy script cào lùi lịch sử tự động
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           GEMINI_MODEL: "gemini-3.5-flash-lite"
         run: |
           LIMIT="${{ github.event.inputs.limit_per_channel }}"
