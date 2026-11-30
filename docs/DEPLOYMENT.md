@@ -20,6 +20,13 @@ Dự án **Gia Sau Rieng Tracker** được thiết kế theo kiến trúc **Ser
    * **Secret:** Dán mã API Key bạn đã lấy từ Google AI Studio (`AIzaSy...`).
 6. Nhấn **Add secret** để lưu.
 
+> [!TIP]
+> **(Tùy chọn nâng cao) Cấu hình xoay vòng nhiều API Key `GEMINI_API_KEYS`:**
+> Nếu muốn nhân đôi/nhân ba hạn ngạch miễn phí để không bao giờ bị nghẽn (429 Rate Limit):
+> - Tạo thêm secret mới tên là `GEMINI_API_KEYS`.
+> - Nhập các key từ các tài khoản Google khác nhau, cách nhau bằng dấu phẩy: `AIzaSyKey1...,AIzaSyKey2...,AIzaSyKey3...`.
+> - Hệ thống sẽ tự động chuyển sang key dự phòng nếu key hiện tại hết hạn ngạch.
+
 ---
 
 ### Bước 2: Cấp Quyền Ghi Cho GitHub Actions Bot

@@ -92,8 +92,11 @@ Các gói chính bao gồm:
    # Google Gemini API Key (Lấy tại https://aistudio.google.com/)
    GEMINI_API_KEY=AIzaSyYourGeminiApiKeyHere
 
-   # Model Gemini sử dụng (Mặc định: gemini-3.8-flash)
-   GEMINI_MODEL=gemini-3.8-flash
+   # (Tùy chọn) Xoay vòng nhiều API Key cách nhau bằng dấu phẩy
+   # GEMINI_API_KEYS=AIzaSyKey1...,AIzaSyKey2...
+
+   # Model Gemini sử dụng (Mặc định: gemini-3.5-flash-lite)
+   GEMINI_MODEL=gemini-3.5-flash-lite
    ```
 
 > [!TIP]
