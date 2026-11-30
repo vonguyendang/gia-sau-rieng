@@ -239,23 +239,45 @@ def call_gemini_api(prompt_text: str, video_url: str = None, audio_path: str = N
 
         client = genai.Client(api_key=api_key)
         uploaded_file = None
+        audio_part = None
         if audio_path and os.path.exists(audio_path):
-            try:
-                uploaded_file = client.files.upload(file=audio_path)
-                # Đợi file audio chuyển sang trạng thái ACTIVE (tránh lỗi file is still processing)
-                import time
-                max_wait = 20
-                waited = 0
-                while getattr(uploaded_file, "state", None) and getattr(uploaded_file.state, "name", "") == "PROCESSING" and waited < max_wait:
-                    time.sleep(1.5)
-                    waited += 1.5
-                    uploaded_file = client.files.get(name=uploaded_file.name)
-            except Exception as e:
-                print(f"[WARN] Lỗi tải audio lên Gemini File API: {e}")
+            file_size = os.path.getsize(audio_path)
+            # ƯU TIÊN 1: Truyền trực tiếp inline Part.from_bytes nếu audio <= 15MB.
+            # Không qua Google File API -> loại bỏ hoàn toàn lỗi 503 Service Unavailable và thời gian chờ ACTIVE.
+            if file_size <= 15 * 1024 * 1024:
+                try:
+                    with open(audio_path, "rb") as af:
+                        audio_bytes = af.read()
+                    mime = "audio/mp4" if audio_path.endswith(".m4a") else "audio/webm"
+                    audio_part = types.Part.from_bytes(data=audio_bytes, mime_type=mime)
+                except Exception as e:
+                    print(f"[WARN] Lỗi đọc audio inline: {e}")
+
+            # ƯU TIÊN 2: Nếu file > 15MB hoặc inline thất bại, mới dùng Google File API
+            if not audio_part:
+                try:
+                    uploaded_file = client.files.upload(file=audio_path)
+                    # Đợi file audio chuyển sang trạng thái ACTIVE
+                    import time
+                    max_wait = 20
+                    waited = 0
+                    while getattr(uploaded_file, "state", None) and getattr(uploaded_file.state, "name", "") == "PROCESSING" and waited < max_wait:
+                        time.sleep(1.5)
+                        waited += 1.5
+                        uploaded_file = client.files.get(name=uploaded_file.name)
+                except Exception as e:
+                    print(f"[WARN] Lỗi tải audio lên Gemini File API: {e}")
+
+            # BẢO VỆ CHẶT CHẼ: Nếu cần phân tích audio mà không đính kèm được audio, TUYỆT ĐỐI không gửi prompt text trọc!
+            if not audio_part and not uploaded_file:
+                print("[WARN] Không thể đính kèm file audio vào request AI. Bỏ qua để quét lại ở phiên kế tiếp.")
+                return None
 
         for model in candidate_models:
             try:
-                if uploaded_file:
+                if audio_part:
+                    contents = [audio_part, prompt_text]
+                elif uploaded_file:
                     contents = [uploaded_file, prompt_text]
                 elif video_url:
                     contents = [
@@ -309,7 +331,18 @@ def call_gemini_api(prompt_text: str, video_url: str = None, audio_path: str = N
         try:
             endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
             parts = []
-            if video_url:
+            if audio_path and os.path.exists(audio_path) and os.path.getsize(audio_path) <= 15 * 1024 * 1024:
+                import base64
+                with open(audio_path, "rb") as af:
+                    b64_data = base64.b64encode(af.read()).decode("utf-8")
+                mime = "audio/mp4" if audio_path.endswith(".m4a") else "audio/webm"
+                parts.append({
+                    "inlineData": {
+                        "mimeType": mime,
+                        "data": b64_data
+                    }
+                })
+            elif video_url:
                 parts.append({
                     "fileData": {
                         "mimeType": "video/mp4",

@@ -108,5 +108,71 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Sức mua tăng mạnh phục vụ lễ hội cuối năm, nguồn cung khan hiếm đẩy giá sầu riêng tăng cao."
+  },
+  {
+    "video_id": "wY-W_IQd2kY",
+    "title": "giá sầu riêng chiều nay ngày 30/11/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=wY-W_IQd2kY",
+    "published_at": "2026-11-30T15:53:49+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại vườn ở miền Tây ngày 30/11/2026: Ri6 xô từ 55.000 - 60.000 đ/kg, Thái xô từ 100.000 - 105.000 đ/kg với tỉ lệ xô vườn 8:2 và 7:3.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 105000,
+      "monthong_b": 100000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 53000,
+      "sau_huu": 65000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Nguồn cung sầu riêng khan hiếm và đang là cuối vụ ở miền Đông, Tây Nguyên, dự báo giá tiếp tục duy trì đà tăng mạnh."
+  },
+  {
+    "video_id": "ZG9pKzPA6_o",
+    "title": "giá sầu riêng trưa nay ngày 30/11/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=ZG9pKzPA6_o",
+    "published_at": "2026-11-30T10:09:27+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng hôm nay tại miền Tây tăng cao: Ri6 xô vườn 55-60k, Thái 97-105k, Musang King 110-115k, Black Thorn 130-135k đ/kg theo tỉ lệ xô vườn 8:2 và 7:3.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 105000,
+      "monthong_b": 97000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 53000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Giá sầu riêng tiếp tục duy trì đà tăng rất tốt do nguồn cung ở miền Tây chưa nhiều khi mới bước đầu vào vụ nghịch và các vùng khác đã cuối vụ, dự báo giá có thể tiếp tục tăng thêm."
+  },
+  {
+    "video_id": "dLacEMlYpew",
+    "title": "kho sầu riêng gia việt phát giá 30/11 #shortvideo",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/shorts/dLacEMlYpew",
+    "published_at": "2026-11-30T13:00:14+07:00",
+    "region": "Miền Tây",
+    "summary": "Kho sầu riêng Gia Việt báo giá sầu riêng Thái 125.000 đ/kg và Musang King 130.000 đ/kg.",
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": 125000,
+      "monthong_b": 125000,
+      "musang_king": 130000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    },
+    "market_sentiment": "chua_ro",
+    "forecast_notes": "Video cập nhật giá thu mua tại kho Gia Việt cho sầu riêng Thái và Musang King."
   }
 ]

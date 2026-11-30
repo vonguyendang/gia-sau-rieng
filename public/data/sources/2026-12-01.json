@@ -1,0 +1,46 @@
+[
+  {
+    "video_id": "qnd64XjIZl4",
+    "title": "Giá sầu riêng hôm nay 1/12/2026 giá sầu riêng miền tây, giá sầu riêng tăng giá",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=qnd64XjIZl4",
+    "published_at": "2026-11-30T16:40:14+07:00",
+    "region": "Miền Tây",
+    "summary": "Tổng hợp giá sầu riêng tại các kho khu vực Miền Tây, ghi nhận giá sầu riêng Thái và Ri6 tiếp tục duy trì ở mức cao và có xu hướng tăng.",
+    "prices": {
+      "ri6_a": 59000,
+      "ri6_b": 55000,
+      "monthong_a": 105000,
+      "monthong_b": 100000,
+      "musang_king": 110000,
+      "black_thorn": 130000,
+      "chuong_bo": 48000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Giá sầu riêng Thái và các giống khác đang có xu hướng tăng tại nhiều kho, nhu cầu thu mua tốt."
+  },
+  {
+    "video_id": "uNtjl7LTYJQ",
+    "title": "giá sầu riêng hôm nay ngày 1/12/2026 giá sầu riêng miền tây, giá sầu riêng thái",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=uNtjl7LTYJQ",
+    "published_at": "2026-11-30T18:08:33+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng miền Tây ngày 1/12/2026 với Ri6 loại B từ 55-58k, Thái loại B từ 90-105k, Musang King khoảng 110k (lấy theo quy tắc giá loại B làm giá xô vườn).",
+    "prices": {
+      "ri6_a": 58000,
+      "ri6_b": 55000,
+      "monthong_a": 95000,
+      "monthong_b": 90000,
+      "musang_king": 110000,
+      "black_thorn": null,
+      "chuong_bo": 49000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Thị trường sầu riêng ổn định, Thái và Musang King đang dẫn đầu mức giá khá cao."
+  }
+]
