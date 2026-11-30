@@ -279,13 +279,12 @@ def save_split_data(history_data: dict):
         source_file = SOURCES_DIR / f"{day_str}.json"
         save_json(source_file, sources)
 
-    # 2. Xây dựng latest.json (35 ngày gần nhất để web tải siêu nhanh)
+    # 2. Xây dựng latest.json (chứa toàn bộ ngày với thông số giá + số lượng tin, nguồn chi tiết chỉ giữ cho ngày mới nhất để file siêu nhẹ ~40KB)
     latest_day = sorted_days[0] if sorted_days else None
-    recent_day_keys = sorted_days[:35]  # Lấy 35 ngày gần nhất cho so sánh T-30 và vẽ biểu đồ 1 tháng
-    recent_days_data = {}
-    for d in recent_day_keys:
+    all_days_data = {}
+    for d in sorted_days:
         srcs = days_dict[d].get("sources", [])
-        recent_days_data[d] = {
+        all_days_data[d] = {
             "daily_average": days_dict[d].get("daily_average", {}),
             "by_region": days_dict[d].get("by_region", {}),
             "source_count": len(srcs),
@@ -297,8 +296,8 @@ def save_split_data(history_data: dict):
         "last_updated": history_data.get("last_updated", ""),
         "latest_day": latest_day,
         "available_days": sorted_days,
-        "days": recent_days_data,
-        "is_partial": len(sorted_days) > len(recent_day_keys)
+        "days": all_days_data,
+        "is_partial": False
     }
     save_json(LATEST_FILE, latest_data)
 

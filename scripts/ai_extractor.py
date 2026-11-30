@@ -17,7 +17,7 @@ import requests
 
 # Cấu hình Gemini
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 PRICE_SCHEMA = {
     "type": "OBJECT",
@@ -216,10 +216,18 @@ def call_gemini_api(prompt_text: str, video_url: str = None, audio_path: str = N
         return None
 
     env_model = os.environ.get("GEMINI_MODEL")
-    candidate_models = []
+    candidate_models = [
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite",
+    ]
     if env_model:
         candidate_models.append(env_model)
-    candidate_models.extend(["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.8-flash"])
+    candidate_models.extend([
+        "gemini-3.5-flash",
+        "gemini-3.8-flash",
+        "gemini-3.7-flash",
+        "gemini-3.6-flash"
+    ])
     # Loại bỏ trùng lặp giữ nguyên thứ tự
     seen = set()
     candidate_models = [m for m in candidate_models if not (m in seen or seen.add(m))]
@@ -234,6 +242,14 @@ def call_gemini_api(prompt_text: str, video_url: str = None, audio_path: str = N
         if audio_path and os.path.exists(audio_path):
             try:
                 uploaded_file = client.files.upload(file=audio_path)
+                # Đợi file audio chuyển sang trạng thái ACTIVE (tránh lỗi file is still processing)
+                import time
+                max_wait = 20
+                waited = 0
+                while getattr(uploaded_file, "state", None) and getattr(uploaded_file.state, "name", "") == "PROCESSING" and waited < max_wait:
+                    time.sleep(1.5)
+                    waited += 1.5
+                    uploaded_file = client.files.get(name=uploaded_file.name)
             except Exception as e:
                 print(f"[WARN] Lỗi tải audio lên Gemini File API: {e}")
 

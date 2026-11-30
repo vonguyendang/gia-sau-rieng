@@ -43,11 +43,11 @@ jobs:
       - name: Chạy script cào lùi lịch sử tự động
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: "gemini-3.5-flash"
+          GEMINI_MODEL: "gemini-3.5-flash-lite"
         run: |
           LIMIT="${{ github.event.inputs.limit_per_channel }}"
           if [ -z "$LIMIT" ]; then
-            LIMIT="6"
+            LIMIT="3"
           fi
           echo "Bắt đầu cào lùi tích lũy với định mức tối đa $LIMIT video/kênh..."
           python scripts/backfill_history.py "$LIMIT"

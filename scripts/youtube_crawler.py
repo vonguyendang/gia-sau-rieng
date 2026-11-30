@@ -375,7 +375,7 @@ def download_video_audio(video_id: str) -> str:
         import yt_dlp
         outtmpl = os.path.join(tmpdir, "%(id)s.%(ext)s")
         ydl_opts = {
-            "format": "ba/b",
+            "format": "ba[ext=m4a]/140/139/ba/b",
             "outtmpl": outtmpl,
             "quiet": True,
             "no_warnings": True,
