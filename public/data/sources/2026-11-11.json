@@ -186,5 +186,25 @@
       "chuong_bo": 50000,
       "sau_huu": 58000
     }
+  },
+  {
+    "video_id": "63n8aJ8Emgg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /11/11/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=63n8aJ8Emgg",
+    "published_at": "2026-11-11T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng ngày 11/11/2026 tại Miền Tây: Ri6 xô loại B dao động từ 49k, loại A 64k; sầu riêng Thái loại B từ 95k, loại A 98k; Musang King từ 125k và Black Thorn từ 135k.",
+    "prices": {
+      "ri6_a": 54000,
+      "ri6_b": 49000,
+      "monthong_a": 98000,
+      "monthong_b": 95000,
+      "musang_king": 125000,
+      "black_thorn": 135000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

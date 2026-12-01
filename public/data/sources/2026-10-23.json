@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "2LcwOwFcjCY",
+    "title": "giá sầu riêng hôm nay ngày 23/10/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=2LcwOwFcjCY",
+    "published_at": "2026-10-23T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng Ri6 và Thái tại các tỉnh Miền Tây, Miền Đông và Tây Nguyên đang có xu hướng bật tăng mạnh khi đầu vụ nghịch.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
   }
 ]

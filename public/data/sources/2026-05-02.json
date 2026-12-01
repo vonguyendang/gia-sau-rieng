@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "IRYm3dpzSAo",
+    "title": "Giá sầu riêng ngày 2/5/2026: Thị trường xuất hiện tín hiệu phục hồi.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=IRYm3dpzSAo",
+    "published_at": "2026-05-02T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng ngày 02/05/2026 ghi nhận tín hiệu phục hồi tại một số vùng trồng. Sầu riêng Thái loại A dao động từ 110.000 - 120.000 đ/kg, Ri6 loại B dao động từ 28.000 - 32.000 đ/kg.",
+    "prices": {
+      "ri6_a": 33000,
+      "ri6_b": 28000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 90000,
+      "black_thorn": 130000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

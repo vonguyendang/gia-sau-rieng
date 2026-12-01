@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "eSJ_RFZXxr0",
+    "title": "Giá sầu riêng hôm nay ngày 1/5/2026: Sầu Thái VIP giảm mạnh, loại A về mốc 100.000 đồng/kg.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=eSJ_RFZXxr0",
+    "published_at": "2026-05-01T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng ngày 01/05/2026 ghi nhận sầu Thái giảm mạnh về mốc 100.000 đồng/kg loại A VIP, trong khi sầu Ri6 và các loại khác duy trì mức thấp do nguồn cung lớn.",
+    "prices": {
+      "ri6_a": 45000,
+      "ri6_b": 42000,
+      "monthong_a": 84000,
+      "monthong_b": 80000,
+      "musang_king": 70000,
+      "black_thorn": 85000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

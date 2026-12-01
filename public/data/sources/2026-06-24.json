@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "IOICeMwSRnA",
+    "title": "giá sầu riêng hôm nay 24/6/2026",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=IOICeMwSRnA",
+    "published_at": "2026-06-24T12:00:00+07:00",
+    "region": "Đông Nam Bộ",
+    "summary": "Cập nhật giá sầu riêng tại Bình Phước ngày 24/6/2026: Ri6 loại A 38.000 đ/kg, loại B 22.000 đ/kg; Sầu riêng Thái loại A 78.000 đ/kg, loại B 58.000 đ/kg.",
+    "prices": {
+      "ri6_a": 27000,
+      "ri6_b": 22000,
+      "monthong_a": 63000,
+      "monthong_b": 58000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

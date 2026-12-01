@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "bwAKr_rm6yI",
+    "title": "Giá Sầu Riêng Hôm Nay 15/10/2026: Bất Ngờ Hàng Thái A Lệch Pha Giữa Các Vùng",
+    "channel_name": "Giá Nông Sản 47",
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "video_url": "https://www.youtube.com/watch?v=bwAKr_rm6yI",
+    "published_at": "2026-10-15T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin giá sầu riêng ngày 15/10/2026 ghi nhận sự lệch pha rõ rệt khi sầu Thái loại A tăng ở Đắk Lắk và Đồng bằng sông Cửu Long nhưng giảm ở Gia Lai và Lâm Đồng.",
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 25000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 56000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

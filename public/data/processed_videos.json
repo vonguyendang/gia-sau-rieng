@@ -1020,9 +1020,19 @@
   "63n8aJ8Emgg": {
     "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
     "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /11/11/2026|Giải Trí Miền Tây",
-    "processed_at": "2026-11-14T07:24:16.692472+07:00",
-    "has_transcript": false,
-    "is_price_video": false
+    "processed_at": "2026-12-02T02:28:38.575472+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 54000,
+      "ri6_b": 49000,
+      "monthong_a": 98000,
+      "monthong_b": 95000,
+      "musang_king": 125000,
+      "black_thorn": 135000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   },
   "kzdpGZ5JVrQ": {
     "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
@@ -10823,26 +10833,26 @@
   "9n_gCIn9hLU": {
     "channel_id": "UCj3uOQ0rJpowKnTDxxyxJ8g",
     "title": "#saurieng",
-    "processed_at": "2026-12-01T02:17:07.439318+07:00",
-    "has_transcript": null,
-    "transcript_retries": 2,
-    "is_price_video": false
+    "processed_at": "2026-12-02T02:30:56.416925+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
   },
   "Qqb6dSUEhTA": {
     "channel_id": "UCjYjuelyBV5jigGYCpYSeGA",
     "title": "Sầu riêng dài đang hót",
-    "processed_at": "2026-12-01T02:17:23.429615+07:00",
-    "has_transcript": null,
-    "transcript_retries": 2,
-    "is_price_video": false
+    "processed_at": "2026-12-02T02:32:40.714812+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
   },
   "SUtsyRR-t7s": {
     "channel_id": "UCjYjuelyBV5jigGYCpYSeGA",
     "title": "Thằng l này bùm tiền cò sầu riêng né nó ra nha ae.",
-    "processed_at": "2026-12-01T02:17:30.778634+07:00",
-    "has_transcript": null,
-    "transcript_retries": 2,
-    "is_price_video": false
+    "processed_at": "2026-12-02T02:32:54.492809+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
   },
   "oc9lAPxoJEo": {
     "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
@@ -11951,5 +11961,586 @@
     "processed_at": "2026-12-01T19:26:03.408879+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "SSarpX3VjQs": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng trưa nay ngày 6/11/2026",
+    "processed_at": "2026-12-02T02:16:33.118010+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 60000,
+      "sau_huu": null
+    }
+  },
+  "2LcwOwFcjCY": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng hôm nay ngày 23/10/2026",
+    "processed_at": "2026-12-02T02:17:02.846248+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
+  },
+  "c622iYqYdL0": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng trưa nay ngày 26/9/2026",
+    "processed_at": "2026-12-02T02:17:37.163868+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 50000,
+      "ri6_b": 45000,
+      "monthong_a": 77000,
+      "monthong_b": 72000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
+  },
+  "Q6SyDeMw2zE": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng hôm nay ngày 17/9/2026",
+    "processed_at": "2026-12-02T02:17:58.872741+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 32000,
+      "ri6_b": 30000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": 50000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "ijCCYcl3__M": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng hôm nay ngày 15/9/2026",
+    "processed_at": "2026-12-02T02:18:23.312431+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 32000,
+      "ri6_b": 30000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 55000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "XVxkSsgOTAk": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng trưa nay ngày 17/8/2026",
+    "processed_at": "2026-12-02T02:18:49.802496+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 63000,
+      "monthong_b": 55000,
+      "musang_king": 45000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "A9ZcdE0hO5c": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "khả năng chụp sầu riêng đỉnh #funny #aivideo",
+    "processed_at": "2026-12-02T02:19:12.478876+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "AUqXPOLDdYk": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "#excavator Kobe múc bùn cho sầu riêng #saurieng",
+    "processed_at": "2026-12-02T02:19:27.271554+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "G_ZjsI8OqQI": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "đi chợ mua sầu riêng... tách tại chỗ #videoviral #fypシ゚viral",
+    "processed_at": "2026-12-02T02:19:40.571781+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "aaGRj2rPjyc": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "Giá sầu riêng hôm nay 26/10/2026 tình hình sầu riêng miền tây, cập nhật mới nhất",
+    "processed_at": "2026-12-02T02:20:06.995322+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 130000,
+      "black_thorn": 135000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "yj9NX0BD0GY": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "Cô Gái Tách Sầu Riêng Bằng Dao, Nhìn Mà Mê!",
+    "processed_at": "2026-12-02T02:20:20.847487+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "a8AkTLwoNn0": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "lái sầu riêng neo vườn, nhà vườn quá bức xúc #videoviral #saurieng",
+    "processed_at": "2026-12-02T02:20:35.228062+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "Cwiyo2s-1W0": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 8/9/2026: Sầu Thái đẹp duy trì mức cao tại nhiều nơi.",
+    "processed_at": "2026-12-02T02:21:06.953715+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 63000,
+      "monthong_b": 58000,
+      "musang_king": 65000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "hssD8itGSi8": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 9/6/2026: Giá sầu Thái tiếp tục tăng nhẹ.",
+    "processed_at": "2026-12-02T02:21:30.777171+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 45000,
+      "ri6_b": 40000,
+      "monthong_a": 58000,
+      "monthong_b": 53000,
+      "musang_king": 83000,
+      "black_thorn": 90000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "qA4EPLnN5bQ": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Trên trồng sầu riêng dưới rãnh nuôi cá trê, nông dân vươn lên làm giàu",
+    "processed_at": "2026-12-02T02:21:51.804680+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "IRYm3dpzSAo": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng ngày 2/5/2026: Thị trường xuất hiện tín hiệu phục hồi.",
+    "processed_at": "2026-12-02T02:22:12.969996+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 33000,
+      "ri6_b": 28000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 90000,
+      "black_thorn": 130000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "eSJ_RFZXxr0": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 1/5/2026: Sầu Thái VIP giảm mạnh, loại A về mốc 100.000 đồng/kg.",
+    "processed_at": "2026-12-02T02:22:31.959681+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 45000,
+      "ri6_b": 42000,
+      "monthong_a": 84000,
+      "monthong_b": 80000,
+      "musang_king": 70000,
+      "black_thorn": 85000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "C61nslJzvgs": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 30/4/2026: Ri6 và Musang King tăng trở lại.",
+    "processed_at": "2026-12-02T02:22:52.555742+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 58000,
+      "ri6_b": 50000,
+      "monthong_a": 80000,
+      "monthong_b": 72000,
+      "musang_king": 112000,
+      "black_thorn": 132000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "lY1N4Bc0iCY": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "giá sầu riêng hôm nay tại kho 9/7 #shorts",
+    "processed_at": "2026-12-02T02:23:31.162546+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 42000,
+      "ri6_b": 38000,
+      "monthong_a": 47000,
+      "monthong_b": 42000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "IOICeMwSRnA": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "giá sầu riêng hôm nay 24/6/2026",
+    "processed_at": "2026-12-02T02:23:44.665228+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 27000,
+      "ri6_b": 22000,
+      "monthong_a": 63000,
+      "monthong_b": 58000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "Io0QTqbtNbk": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "Giá sầu riêng hôm nay 23/6/2026 thắm trần vlog",
+    "processed_at": "2026-12-02T02:24:08.567687+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 30000,
+      "monthong_a": 78000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "d6BQGZtvPwY": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "giá sầu riêng hôm nay 22/6/2026 giá sầu riêng miền tây, tây ninh, bình phước",
+    "processed_at": "2026-12-02T02:24:28.715544+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "BX9CHWl1HxM": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "giá sầu riêng hôm nay 21/6/2026 thắm trần vlog",
+    "processed_at": "2026-12-02T02:24:45.166426+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 32000,
+      "ri6_b": 27000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 80000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "n8eX901rmOs": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "giá sầu riêng hôm nay 20/6/2026 thông tin sầu riêng daklak vô vụ",
+    "processed_at": "2026-12-02T02:25:06.566441+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 34000,
+      "ri6_b": 29000,
+      "monthong_a": 69000,
+      "monthong_b": 64000,
+      "musang_king": 80000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "iWS1uZ_Z-fk": {
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "title": "Giá Sầu Riêng Hôm Nay 19/10/2026: Áp Lực Mạnh Lâm Đồng Tụt Sâu, Ri Sáu Hồi Phục",
+    "processed_at": "2026-12-02T02:25:34.142793+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 63000,
+      "ri6_b": 58000,
+      "monthong_a": 63000,
+      "monthong_b": 58000,
+      "musang_king": 56000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "1i_f8iUoOJI": {
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "title": "Giá Sầu Riêng Hôm Nay 18/10/2026: Phấn Khởi Miền Tây Hàng Thái Bứt Phá",
+    "processed_at": "2026-12-02T02:25:52.682582+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 55000,
+      "ri6_b": 50000,
+      "monthong_a": 63000,
+      "monthong_b": 58000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "qh3dKJi3U-g": {
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "title": "Giá Sầu Riêng Hôm Nay 17/10/2026: Lo Ngại Đắk Lắk Giảm, Lâm Đồng Bật Lại",
+    "processed_at": "2026-12-02T02:26:10.449824+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 55000,
+      "ri6_b": 50000,
+      "monthong_a": 70000,
+      "monthong_b": 65000,
+      "musang_king": 56000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "z3rjyaHCbbE": {
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "title": "Giá Sầu Riêng Hôm Nay 16/10/2026: Hoang Mang Hàng Thái Phân Hóa Rõ Rệt",
+    "processed_at": "2026-12-02T02:26:29.772754+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 55000,
+      "ri6_b": 50000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "bwAKr_rm6yI": {
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "title": "Giá Sầu Riêng Hôm Nay 15/10/2026: Bất Ngờ Hàng Thái A Lệch Pha Giữa Các Vùng",
+    "processed_at": "2026-12-02T02:26:48.969618+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 25000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 56000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "8keNWYstB9s": {
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "title": "Giá Sầu Riêng Hôm Nay 14/10/2026: Hồi Hộp Loại B Đồng Loạt Bật Tăng",
+    "processed_at": "2026-12-02T02:27:05.336867+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 63000,
+      "ri6_b": 58000,
+      "monthong_a": 68000,
+      "monthong_b": 63000,
+      "musang_king": 56000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "1R_I_dQOeU4": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA NGÀY /03/11/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-02T02:29:00.878435+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 68000,
+      "ri6_b": 63000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 120000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "moijbUop8BA": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY NGÀY /19/09/2026| Giải Trí Miền Tây",
+    "processed_at": "2026-12-02T02:29:24.382386+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "cmNN_uOESTY": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG TĂNG CAO #giaitrimientay",
+    "processed_at": "2026-12-02T02:29:39.479019+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 78000,
+      "monthong_b": 76000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "LfPaQ7D4K9Y": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY NGÀY /05/09/2026| Giải Trí Miền Tây",
+    "processed_at": "2026-12-02T02:30:00.176570+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 27000,
+      "ri6_b": 25000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 45000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "BxOzcLsMC5s": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BẢY NGÀY /05/09/2026| Giải Trí Miền Tây",
+    "processed_at": "2026-12-02T02:30:33.860577+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 55000,
+      "monthong_b": 50000,
+      "musang_king": 45000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "oTxGvP7x1rc": {
+    "channel_id": "UCj3uOQ0rJpowKnTDxxyxJ8g",
+    "title": "Bio 36. kích rễ tốt cho sầu riêng nha ae",
+    "processed_at": "2026-12-02T02:31:12.343039+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "kHQ7GO_Qtw4": {
+    "channel_id": "UCj3uOQ0rJpowKnTDxxyxJ8g",
+    "title": "Vào phân kéo đọt thôi ae #saurieng",
+    "processed_at": "2026-12-02T02:31:29.879779+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "yB2Hnx_kFV4": {
+    "channel_id": "UCj3uOQ0rJpowKnTDxxyxJ8g",
+    "title": "Ae muốn kéo đọt cho cà phê.sầu riêng thì dùng Vua Bung Đọt nha. #saurieng #vuabungdot #keodot",
+    "processed_at": "2026-12-02T02:31:43.022381+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "5bP2TGM7_4c": {
+    "channel_id": "UCj3uOQ0rJpowKnTDxxyxJ8g",
+    "title": "Kéo đọt cực mạnh, giúp sầu riêng, cà phê ra đọt đồng loạt Lá xanh dày, bóng mượt, mập đọt, mập cành",
+    "processed_at": "2026-12-02T02:31:57.555157+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "XptH39M5Yds": {
+    "channel_id": "UCj3uOQ0rJpowKnTDxxyxJ8g",
+    "title": "Vào humic kích rễ thôi ae.! #saurieng #kichre #humic #keodotsaurieng #humicUSA",
+    "processed_at": "2026-12-02T02:32:16.094366+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
   }
 }

@@ -58,5 +58,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "1R_I_dQOeU4",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA NGÀY /03/11/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=1R_I_dQOeU4",
+    "published_at": "2026-11-03T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều hôm nay tiếp tục tăng mạnh ở cả Miền Tây và các khu vực khác, đặc biệt là sầu riêng Thái và các dòng đặc sản.",
+    "prices": {
+      "ri6_a": 68000,
+      "ri6_b": 63000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 120000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

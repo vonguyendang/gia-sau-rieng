@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "c622iYqYdL0",
+    "title": "giá sầu riêng trưa nay ngày 26/9/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=c622iYqYdL0",
+    "published_at": "2026-09-26T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 26/9/2026: Ri6 xô Miền Tây khoảng 45.000 đ/kg, Thái xô Miền Tây hàng A từ 72.000 đ/kg và hàng B từ 52.000 đ/kg, Chuồng Bò từ 35.000 - 37.000 đ/kg. Giá chung ghi nhận đang có xu hướng giảm.",
+    "prices": {
+      "ri6_a": 50000,
+      "ri6_b": 45000,
+      "monthong_a": 77000,
+      "monthong_b": 72000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
+  }
+]

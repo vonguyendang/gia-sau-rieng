@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "XVxkSsgOTAk",
+    "title": "giá sầu riêng trưa nay ngày 17/8/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=XVxkSsgOTAk",
+    "published_at": "2026-08-17T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng cắt xô tại vườn ngày 17/8/2026. Ri6 dao động từ 23.000 - 25.000 đ/kg, sầu Thái từ 55.000 - 63.000 đ/kg tuỳ khu vực.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 63000,
+      "monthong_b": 55000,
+      "musang_king": 45000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

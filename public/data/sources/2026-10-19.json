@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "iWS1uZ_Z-fk",
+    "title": "Giá Sầu Riêng Hôm Nay 19/10/2026: Áp Lực Mạnh Lâm Đồng Tụt Sâu, Ri Sáu Hồi Phục",
+    "channel_name": "Giá Nông Sản 47",
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "video_url": "https://www.youtube.com/watch?v=iWS1uZ_Z-fk",
+    "published_at": "2026-10-19T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin ngày 19/10/2026 ghi nhận giá sầu riêng Thái giảm mạnh tại Lâm Đồng và miền Tây, trong khi Ri Sáu có xu hướng hồi phục tăng trở lại.",
+    "prices": {
+      "ri6_a": 63000,
+      "ri6_b": 58000,
+      "monthong_a": 63000,
+      "monthong_b": 58000,
+      "musang_king": 56000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

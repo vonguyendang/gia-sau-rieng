@@ -78,5 +78,25 @@
       "chuong_bo": 55000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "SSarpX3VjQs",
+    "title": "giá sầu riêng trưa nay ngày 6/11/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=SSarpX3VjQs",
+    "published_at": "2026-11-06T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng tại vườn ngày 6/11/2026: Ri6 miền Tây dao động 55.000 - 60.000 đ/kg, Thái từ 75.000 - 80.000 đ/kg, Musang King từ 100.000 - 105.000 đ/kg.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 60000,
+      "sau_huu": null
+    }
   }
 ]

@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "ijCCYcl3__M",
+    "title": "giá sầu riêng hôm nay ngày 15/9/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=ijCCYcl3__M",
+    "published_at": "2026-09-15T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng cắt xô tại vườn ngày 15/9/2026: Ri6 dao động 30.000 - 32.000 đ/kg, Thái (Monthong) từ 60.000 - 75.000 đ/kg tùy khu vực, Musang King từ 50.000 - 55.000 đ/kg.",
+    "prices": {
+      "ri6_a": 32000,
+      "ri6_b": 30000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 55000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]
