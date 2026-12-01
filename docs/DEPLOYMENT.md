@@ -27,6 +27,12 @@ Dự án **Gia Sau Rieng Tracker** được thiết kế theo kiến trúc **Ser
 > - Tạo thêm secret mới tên là `GEMINI_API_KEYS`.
 > - Nhập các key từ các tài khoản Google khác nhau, cách nhau bằng dấu phẩy: `AIzaSyKey1...,AIzaSyKey2...,AIzaSyKey3...`.
 > - Hệ thống sẽ tự động chuyển sang key dự phòng nếu key hiện tại hết hạn ngạch.
+>
+> **(Tùy chọn chống chặn YouTube trên IP GitHub) Thêm `YOUTUBE_COOKIES`:**
+> Nếu YouTube báo `Sign in to confirm you're not a bot` trên IP cloud của GitHub Actions:
+>
+> - Đăng nhập `youtube.com` bằng **1 tài khoản Gmail phụ**, cài extension *Get cookies.txt LOCALLY* và xuất file cookies.
+> - Tạo secret **`YOUTUBE_COOKIES`** trên GitHub và dán toàn bộ nội dung file cookies vào. Hệ thống sẽ tự động nạp `--cookies` cho `yt-dlp`.
 
 ---
 
