@@ -174,6 +174,9 @@ Hãy nghe âm thanh và xem thông tin video để trích xuất bảng giá s�
                         shutil.rmtree(os.path.dirname(audio_file), ignore_errors=True)
                     except Exception:
                         pass
+                else:
+                    print("       -> Không tải được audio qua yt-dlp. Chuyển sang gửi thẳng URL YouTube cho Gemini đọc...")
+                    extracted = call_gemini_api(prompt, video_url=video_url)
 
                 if not extracted:
                     prev_retries = processed_videos.get(video_id, {}).get("transcript_retries", 0)
