@@ -96,7 +96,7 @@ def main():
                 return False
             if vid_id in processed_videos:
                 pv = processed_videos[vid_id]
-                if pv.get("has_transcript") is True or pv.get("transcript_retries", 0) >= 2:
+                if pv.get("has_transcript") is True or pv.get("transcript_retries", 0) >= 3:
                     return False
             td = parse_title_date(v.get("title", ""), now_vn)
             if td and (now_vn.date() - td).days > 366:
@@ -120,12 +120,12 @@ def main():
         ]
         print(f"   -> Có {len(durian_videos)} video sầu riêng trong vòng 1 năm.")
 
-        # Lọc ra các video CHƯA TỪNG xử lý hoặc trước đó chưa kịp có phụ đề (thử lại tối đa 2 lần để không cạn kiệt quota AI)
+        # Lọc ra các video CHƯA TỪNG xử lý hoặc trước đó chưa kịp có phụ đề (thử lại tối đa 3 lần để không cạn kiệt quota AI)
         unprocessed_videos = [
             v for v in durian_videos
             if v["video_id"] not in processed_videos or (
                 processed_videos[v["video_id"]].get("has_transcript") is not True
-                and processed_videos[v["video_id"]].get("transcript_retries", 0) < 2
+                and processed_videos[v["video_id"]].get("transcript_retries", 0) < 3
             )
         ]
         print(f"   -> Có {len(unprocessed_videos)} video sầu riêng chưa xử lý (sẽ xử lý tối đa {max_videos_per_channel} video đợt này).")
@@ -161,12 +161,12 @@ Hãy nghe âm thanh và xem thông tin video để trích xuất bảng giá s�
 
                 if not extracted:
                     prev_retries = processed_videos.get(vid, {}).get("transcript_retries", 0) + 1
-                    print(f"       -> Không thể phân tích video qua Gemini (Lần {prev_retries}/2). Ghi nhận bỏ qua.")
+                    print(f"       -> Không thể phân tích video qua Gemini (Lần {prev_retries}/3). Ghi nhận bỏ qua.")
                     processed_videos[vid] = {
                         "channel_id": cid,
                         "title": title,
                         "processed_at": datetime.now(VN_TZ).isoformat(),
-                        "has_transcript": False if prev_retries < 2 else None,
+                        "has_transcript": False if prev_retries < 3 else None,
                         "transcript_retries": prev_retries,
                         "is_price_video": False,
                     }
