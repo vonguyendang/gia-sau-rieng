@@ -17,8 +17,36 @@ permissions:
   contents: write
 
 jobs:
-  fetch-and-update:
+  select-runner:
     runs-on: ubuntu-latest
+    timeout-minutes: 2
+    outputs:
+      runner_label: ${{ steps.pick.outputs.runner_label }}
+    steps:
+      - name: Kiểm tra trạng thái Self-hosted Runner
+        id: pick
+        env:
+          RUNNER_CHECK_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+        run: |
+          LABEL="ubuntu-latest"
+          RESP=$(curl -sS -w "\n%{http_code}" \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${RUNNER_CHECK_TOKEN}" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/runners" || true)
+          CODE=$(echo "$RESP" | tail -n1)
+          BODY=$(echo "$RESP" | sed '$d')
+          if [ "$CODE" = "200" ]; then
+            HAS_ONLINE=$(echo "$BODY" | python3 -c "import sys,json; d=json.load(sys.stdin); print('yes' if any(r.get('status')=='online' and not r.get('busy') for r in d.get('runners',[])) else 'no')" 2>/dev/null || echo "no")
+            if [ "$HAS_ONLINE" = "yes" ]; then
+              LABEL="self-hosted"
+            fi
+          fi
+          echo "runner_label=$LABEL" >> "$GITHUB_OUTPUT"
+          echo "Selected runner: $LABEL (API HTTP $CODE)"
+
+  fetch-and-update:
+    needs: select-runner
+    runs-on: ${{ needs.select-runner.outputs.runner_label }}
     timeout-minutes: 25
     steps:
       - name: Checkout mã nguồn
@@ -44,7 +72,7 @@ jobs:
           YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
         run: |
           set -o pipefail
-          python -u scripts/fetch_prices.py | tee /tmp/workflow_run.log
+          python3 -u scripts/fetch_prices.py | tee "${{ runner.temp }}/workflow_run.log"
 
       - name: Tự động commit và push dữ liệu mới
         id: git_sync
@@ -97,6 +125,6 @@ jobs:
           JOB_STATUS: ${{ job.status }}
           COMMIT_STATUS: ${{ steps.git_sync.outputs.commit_status }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-          LOG_FILE: /tmp/workflow_run.log
-        run: python scripts/notify_telegram.py
+          LOG_FILE: ${{ runner.temp }}/workflow_run.log
+        run: python3 scripts/notify_telegram.py
 
