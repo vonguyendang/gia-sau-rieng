@@ -34,6 +34,7 @@
 * ☁️ **[Hướng dẫn triển khai CI/CD GitHub Actions & Cloudflare Pages](docs/DEPLOYMENT.md)**
 * ⏱️ **[Hướng dẫn cấu hình Cron-job.org chạy tự động chuẩn xác từng giây (0% Delay)](docs/DEPLOYMENT.md#-phần-3-cấu-hình-chạy-tự-động-chuẩn-từng-giây-qua-cron-joborg-triệt-tiêu-100-delay)**
 * 📲 **[Hướng dẫn giám sát Workflow & cấu hình Bot thông báo Telegram](docs/DEPLOYMENT.md#-phần-4-giám-sát-workflow--cấu-hình-bot-thông-báo-telegram-tùy-chọn)**
+* 🖥️ **[Hướng dẫn cấu hình Hybrid Runner (Self-hosted tại nhà + Cloud fallback)](docs/DEPLOYMENT.md#-phần-5-cấu-hình-hybrid-runner-chạy-máy-nhà-khi-bật--fallback-cloud-khi-tắt)**
 * 🛡️ **[Cấu hình & Cơ chế cào dữ liệu an toàn (Safe Scraping Architecture)](docs/SAFE_SCRAPING.md)**
 
 ---

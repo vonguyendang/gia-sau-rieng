@@ -428,3 +428,58 @@ Cả 3 workflow (`.github/workflows/update_prices.yml`, `.github/workflows/backf
 
 🔗 Xem log chi tiết trên GitHub Actions
 ```
+
+---
+
+## 🖥️ Phần 5: Cấu Hình Hybrid Runner (Chạy Máy Nhà Khi Bật + Fallback Cloud Khi Tắt)
+
+Kiến trúc **Hybrid Runner** đã tích hợp sẵn trong [`.github/workflows/update_prices.yml`](../.github/workflows/update_prices.yml) và [`.github/workflows/backfill_history.yml`](../.github/workflows/backfill_history.yml):
+
+* **Khi máy tính ở nhà đang bật (Runner Online):** Job `select-runner` tự động đẩy phiên chạy về **`self-hosted`** (dùng IP mạng dân cư VN $\to$ YouTube không chặn bot, tải phụ đề/audio mượt 100%).
+* **Khi máy tính ở nhà đang tắt/ngủ (Runner Offline):** `select-runner` tự động rơi về **`ubuntu-latest`** (Cloud GitHub + `video_url` fallback) để không bao giờ bị treo hay lỡ khung giờ.
+
+### Bước 1: Cài đặt Self-hosted Runner trên máy Mac (Làm 1 lần)
+
+1. Mở GitHub Repo $\rightarrow$ **Settings** $\rightarrow$ **Actions** $\rightarrow$ **Runners** $\rightarrow$ bấm nút xanh **New self-hosted runner**.
+2. Chọn hệ điều hành **macOS** (Apple Silicon `ARM64` hoặc `x64` tùy máy).
+3. Mở Terminal trên máy Mac, tạo thư mục riêng (ví dụ `~/actions-runner`) rồi copy và chạy lần lượt các lệnh tải & `./config.sh` mà GitHub hiển thị sẵn trên màn hình:
+   ```bash
+   mkdir -p ~/actions-runner && cd ~/actions-runner
+   # Dán các lệnh curl / tar / ./config.sh từ GitHub vào đây
+   ```
+   *(Khi `./config.sh` hỏi Runner group / name / labels / work folder, cứ bấm **Enter** để chọn mặc định).*
+4. Cài đặt runner chạy ngầm tự động mỗi khi bạn mở máy:
+   ```bash
+   ./svc.sh install
+   ./svc.sh start
+   ```
+5. Kiểm tra trạng thái trên GitHub: Quay lại **Settings $\rightarrow$ Actions $\rightarrow$ Runners**, thấy trạng thái **Idle** (chấm xanh) là thành công.
+
+*(Trên máy Mac cần có sẵn `python3` và `git` — nếu chạy trên Windows/Linux, làm tương tự theo hướng dẫn GitHub ở bước chọn OS).*
+
+---
+
+### Bước 2: Thêm secret `GH_PAT` để tự động kiểm tra trạng thái Runner
+
+`GITHUB_TOKEN` mặc định không có quyền đọc danh sách Runners qua API (`/actions/runners`), nên cần thêm `GH_PAT` để job `select-runner` kiểm tra được máy nhà đang Online hay Offline:
+
+1. Vào GitHub cá nhân $\rightarrow$ **Settings** (góc trên bên phải) $\rightarrow$ **Developer settings** $\rightarrow$ **Personal access tokens** $\rightarrow$ **Fine-grained tokens** $\rightarrow$ **Generate new token**.
+2. Cấu hình token:
+   * **Repository access:** Chọn *Only select repositories* $\rightarrow$ chọn `gia-sau-rieng`.
+   * **Permissions $\rightarrow$ Repository permissions:** Chọn **Administration: Read-only** *(bắt buộc để đọc trạng thái Runners)* và **Actions: Read-only**.
+3. Copy token vừa tạo, vào Repo $\rightarrow$ **Settings** $\rightarrow$ **Secrets and variables** $\rightarrow$ **Actions** $\rightarrow$ **New repository secret**:
+   * **Name:** `GH_PAT`
+   * **Secret:** Dán token vừa tạo.
+
+> [!NOTE]
+> Nếu chưa cấu hình `GH_PAT`, hệ thống vẫn chạy bình thường và mặc định chọn `ubuntu-latest` (không gây lỗi workflow).
+
+---
+
+### Kiểm tra nhanh & Xử lý sự cố
+
+| Tình huống | Cách kiểm tra |
+| :--- | :--- |
+| **Xem phiên vừa rồi chạy ở đâu?** | Mở tab **Actions** $\rightarrow$ chọn run $\rightarrow$ bấm vào job `select-runner` $\rightarrow$ xem dòng `Selected runner: self-hosted` hoặc `ubuntu-latest`. |
+| **Tạm dừng chạy trên máy nhà** | Chạy `./svc.sh stop` trong `~/actions-runner` (workflow tự chuyển về `ubuntu-latest`). |
+| **Bật lại runner trên máy nhà** | Chạy `./svc.sh start` trong `~/actions-runner`. |
