@@ -42,7 +42,8 @@ jobs:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           GEMINI_MODEL: "gemini-3.5-flash-lite"
         run: |
-          python scripts/fetch_prices.py
+          set -o pipefail
+          python -u scripts/fetch_prices.py | tee /tmp/workflow_run.log
 
       - name: Tự động commit và push dữ liệu mới
         run: |
@@ -79,4 +80,16 @@ jobs:
             }
           done
           echo "Đã push dữ liệu mới thành công!"
+
+      - name: Gửi báo cáo tổng kết & thông báo Telegram
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
+          WORKFLOW_NAME: ${{ github.workflow }}
+          JOB_STATUS: ${{ job.status }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          LOG_FILE: /tmp/workflow_run.log
+        run: python scripts/notify_telegram.py
 

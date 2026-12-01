@@ -23,6 +23,7 @@ Dự án **Gia Sau Rieng Tracker** được thiết kế theo kiến trúc **Ser
 > [!TIP]
 > **(Tùy chọn nâng cao) Cấu hình xoay vòng nhiều API Key `GEMINI_API_KEYS`:**
 > Nếu muốn nhân đôi/nhân ba hạn ngạch miễn phí để không bao giờ bị nghẽn (429 Rate Limit):
+>
 > - Tạo thêm secret mới tên là `GEMINI_API_KEYS`.
 > - Nhập các key từ các tài khoản Google khác nhau, cách nhau bằng dấu phẩy: `AIzaSyKey1...,AIzaSyKey2...,AIzaSyKey3...`.
 > - Hệ thống sẽ tự động chuyển sang key dự phòng nếu key hiện tại hết hạn ngạch.
@@ -155,17 +156,20 @@ Dự án có **2 workflow độc lập**, bạn sẽ thực hiện bấm **Creat
 
   1. Tích chọn vào nút tròn **`Custom`** (nằm ở dòng cuối cùng trong mục Execution schedule).
   2. Tại ô **Crontab expression** ngay bên dưới, bạn điền chính xác biểu thức:
+
      ```
      35 11,13,18 * * *
      ```
 
      *(Ý nghĩa: Chạy vào phút thứ **35** của các giờ **11**, **13**, và **18** hàng ngày).*
   3. Quan sát cột bên phải mục **Next executions**, bạn sẽ thấy hệ thống tự động hiển thị danh sách các mốc chạy kế tiếp đúng chuẩn giờ Việt Nam:
+
      * `... 11:35 AM` (Trưa — giờ vựa chốt giá sáng)
      * `... 1:35 PM` (Đầu giờ chiều)
      * `... 6:35 PM` (Chiều tối — tổng kết thị trường cả ngày)
 * **Timezone:** Kiểm tra đảm bảo đang là `Asia/Ho_Chi_Minh` hoặc `Asia/Bangkok` (GMT+7).
 * **Cách 1: Sử dụng tính năng `<> IMPORT FROM CURL` (Nhanh và tránh lỗi định dạng nhất - Khuyên dùng):**
+
   1. Ở góc dưới bên trái màn hình, nhấn nút **`<> IMPORT FROM CURL`**.
   2. Dán đoạn lệnh sau vào (thay `MÃ_TOKEN_CỦA_BẠN` bằng token `github_pat_...` hoặc `ghp_...`):
      ```bash
@@ -178,8 +182,8 @@ Dự án có **2 workflow độc lập**, bạn sẽ thực hiện bấm **Creat
        -d '{"ref":"main"}'
      ```
   3. Bấm **Import**, hệ thống sẽ tự động điền URL, Method POST, Headers và Body chuẩn 100%.
-
 * **Cách 2: Cấu hình thủ công trong tab ADVANCED:**
+
   * **Headers:**
     * `Accept`: `application/vnd.github+json`
     * `Authorization`: `Bearer MÃ_TOKEN_CỦA_BẠN` *(lưu ý: có chữ Bearer và 1 khoảng trắng trước mã token)*
@@ -190,6 +194,7 @@ Dự án có **2 workflow độc lập**, bạn sẽ thực hiện bấm **Creat
     ```json
     {"ref":"main"}
     ```
+
     *(Lưu ý: Dấu ngoặc kép phải là chuẩn thẳng `"` ASCII, không dùng dấu ngoặc cong `“` `”` để tránh lỗi 400 Bad Request).*
 * Bấm nút màu cam **CREATE** (góc dưới bên phải) để lưu.
 
@@ -205,6 +210,7 @@ Dự án có **2 workflow độc lập**, bạn sẽ thực hiện bấm **Creat
   * Cách 2: Tích chọn **`Custom`** $\rightarrow$ điền Crontab expression: `15 2 * * *`.
 * **Timezone:** Chọn `Asia/Ho_Chi_Minh` (GMT+7).
 * **Cách 1: Sử dụng tính năng `<> IMPORT FROM CURL` (Khuyên dùng):**
+
   1. Nhấn nút **`<> IMPORT FROM CURL`** (góc dưới bên trái).
   2. Dán đoạn lệnh sau:
      ```bash
@@ -217,8 +223,8 @@ Dự án có **2 workflow độc lập**, bạn sẽ thực hiện bấm **Creat
        -d '{"ref":"main","inputs":{"limit_per_channel":"6"}}'
      ```
   3. Bấm **Import**.
-
 * **Cách 2: Cấu hình thủ công trong tab ADVANCED:**
+
   * **Headers:** Thêm 5 headers tương tự như Cronjob 1.
   * **Request Body:**
     ```json
@@ -233,13 +239,16 @@ Dự án có **2 workflow độc lập**, bạn sẽ thực hiện bấm **Creat
 * **Title:** `Dọn dẹp lịch sử workflow runs`
 * **URL:** `https://api.github.com/repos/vonguyendang/gia-sau-rieng/actions/workflows/cleanup_workflows.yml/dispatches`
 * **Execution schedule (Chạy định kỳ dọn rác 1 lần/tuần hoặc mỗi ngày):**
+
   * Tích chọn nút tròn **`Custom`** $\rightarrow$ điền Crontab expression:
     ```text
     0 3 * * 0
     ```
+
     *(Ý nghĩa: Chạy vào lúc 03:00 sáng Chủ Nhật hàng tuần).*
 * **Timezone:** Chọn `Asia/Ho_Chi_Minh` (GMT+7).
 * **Cách 1: Sử dụng tính năng `<> IMPORT FROM CURL` (Khuyên dùng):**
+
   1. Nhấn nút **`<> IMPORT FROM CURL`** (góc dưới bên trái).
   2. Dán đoạn lệnh sau:
      ```bash
@@ -252,8 +261,8 @@ Dự án có **2 workflow độc lập**, bạn sẽ thực hiện bấm **Creat
        -d '{"ref":"main","inputs":{"retain_days":"1","keep_minimum_runs":"2"}}'
      ```
   3. Bấm **Import**.
-
 * **Cách 2: Cấu hình thủ công trong tab ADVANCED:**
+
   * **Headers:** Thêm 5 headers tương tự như Cronjob 1.
   * **Request Body:**
     ```json
@@ -278,10 +287,10 @@ Dự án có **2 workflow độc lập**, bạn sẽ thực hiện bấm **Creat
 
 ### Cách kiểm tra nhanh trên GitHub (Không cần Bot)
 
-| Nội dung cần kiểm tra | Cách xem nhanh |
-| :--- | :--- |
-| **Có lấy được giá mới không?** | Mở danh sách **Commits** của repo: nếu commit `chore(data)` có thay đổi file trong `public/data/sources/YYYY-MM-DD.json` $\rightarrow$ **có bản tin mới**. Nếu chỉ sửa `processed_videos.json` / `latest.json` $\rightarrow$ **chỉ quét, không có giá mới**. |
-| **Có lỗi YouTube / Gemini API không?** | Vào tab **Actions** $\rightarrow$ bấm vào lần chạy gần nhất $\rightarrow$ mở log bước chạy Python và kiểm tra các dòng `[WARN]`, `[ERR]` hoặc dòng tổng kết `=== HOÀN TẤT. Thêm mới X bản ghi... ===`. |
+| Nội dung cần kiểm tra                        | Cách xem nhanh                                                                                                                                                                                                                                                                                               |
+| :---------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Có lấy được giá mới không?**    | Mở danh sách **Commits** của repo: nếu commit `chore(data)` có thay đổi file trong `public/data/sources/YYYY-MM-DD.json` $\rightarrow$ **có bản tin mới**. Nếu chỉ sửa `processed_videos.json` / `latest.json` $\rightarrow$ **chỉ quét, không có giá mới**. |
+| **Có lỗi YouTube / Gemini API không?** | Vào tab **Actions** $\rightarrow$ bấm vào lần chạy gần nhất $\rightarrow$ mở log bước chạy Python và kiểm tra các dòng `[WARN]`, `[ERR]` hoặc dòng tổng kết `=== HOÀN TẤT. Thêm mới X bản ghi... ===`.                                                                |
 
 ---
 
@@ -296,70 +305,53 @@ Dự án có **2 workflow độc lập**, bạn sẽ thực hiện bấm **Creat
    ```text
    1234567890:AAHxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
    ```
+
    $\rightarrow$ Lưu lại chuỗi này làm **`TELEGRAM_BOT_TOKEN`**.
 5. **Quan trọng:** Nhấn vào link bot bạn vừa tạo trong tin nhắn của `@BotFather` và bấm **Start** (hoặc nhắn `/start`) để kích hoạt cuộc hội thoại. *(Telegram chặn bot tự nhắn trước nếu bạn chưa bấm Start).*
 
 ---
 
-### Bước 2: Lấy `TELEGRAM_CHAT_ID`
+### Bước 2: Lấy `TELEGRAM_CHAT_ID` (và `TELEGRAM_THREAD_ID` nếu gửi vào Topic)
 
-* **Cách 1 (Dành cho cá nhân - Nhanh nhất):**
+* **Cách 1: Dành cho chat cá nhân (Nhanh nhất):**
   1. Đảm bảo bạn đã nhắn `/start` cho bot mới tạo ở Bước 1.
   2. Mở trình duyệt và truy cập địa chỉ sau (thay `<TOKEN>` bằng mã bot ở Bước 1):
      ```text
      https://api.telegram.org/bot<TOKEN>/getUpdates
      ```
   3. Tìm trường `"chat":{"id": 123456789, ...}` trong kết quả JSON trả về. Con số `123456789` chính là **`TELEGRAM_CHAT_ID`** của bạn.
-* **Cách 2 (Nếu muốn gửi vào Nhóm Telegram chung):**
-  1. Thêm bot vừa tạo vào nhóm Telegram.
-  2. Nhắn một tin bất kỳ trong nhóm, sau đó mở link `/getUpdates` như Cách 1.
-  3. `chat.id` của nhóm sẽ là một số âm (ví dụ `-1001234567890`).
 
----
-
-### Bước 3: Lưu Token & Chat ID vào GitHub Secrets
-
-1. Truy cập repo trên GitHub $\rightarrow$ **Settings** $\rightarrow$ **Secrets and variables** $\rightarrow$ **Actions**.
-2. Nhấn **New repository secret** và tạo lần lượt **2 secrets** sau:
-   * Secret 1:
-     * **Name:** `TELEGRAM_BOT_TOKEN`
-     * **Secret:** Mã token lấy từ `@BotFather`.
-   * Secret 2:
-     * **Name:** `TELEGRAM_CHAT_ID`
-     * **Secret:** ID số nguyên vừa lấy ở Bước 2 (ví dụ `123456789` hoặc `-100...`).
-
-*(Nếu chạy thử trên máy local, có thể khai báo thêm 2 biến này vào file `.env`).*
-
----
-
-### Bước 4: Cấu hình Step gửi thông báo trong GitHub Actions Workflow
-
-Trong các file workflow (`.github/workflows/update_prices.yml` và `.github/workflows/backfill_history.yml`), thêm bước sử dụng `if: always()` ở cuối `steps:` để luôn nhận thông báo dù workflow thành công hay gặp lỗi:
-
-```yaml
-      - name: Gửi thông báo kết quả qua Telegram
-        if: always()
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
-            echo "Chưa cấu hình Telegram Secrets. Bỏ qua thông báo."
-            exit 0
-          fi
-
-          STATUS="✅ Thành công"
-          if [ "${{ job.status }}" != "success" ]; then
-            STATUS="❌ Thất bại (${{ job.status }})"
-          fi
-
-          MSG="🍈 *${{ github.workflow }}*%0A📌 Trạng thái: ${STATUS}%0A🔗 Xem chi tiết: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-
-          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
-            -d "chat_id=${TELEGRAM_CHAT_ID}" \
-            -d "parse_mode=Markdown" \
-            -d "text=${MSG}" > /dev/null
-```
+* **Cách 2: Dành cho Nhóm thường hoặc Topic trong Supergroup (Khuyên dùng - 10 giây):**
+  1. Thêm bot vào Supergroup và cấp quyền **Gửi tin nhắn** (nên cấp quyền **Admin** cho bot để tránh bị giới hạn quyền trong Topic).
+  2. Mở đúng **Topic** muốn nhận thông báo, chuột phải (hoặc chạm giữ) vào **1 tin nhắn bất kỳ trong Topic đó** $\rightarrow$ **Copy Message Link**.
+  3. Link sao chép được có dạng:
+     ```text
+     https://t.me/c/2147483647/15/89
+     ```
+     * **`TELEGRAM_CHAT_ID`:** Ghép `-100` vào trước cụm số đầu tiên $\rightarrow$ **`-1002147483647`**.
+     * **`TELEGRAM_THREAD_ID`:** Chính là cụm số ở giữa (`message_thread_id`) $\rightarrow$ **`15`**.
+     * *(Nếu là nhóm thường không bật Topic, hoặc muốn gửi vào topic mặc định **#General** với link dạng `.../c/2147483647/89`, bạn **không cần** tạo `TELEGRAM_THREAD_ID`).*
 
 > [!TIP]
-> Nên ưu tiên dùng `urllib` hoặc `requests` của Python nếu muốn đính kèm thống kê chi tiết từ file JSON (số tin mới thêm trong ngày, giá Ri6/Thái trung bình, cảnh báo `[ERR]`) vào nội dung tin nhắn `text`.
+> Nếu dùng API `/getUpdates` để kiểm tra ID trong nhóm/topic: hãy tag `@ten_bot` khi nhắn thử trong topic (hoặc vào `@BotFather` $\rightarrow$ `/mybots` $\rightarrow$ **Bot Settings** $\rightarrow$ **Group Privacy** $\rightarrow$ **Turn off**), sau đó tìm `"chat":{"id": -100...}` và `"message_thread_id": 15`.
+
+---
+
+### Bước 3: Lưu Token, Chat ID & Thread ID vào GitHub Secrets
+
+1. Truy cập repo trên GitHub $\rightarrow$ **Settings** $\rightarrow$ **Secrets and variables** $\rightarrow$ **Actions**.
+2. Nhấn **New repository secret** và tạo các secrets sau:
+   * **`TELEGRAM_BOT_TOKEN`** *(Bắt buộc)*: Mã token lấy từ `@BotFather`.
+   * **`TELEGRAM_CHAT_ID`** *(Bắt buộc)*: ID chat cá nhân (`123456789`) hoặc ID nhóm/supergroup (`-100...`).
+   * **`TELEGRAM_THREAD_ID`** *(Tùy chọn - chỉ thêm nếu muốn gửi vào 1 Topic cụ thể)*: ID số nguyên của Topic (ví dụ `15`).
+
+*(Nếu chạy thử trên máy local, có thể khai báo thêm các biến này vào file `.env`).*
+
+---
+
+### Bước 4: Cơ chế Thông báo Tự động trong Workflow
+
+Cả hai workflow (`.github/workflows/update_prices.yml` và `.github/workflows/backfill_history.yml`) đều đã tích hợp sẵn bước gọi [`scripts/notify_telegram.py`](../scripts/notify_telegram.py) với điều kiện `if: always()`:
+
+* **Luôn xuất GitHub Step Summary:** Ngay cả khi chưa cấu hình Telegram, mỗi lần chạy xong đều tạo bảng thống kê chi tiết (số bản tin mới, tổng tin hôm nay, giá Ri6/Thái TB, số cảnh báo/lỗi) trực tiếp trong tab **Actions**.
+* **Tự động gửi Telegram khi có Secrets:** Khi đã thêm `TELEGRAM_BOT_TOKEN` và `TELEGRAM_CHAT_ID` (cùng `TELEGRAM_THREAD_ID` nếu gửi vào Topic), bot tự động gửi báo cáo gọn về điện thoại/nhóm sau mỗi phiên chạy mà không bao giờ làm gián đoạn pipeline nếu mạng Telegram lỗi.
