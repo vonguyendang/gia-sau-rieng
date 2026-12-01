@@ -257,8 +257,9 @@ def write_step_summary(
             lines.append(f"- **Cảnh báo:** {a}")
         for fv in log_info["failed_videos"][:8]:
             lines.append(f"- **Video lỗi:** `{fv}`")
-        for msg in (log_info["errors"] + log_info["warnings"])[:10]:
-            lines.append(f"- `{msg}`")
+        for msg, count in (list(log_info["errors"].items()) + list(log_info["warnings"].items()))[:10]:
+            suffix = f" (x{count})" if count > 1 else ""
+            lines.append(f"- `{msg}{suffix}`")
 
     try:
         with open(summary_path, "a", encoding="utf-8") as f:
