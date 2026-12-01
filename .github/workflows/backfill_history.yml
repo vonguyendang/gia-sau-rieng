@@ -55,6 +55,7 @@ jobs:
           python -u scripts/backfill_history.py "$LIMIT" | tee /tmp/workflow_run.log
 
       - name: Tự động commit và push dữ liệu lịch sử thật
+        id: git_sync
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
@@ -64,6 +65,7 @@ jobs:
 
           if git diff --staged --quiet; then
             echo "Không có thay đổi dữ liệu mới. Bỏ qua commit."
+            echo "commit_status=no_changes" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
@@ -77,6 +79,7 @@ jobs:
             COUNT=$((COUNT + 1))
             if [ $COUNT -ge $MAX_RETRIES ]; then
               echo "[LỖI] Không thể push sau $MAX_RETRIES lần thử."
+              echo "commit_status=failed" >> "$GITHUB_OUTPUT"
               exit 1
             fi
             echo "Phát hiện nhánh remote có commit mới, đang đồng bộ và thử lại ($COUNT/$MAX_RETRIES)..."
@@ -84,10 +87,11 @@ jobs:
             git rebase -X theirs origin/main || {
               git rebase --abort
               git reset --soft origin/main
-              git add public/data/*.json
+              git add public/data/*.json public/data/sources/*.json
               git commit -m "chore(data): cào lùi dữ liệu lịch sử thật từ YouTube"
             }
           done
+          echo "commit_status=pushed" >> "$GITHUB_OUTPUT"
           echo "Đã push dữ liệu lịch sử mới thành công!"
 
       - name: Gửi báo cáo tổng kết & thông báo Telegram
@@ -97,7 +101,9 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
           WORKFLOW_NAME: ${{ github.workflow }}
+          TRIGGER_EVENT: ${{ github.event_name }}
           JOB_STATUS: ${{ job.status }}
+          COMMIT_STATUS: ${{ steps.git_sync.outputs.commit_status }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           LOG_FILE: /tmp/workflow_run.log
         run: python scripts/notify_telegram.py

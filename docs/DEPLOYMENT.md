@@ -351,7 +351,12 @@ Dự án có **2 workflow độc lập**, bạn sẽ thực hiện bấm **Creat
 
 ### Bước 4: Cơ chế Thông báo Tự động trong Workflow
 
-Cả hai workflow (`.github/workflows/update_prices.yml` và `.github/workflows/backfill_history.yml`) đều đã tích hợp sẵn bước gọi [`scripts/notify_telegram.py`](../scripts/notify_telegram.py) với điều kiện `if: always()`:
+Cả 3 workflow (`.github/workflows/update_prices.yml`, `.github/workflows/backfill_history.yml`, và `.github/workflows/cleanup_workflows.yml`) đều đã tích hợp sẵn bước báo cáo tổng kết với điều kiện `if: always()`:
 
-* **Luôn xuất GitHub Step Summary:** Ngay cả khi chưa cấu hình Telegram, mỗi lần chạy xong đều tạo bảng thống kê chi tiết (số bản tin mới, tổng tin hôm nay, giá Ri6/Thái TB, số cảnh báo/lỗi) trực tiếp trong tab **Actions**.
-* **Tự động gửi Telegram khi có Secrets:** Khi đã thêm `TELEGRAM_BOT_TOKEN` và `TELEGRAM_CHAT_ID` (cùng `TELEGRAM_THREAD_ID` nếu gửi vào Topic), bot tự động gửi báo cáo gọn về điện thoại/nhóm sau mỗi phiên chạy mà không bao giờ làm gián đoạn pipeline nếu mạng Telegram lỗi.
+* **Luôn xuất GitHub Step Summary:** Ngay cả khi chưa cấu hình Telegram, mỗi lần chạy xong đều tạo bảng thống kê chi tiết trực tiếp trong tab **Actions**.
+* **Thông báo đầy đủ qua Telegram (qua [`scripts/notify_telegram.py`](../scripts/notify_telegram.py)):**
+  * Trạng thái job, nguồn kích hoạt (`schedule`, `workflow_dispatch`), và trạng thái commit/push lên Cloudflare Pages.
+  * Thống kê phạm vi quét (số kênh, video mới, phương thức lấy qua Text/Audio/Regex dự phòng, số tin mới thêm & tổng tin trong ngày).
+  * Bảng giá ngày mới nhất **đủ 6 giống sầu riêng** (Ri6, Thái, Musang King, Black Thorn, Chuồng Bò, Sáu Hữu) kèm chênh lệch so với phiên trước.
+  * Cảnh báo chủ động khi hôm nay vẫn `0 tin` sau 12h trưa, Circuit Breaker kích hoạt, danh sách video lỗi chờ quét lại và tóm tắt lỗi `[WARN]`/`[ERR]`.
+  * Hỗ trợ gửi đúng vào **Topic** trong Supergroup qua `TELEGRAM_THREAD_ID`, không bao giờ làm gián đoạn pipeline nếu mạng Telegram lỗi.

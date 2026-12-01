@@ -57,3 +57,62 @@ jobs:
           repository: ${{ github.repository }}
           retain_days: ${{ steps.params.outputs.retain_days }}
           keep_minimum_runs: ${{ steps.params.outputs.keep_minimum_runs }}
+
+      - name: Gửi báo cáo dọn dẹp & thông báo Telegram
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
+          JOB_STATUS: ${{ job.status }}
+          RETAIN_DAYS: ${{ steps.params.outputs.retain_days }}
+          KEEP_RUNS: ${{ steps.params.outputs.keep_minimum_runs }}
+          TRIGGER_EVENT: ${{ github.event_name }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python3 - <<'EOF'
+          import html, json, os, urllib.request
+
+          status = os.getenv("JOB_STATUS", "success")
+          retain = os.getenv("RETAIN_DAYS", "1")
+          keep = os.getenv("KEEP_RUNS", "2")
+          trigger = os.getenv("TRIGGER_EVENT", "manual")
+          run_url = os.getenv("RUN_URL", "")
+          summary_path = os.getenv("GITHUB_STEP_SUMMARY", "").strip()
+
+          icon = "✅" if status == "success" else "❌"
+          status_vn = "Hoàn tất ổn định" if status == "success" else f"Thất bại ({status})"
+
+          if summary_path:
+              with open(summary_path, "a", encoding="utf-8") as f:
+                  f.write(f"## 🧹 Dọn dẹp Workflow Runs\n- **Trạng thái:** {icon} {status_vn}\n- **Nguồn:** `{trigger}`\n- **Thiết lập:** Xóa run > {retain} ngày, giữ tối thiểu {keep} runs\n")
+
+          token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+          chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+          thread_id = os.getenv("TELEGRAM_THREAD_ID", "").strip()
+          if not token or not chat_id:
+              print("Chưa cấu hình Telegram Secrets. Bỏ qua gửi Telegram.")
+              raise SystemExit(0)
+
+          text = "\n".join([
+              f"{icon} <b>Dọn dẹp lịch sử Workflow</b> ({html.escape(trigger)})",
+              f"• Trạng thái: <b>{html.escape(status_vn)}</b>",
+              f"• Quy tắc: Xóa cũ hơn <b>{html.escape(retain)} ngày</b>, giữ tối thiểu <b>{html.escape(keep)} runs</b>",
+              f'🔗 <a href="{html.escape(run_url)}">Xem chi tiết GitHub Actions</a>',
+          ])
+          payload = {"chat_id": chat_id, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True}
+          if thread_id:
+              payload["message_thread_id"] = int(thread_id) if thread_id.isdigit() else thread_id
+
+          req = urllib.request.Request(
+              f"https://api.telegram.org/bot{token}/sendMessage",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json"},
+              method="POST",
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=15) as resp:
+                  print(f"Telegram HTTP {resp.status}")
+          except Exception as e:
+              print(f"[WARN] Không thể gửi thông báo Telegram: {e}")
+          EOF

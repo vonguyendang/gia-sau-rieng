@@ -2,11 +2,12 @@
 """
 scripts/notify_telegram.py
 
-Tổng hợp kết quả chạy workflow (GitHub Step Summary + Telegram Bot API):
-- Đọc log chạy script để thống kê số bản tin thêm mới và cảnh báo lỗi ([WARN]/[ERR])
-- Đọc snapshot giá mới nhất và số bản tin trong ngày từ public/data/
-- Xuất bảng tóm tắt ra $GITHUB_STEP_SUMMARY (luôn chạy trên GitHub Actions)
-- Gửi thông báo qua Telegram (hỗ trợ cả Chat cá nhân, Nhóm và Topic qua TELEGRAM_THREAD_ID)
+Tổng hợp báo cáo vận hành toàn diện cho GitHub Step Summary & Telegram Bot:
+- Thống kê phiên chạy: số kênh quét, video kiểm tra, phụ đề vs audio vs regex dự phòng, video lỗi/bỏ qua
+- Bảng giá mới nhất đầy đủ 6 giống sầu riêng kèm biến động so với ngày liền trước
+- Cảnh báo chủ động: 0 tin trong ngày, Circuit Breaker, YouTube block, Gemini 403/429/503, video fail
+- Trạng thái đồng bộ Git & deploy Cloudflare Pages
+- Hỗ trợ Telegram chat cá nhân, nhóm và Topic Supergroup (TELEGRAM_THREAD_ID)
 """
 
 import html
@@ -21,14 +22,31 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from utils import LATEST_FILE, SOURCES_DIR, VN_TZ, load_json
 
+VARIETY_SPECS = [
+    ("Ri6", "ri6_b", "ri6_a"),
+    ("Thái", "monthong_b", "monthong_a"),
+    ("Musang King", "musang_king", None),
+    ("Black Thorn", "black_thorn", None),
+    ("Chuồng Bò", "chuong_bo", None),
+    ("Sáu Hữu", "sau_huu", None),
+]
+
 
 def parse_run_log(log_path: str) -> dict:
-    """Phân tích file log để lấy số bản ghi mới, cảnh báo và lỗi phát sinh."""
+    """Phân tích toàn bộ log phiên chạy để trích xuất telemetry, video thành công và mọi lỗi/cảnh báo."""
     info = {
         "added_count": None,
-        "warnings": [],
+        "channels_scanned": 0,
+        "videos_checked": 0,
+        "extracted_success": 0,
+        "audio_fallback": 0,
+        "regex_rescued": 0,
+        "non_price_skipped": 0,
+        "added_titles": [],
+        "failed_videos": [],
+        "circuit_breakers": [],
         "errors": [],
-        "retries": 0,
+        "warnings": [],
     }
     if not log_path or not os.path.exists(log_path):
         return info
@@ -40,83 +58,201 @@ def parse_run_log(log_path: str) -> dict:
         return info
 
     seen_issues = set()
+    current_video = None
+
     for raw_line in lines:
         line = raw_line.strip()
         if not line:
             continue
 
+        if line.startswith(">> Đang quét kênh:") or line.startswith(">> Đang lấy danh sách video cũ từ:"):
+            info["channels_scanned"] += 1
+            continue
+
+        m_vid = re.match(r"^\[\+\]\s+(?:Video mới phát hiện:\s*|Đang xử lý:\s*(?:\[([^\]]+)\]\s*)?)(.+)$", line)
+        if m_vid:
+            info["videos_checked"] += 1
+            current_video = m_vid.group(2).strip()
+            continue
+
+        if "Tải luồng âm thanh nhẹ" in line:
+            info["audio_fallback"] += 1
+        elif "THÀNH CÔNG DỰ PHÒNG" in line:
+            info["regex_rescued"] += 1
+        elif "không phải video báo giá" in line or "không chứa thông tin" in line:
+            info["non_price_skipped"] += 1
+        elif "Trích xuất thành công" in line:
+            info["extracted_success"] += 1
+            if current_video:
+                info["added_titles"].append(current_video[:70])
+
         m_added = re.search(r"thêm mới\s+(\d+)\s+bản ghi", line, re.IGNORECASE)
         if m_added:
             info["added_count"] = int(m_added.group(1))
 
-        if "chưa có phụ đề" in line and "thử lại" in line:
-            info["retries"] += 1
+        if "Tạm dừng quét kênh" in line:
+            info["circuit_breakers"].append(line)
 
-        if any(tag in line for tag in ("[ERR]", "[LỖI]")):
-            short = line[:140]
+        m_fail = re.search(r"(?:Chưa thể phân tích video|Không thể phân tích video qua Gemini)\s*\(([^)]+)\)", line)
+        if m_fail:
+            reason = m_fail.group(1).strip()
+            label = f"{current_video[:60]} ({reason})" if current_video else line[:100]
+            info["failed_videos"].append(label)
+
+        is_err = any(tag in line for tag in ("[ERR]", "[LỖI]"))
+        is_warn = any(tag in line for tag in ("[WARN]", "[CẢNH BÁO]", "[DEBUG yt-dlp", "[DEBUG audio"))
+        if is_err or is_warn:
+            short = line.lstrip("-> ").strip()[:150]
             if short not in seen_issues:
                 seen_issues.add(short)
-                info["errors"].append(short)
-        elif any(tag in line for tag in ("[WARN]", "[CẢNH BÁO]")):
-            short = line[:140]
-            if short not in seen_issues:
-                seen_issues.add(short)
-                info["warnings"].append(short)
+                target = info["errors"] if is_err else info["warnings"]
+                target.append(short)
 
     return info
 
 
-def format_vnd(val) -> str:
-    """Định dạng số nguyên VNĐ/kg ngắn gọn (vd: 60.000đ)."""
-    if isinstance(val, (int, float)) and val > 0:
-        return f"{int(val):,}".replace(",", ".") + "đ"
-    return "—"
+def _midpoint(avg: dict, low_key: str, high_key: str | None) -> float | None:
+    """Tính giá đại diện (trung điểm hoặc giá đơn) để so sánh biến động giữa 2 ngày."""
+    low = avg.get(low_key)
+    high = avg.get(high_key) if high_key else None
+    vals = [v for v in (low, high) if isinstance(v, (int, float)) and v > 0]
+    return sum(vals) / len(vals) if vals else None
+
+
+def format_vnd(val: float | int | None, compact: bool = False) -> str:
+    """Định dạng VNĐ/kg (vd: 60.000đ hoặc 60k)."""
+    if not isinstance(val, (int, float)) or val <= 0:
+        return "—"
+    if compact:
+        k = val / 1000
+        return f"{int(k)}k" if k.is_integer() else f"{k:.1f}k"
+    return f"{int(val):,}".replace(",", ".") + "đ"
+
+
+def _format_variety_line(name: str, avg: dict, prev_avg: dict, low_key: str, high_key: str | None) -> str:
+    """Format 1 dòng giá kèm biến động (+/-) so với ngày trước cho 1 giống sầu riêng."""
+    low = avg.get(low_key)
+    high = avg.get(high_key) if high_key else None
+    if high_key and low and high and low != high:
+        price_str = f"{format_vnd(low, compact=True)}–{format_vnd(high, compact=True)}"
+    elif high_key and (low or high):
+        price_str = format_vnd(high or low, compact=True)
+    else:
+        price_str = format_vnd(low, compact=True)
+
+    delta_str = ""
+    cur_mid = _midpoint(avg, low_key, high_key)
+    prev_mid = _midpoint(prev_avg, low_key, high_key) if prev_avg else None
+    if cur_mid and prev_mid:
+        diff = cur_mid - prev_mid
+        if abs(diff) >= 500:
+            sign = "+" if diff > 0 else "-"
+            delta_str = f" ({sign}{format_vnd(abs(diff), compact=True)})"
+
+    return f"{name}: {price_str}{delta_str}"
 
 
 def collect_market_snapshot() -> dict:
-    """Đọc dữ liệu thị trường ngày mới nhất và số tin hôm nay."""
+    """Đọc dữ liệu thị trường mới nhất (đủ 6 giống) và thống kê số tin hôm nay."""
     latest = load_json(LATEST_FILE, {})
-    today_key = datetime.now(VN_TZ).strftime("%Y-%m-%d")
+    now_vn = datetime.now(VN_TZ)
+    today_key = now_vn.strftime("%Y-%m-%d")
     today_sources = load_json(SOURCES_DIR / f"{today_key}.json", [])
-    latest_day = latest.get("latest_day") or today_key
-    day_obj = latest.get("days", {}).get(latest_day, {})
-    avg = day_obj.get("daily_average", {})
+    available_days = latest.get("available_days", [])
+    latest_day = latest.get("latest_day") or (available_days[0] if available_days else today_key)
+
+    days_map = latest.get("days", {})
+    avg = days_map.get(latest_day, {}).get("daily_average", {})
+    prev_day = next((d for d in available_days if d < latest_day), None)
+    prev_avg = days_map.get(prev_day, {}).get("daily_average", {}) if prev_day else {}
+
+    variety_lines = [
+        _format_variety_line(name, avg, prev_avg, low_k, high_k)
+        for name, low_k, high_k in VARIETY_SPECS
+    ]
 
     return {
+        "now_vn_str": now_vn.strftime("%H:%M %d/%m/%Y"),
+        "now_hour_vn": now_vn.hour,
         "today_key": today_key,
         "today_news_count": len(today_sources) if isinstance(today_sources, list) else 0,
         "latest_day": latest_day,
-        "ri6_range": f"{format_vnd(avg.get('ri6_b'))} – {format_vnd(avg.get('ri6_a'))}",
-        "thai_range": f"{format_vnd(avg.get('monthong_b'))} – {format_vnd(avg.get('monthong_a'))}",
+        "prev_day": prev_day,
+        "variety_lines": variety_lines,
     }
 
 
-def write_step_summary(workflow_name: str, job_status: str, log_info: dict, snap: dict) -> None:
-    """Ghi bảng tóm tắt Markdown vào $GITHUB_STEP_SUMMARY nếu chạy trên GitHub Actions."""
+def _describe_commit_status(commit_status: str, job_status: str) -> str:
+    if job_status != "success" and commit_status != "pushed":
+        return "Chưa đồng bộ do job lỗi"
+    mapping = {
+        "pushed": "Đã commit & push (Cloudflare đang build)",
+        "no_changes": "Không có dữ liệu mới để commit",
+    }
+    return mapping.get(commit_status, "Đã kiểm tra")
+
+
+def _collect_proactive_alerts(job_status: str, log_info: dict, snap: dict, is_update_job: bool) -> list[str]:
+    """Tổng hợp các cảnh báo vận hành quan trọng để không bỏ sót lỗi ngầm."""
+    alerts = []
+    if job_status != "success":
+        alerts.append(f"Workflow dừng với trạng thái: {job_status}")
+    if log_info["circuit_breakers"]:
+        alerts.append(f"Circuit Breaker kích hoạt trên {len(log_info['circuit_breakers'])} kênh")
+    if log_info["failed_videos"]:
+        alerts.append(f"{len(log_info['failed_videos'])} video lỗi (đang giữ để thử lại sau)")
+    if is_update_job and snap["now_hour_vn"] >= 12 and snap["today_news_count"] == 0:
+        alerts.append(f"Đã {snap['now_vn_str']} nhưng hôm nay vẫn 0 bản tin!")
+    return alerts
+
+
+def write_step_summary(
+    workflow_name: str,
+    trigger_event: str,
+    job_status: str,
+    commit_status: str,
+    log_info: dict,
+    snap: dict,
+    alerts: list[str],
+) -> None:
+    """Ghi bảng tóm tắt đầy đủ vào $GITHUB_STEP_SUMMARY."""
     summary_path = os.getenv("GITHUB_STEP_SUMMARY", "").strip()
     if not summary_path:
         return
 
     added = log_info["added_count"]
-    added_str = f"{added} bản tin" if added is not None else "Không xác định"
-    status_badge = "✅ Thành công" if job_status == "success" else f"❌ Thất bại ({job_status})"
+    added_str = f"+{added} bản tin" if added is not None else "Không xác định"
+    status_badge = "✅ Thành công" if (job_status == "success" and not alerts) else f"⚠️ {job_status}"
+    if job_status != "success":
+        status_badge = f"❌ Thất bại ({job_status})"
 
     lines = [
         f"## 🍈 Báo cáo: {workflow_name}",
         "",
-        "| Chỉ số | Giá trị |",
+        "| Hạng mục | Chi tiết |",
         "| :--- | :--- |",
-        f"| **Trạng thái Job** | {status_badge} |",
-        f"| **Bản tin mới thêm** | **{added_str}** |",
-        f"| **Tổng tin ngày `{snap['today_key']}`** | {snap['today_news_count']} tin |",
-        f"| **Ngày dữ liệu mới nhất** | `{snap['latest_day']}` |",
-        f"| **Ri6 / Thái TB (`{snap['latest_day']}`)** | {snap['ri6_range']} / {snap['thai_range']} |",
-        f"| **Cảnh báo / Lỗi log** | {len(log_info['warnings'])} cảnh báo, {len(log_info['errors'])} lỗi |",
+        f"| **Trạng thái / Nguồn** | {status_badge} (`{trigger_event}` lúc {snap['now_vn_str']} ICT) |",
+        f"| **Phạm vi quét** | {log_info['channels_scanned']} kênh · {log_info['videos_checked']} video mới |",
+        f"| **Bản tin thêm mới** | **{added_str}** (Hôm nay `{snap['today_key']}`: **{snap['today_news_count']} tin**) |",
+        f"| **Phương thức bóc tách** | Thành công: {log_info['extracted_success']} · Audio: {log_info['audio_fallback']} · Regex cứu nguy: {log_info['regex_rescued']} · Bỏ qua: {log_info['non_price_skipped']} |",
+        f"| **Đồng bộ Git & Cloudflare** | {_describe_commit_status(commit_status, job_status)} |",
+        f"| **Cảnh báo / Lỗi log** | {len(log_info['warnings'])} cảnh báo · {len(log_info['errors'])} lỗi |",
+        "",
+        f"### 📊 Giá thị trường ngày `{snap['latest_day']}` (6 giống)",
+        "- " + " | ".join(snap["variety_lines"]),
     ]
 
-    if log_info["errors"] or log_info["warnings"]:
-        lines.extend(["", "### ⚠️ Chi tiết cảnh báo / lỗi nổi bật"])
-        for msg in (log_info["errors"] + log_info["warnings"])[:8]:
+    if log_info["added_titles"]:
+        lines.extend(["", "### 🆕 Bản tin vừa thu thập trong phiên"])
+        lines.extend(f"- {t}" for t in log_info["added_titles"][:8])
+
+    if alerts or log_info["failed_videos"] or log_info["errors"] or log_info["warnings"]:
+        lines.extend(["", "### 🚨 Cảnh báo & Lỗi chi tiết"])
+        for a in alerts:
+            lines.append(f"- **Cảnh báo:** {a}")
+        for fv in log_info["failed_videos"][:8]:
+            lines.append(f"- **Video lỗi:** `{fv}`")
+        for msg in (log_info["errors"] + log_info["warnings"])[:10]:
             lines.append(f"- `{msg}`")
 
     try:
@@ -127,38 +263,60 @@ def write_step_summary(workflow_name: str, job_status: str, log_info: dict, snap
 
 
 def build_telegram_html(
-    workflow_name: str, job_status: str, run_url: str, log_info: dict, snap: dict
+    workflow_name: str,
+    trigger_event: str,
+    job_status: str,
+    commit_status: str,
+    run_url: str,
+    log_info: dict,
+    snap: dict,
+    alerts: list[str],
 ) -> str:
-    """Tạo nội dung thông báo HTML an toàn cho Telegram."""
+    """Tạo tin nhắn HTML chi tiết, dễ đọc trên điện thoại và giới hạn dưới 4096 ký tự."""
     if job_status != "success":
-        header_icon, status_text = "❌", f"THẤT BẠI ({job_status})"
-    elif log_info["errors"]:
-        header_icon, status_text = "⚠️", f"Xong nhưng có {len(log_info['errors'])} lỗi"
+        icon, status_text = "❌", f"THẤT BẠI ({job_status})"
+    elif log_info["errors"] or alerts:
+        icon, status_text = "⚠️", "Hoàn tất kèm cảnh báo"
     else:
-        header_icon, status_text = "✅", "Hoàn tất ổn định"
+        icon, status_text = "✅", "Hoàn tất ổn định"
 
     added = log_info["added_count"]
-    added_text = f"<b>+{added} bản tin mới</b>" if added is not None else "Chưa rõ"
+    added_text = f"<b>+{added} bản tin</b>" if added is not None else "Chưa rõ"
+    sync_text = _describe_commit_status(commit_status, job_status)
 
-    parts = [
-        f"{header_icon} <b>{html.escape(workflow_name)}</b>",
+    lines = [
+        f"{icon} <b>{html.escape(workflow_name)}</b> ({html.escape(trigger_event)} · {snap['now_vn_str']})",
         f"• Trạng thái: <b>{html.escape(status_text)}</b>",
-        f"• Kết quả phiên: {added_text} (Hôm nay {snap['today_key']}: <b>{snap['today_news_count']} tin</b>)",
-        f"• Dữ liệu <code>{html.escape(snap['latest_day'])}</code>: Ri6 <b>{html.escape(snap['ri6_range'])}</b> | Thái <b>{html.escape(snap['thai_range'])}</b>",
+        f"• Quét: <b>{log_info['channels_scanned']}</b> kênh / <b>{log_info['videos_checked']}</b> video → {added_text} (Hôm nay: <b>{snap['today_news_count']} tin</b>)",
+        f"• Nguồn xử lý: Audio <b>{log_info['audio_fallback']}</b> | Regex dự phòng <b>{log_info['regex_rescued']}</b> | Bỏ qua <b>{log_info['non_price_skipped']}</b>",
+        f"• Deploy: {html.escape(sync_text)}",
     ]
 
-    if log_info["warnings"] or log_info["errors"]:
-        parts.append(
-            f"• Log: {len(log_info['warnings'])} cảnh báo, {len(log_info['errors'])} lỗi"
-        )
-        top_issues = (log_info["errors"] + log_info["warnings"])[:2]
-        for issue in top_issues:
-            parts.append(f"  └ <code>{html.escape(issue)}</code>")
+    if log_info["added_titles"]:
+        lines.append("")
+        lines.append("🆕 <b>Bản tin mới thêm:</b>")
+        for t in log_info["added_titles"][:4]:
+            lines.append(f"  • {html.escape(t)}")
+        if len(log_info["added_titles"]) > 4:
+            lines.append(f"  • <i>...và {len(log_info['added_titles']) - 4} tin khác</i>")
+
+    lines.extend(["", f"📊 <b>Giá ngày {html.escape(snap['latest_day'])} (6 giống):</b>"])
+    lines.extend(f"  • {html.escape(v)}" for v in snap["variety_lines"])
+
+    if alerts or log_info["failed_videos"] or log_info["errors"] or log_info["warnings"]:
+        lines.extend(["", f"🚨 <b>Cảnh báo & Lỗi ({len(log_info['errors'])} lỗi, {len(log_info['warnings'])} warn):</b>"])
+        for a in alerts:
+            lines.append(f"  • <b>{html.escape(a)}</b>")
+        for fv in log_info["failed_videos"][:3]:
+            lines.append(f"  • Fail: <code>{html.escape(fv)}</code>")
+        for issue in (log_info["errors"] + log_info["warnings"])[:3]:
+            lines.append(f"  └ <code>{html.escape(issue)}</code>")
 
     if run_url:
-        parts.append(f'🔗 <a href="{html.escape(run_url)}">Xem chi tiết GitHub Actions</a>')
+        lines.extend(["", f'🔗 <a href="{html.escape(run_url)}">Xem log chi tiết trên GitHub Actions</a>'])
 
-    return "\n".join(parts)
+    msg = "\n".join(lines)
+    return msg[:3950] + "\n..." if len(msg) > 4000 else msg
 
 
 def send_telegram_message(token: str, chat_id: str, thread_id: str, html_text: str) -> None:
@@ -185,17 +343,19 @@ def send_telegram_message(token: str, chat_id: str, thread_id: str, html_text: s
 
 def main() -> None:
     workflow_name = os.getenv("WORKFLOW_NAME", "Gia Sau Rieng Workflow").strip()
+    trigger_event = os.getenv("TRIGGER_EVENT", "manual").strip()
     job_status = os.getenv("JOB_STATUS", "success").strip()
+    commit_status = os.getenv("COMMIT_STATUS", "").strip()
     run_url = os.getenv("RUN_URL", "").strip()
     log_file = os.getenv("LOG_FILE", "").strip()
 
+    is_update_job = "cập nhật" in workflow_name.lower() or "update" in workflow_name.lower()
     log_info = parse_run_log(log_file)
     snap = collect_market_snapshot()
+    alerts = _collect_proactive_alerts(job_status, log_info, snap, is_update_job)
 
-    # 1. Luôn xuất bảng tổng kết lên GitHub Actions Summary
-    write_step_summary(workflow_name, job_status, log_info, snap)
+    write_step_summary(workflow_name, trigger_event, job_status, commit_status, log_info, snap, alerts)
 
-    # 2. Gửi Telegram nếu đã cấu hình đủ Token & Chat ID
     token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
     thread_id = os.getenv("TELEGRAM_THREAD_ID", "").strip()
@@ -204,7 +364,9 @@ def main() -> None:
         print("[INFO] Chưa cấu hình TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID. Bỏ qua gửi Telegram.")
         return
 
-    msg = build_telegram_html(workflow_name, job_status, run_url, log_info, snap)
+    msg = build_telegram_html(
+        workflow_name, trigger_event, job_status, commit_status, run_url, log_info, snap, alerts
+    )
     send_telegram_message(token, chat_id, thread_id, msg)
 
 
