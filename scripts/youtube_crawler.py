@@ -294,10 +294,30 @@ def fetch_all_channel_videos(channel_id: str, handle: str = "") -> list:
     return combined
 
 
+YTDLP_PLAYER_CLIENTS = ["android_vr", "ios", "tv_embedded", "android", "mweb"]
+
+
+def _fetch_watch_description(video_id: str, min_len: int = 120) -> str:
+    """Lấy mô tả chi tiết từ trang watch YouTube (ít bị chặn hơn stream/caption trên IP cloud)."""
+    try:
+        resp = safe_requests_get(f"https://www.youtube.com/watch?v={video_id}", timeout=12)
+        if not resp or resp.status_code != 200:
+            return ""
+        m = re.search(r'"shortDescription":"((?:[^"\\]|\\.)*)"', resp.text)
+        if not m:
+            return ""
+        desc = json.loads(f'"{m.group(1)}"').strip()
+        if len(desc) >= min_len:
+            return f"[Nội dung mô tả video]: {desc}"
+    except Exception:
+        pass
+    return ""
+
+
 def get_transcript_via_ytdlp(video_id: str) -> str:
     """
     Fallback trích xuất phụ đề tiếng Việt bằng yt-dlp khi YouTube chặn IP datacenter/cloud.
-    Cấu hình chống bot: android player client + skip webpage/configs.
+    Xoay vòng các player_client chống bot và fallback sang mô tả video nếu bị chặn caption.
     """
     tmpdir = tempfile.mkdtemp(prefix="ytdlp_sub_")
     try:
@@ -307,10 +327,11 @@ def get_transcript_via_ytdlp(video_id: str) -> str:
             "writesubtitles": True,
             "writeautomaticsub": True,
             "subtitleslangs": ["vi"],
+            "socket_timeout": 15,
             "extractor_args": {
                 "youtube": {
-                    "player_client": ["android"],
-                    "player_skip": ["webpage", "configs"]
+                    "player_client": YTDLP_PLAYER_CLIENTS,
+                    "player_skip": ["webpage", "configs"],
                 }
             },
             "quiet": True,
@@ -337,14 +358,15 @@ def get_transcript_via_ytdlp(video_id: str) -> str:
                 print(f"        -> [yt-dlp fallback] Thành công trích xuất {len(result)} ký tự phụ đề!")
                 return result
 
-        # Dự phòng bổ sung: Nếu không có file sub, trích xuất phần mô tả video (description)
+        # Dự phòng: lấy mô tả từ yt-dlp info nếu đủ dài
         try:
             info_opts = {
                 "skip_download": True,
+                "socket_timeout": 15,
                 "extractor_args": {
                     "youtube": {
-                        "player_client": ["android"],
-                        "player_skip": ["webpage", "configs"]
+                        "player_client": YTDLP_PLAYER_CLIENTS,
+                        "player_skip": ["webpage", "configs"],
                     }
                 },
                 "quiet": True,
@@ -353,7 +375,7 @@ def get_transcript_via_ytdlp(video_id: str) -> str:
             with yt_dlp.YoutubeDL(info_opts) as ydl:
                 info = ydl.extract_info(f"https://www.youtube.com/watch?v={video_id}", download=False)
                 desc = (info.get("description") or "").strip()
-                if desc and len(desc) > 30:
+                if len(desc) >= 120:
                     print(f"        -> [yt-dlp fallback] Trích xuất {len(desc)} ký tự từ mô tả video!")
                     return f"[Nội dung mô tả video]: {desc}"
         except Exception:
@@ -362,32 +384,50 @@ def get_transcript_via_ytdlp(video_id: str) -> str:
         print(f"        [DEBUG yt-dlp fallback] {type(e).__name__}: {e}")
     finally:
         shutil.rmtree(tmpdir, ignore_errors=True)
+
+    # Dự phòng cuối cho phụ đề: đọc trực tiếp shortDescription từ watch HTML
+    watch_desc = _fetch_watch_description(video_id, min_len=120)
+    if watch_desc:
+        print(f"        -> [watch HTML fallback] Trích xuất {len(watch_desc)} ký tự từ mô tả video!")
+        return watch_desc
     return ""
 
 
 def download_video_audio(video_id: str) -> str:
     """
     Tải luồng âm thanh nén nhẹ (~1-2MB) bằng yt-dlp khi YouTube chặn lấy phụ đề.
-    Dùng để gửi trực tiếp cho Gemini Multimodal nghe và bóc tách giá chuẩn xác.
+    Áp dụng đa player_client chống bot (android_vr/ios/tv_embedded) cho môi trường cloud IP.
     """
     tmpdir = tempfile.mkdtemp(prefix="ytdlp_audio_")
     try:
         import yt_dlp
         outtmpl = os.path.join(tmpdir, "%(id)s.%(ext)s")
-        ydl_opts = {
-            "format": "ba[ext=m4a]/140/139/ba/b",
-            "outtmpl": outtmpl,
-            "quiet": True,
-            "no_warnings": True,
-            "max_filesize": 25 * 1024 * 1024,
-        }
-        with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-            ydl.download([f"https://www.youtube.com/watch?v={video_id}"])
-        files = glob.glob(os.path.join(tmpdir, "*"))
-        if files:
-            return files[0]
+        for client_group in (["android_vr", "ios"], ["tv_embedded", "android"], ["mweb"]):
+            ydl_opts = {
+                "format": "ba[ext=m4a]/140/139/ba/b",
+                "outtmpl": outtmpl,
+                "socket_timeout": 20,
+                "extractor_args": {
+                    "youtube": {
+                        "player_client": client_group,
+                        "player_skip": ["webpage", "configs"],
+                    }
+                },
+                "quiet": True,
+                "no_warnings": True,
+                "max_filesize": 25 * 1024 * 1024,
+            }
+            try:
+                with yt_dlp.YoutubeDL(ydl_opts) as ydl:
+                    ydl.download([f"https://www.youtube.com/watch?v={video_id}"])
+                files = glob.glob(os.path.join(tmpdir, "*"))
+                if files:
+                    return files[0]
+            except Exception as e:
+                print(f"        [DEBUG audio download ({','.join(client_group)})] {type(e).__name__}: {e}")
     except Exception as e:
         print(f"        [DEBUG audio download] {type(e).__name__}: {e}")
+    shutil.rmtree(tmpdir, ignore_errors=True)
     return ""
 
 
