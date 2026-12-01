@@ -1,0 +1,68 @@
+[
+  {
+    "video_id": "CFYlHESy1JU",
+    "title": "giá sầu riêng hôm nay 2/12/2026 tình hình sầu riêng thái đang tăng, sầu riêng miền tây",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=CFYlHESy1JU",
+    "published_at": "2026-12-01T16:40:16+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật giá sầu riêng tại các kho ở Miền Tây ngày 2/12/2026. Sầu riêng Thái loại A đạt 124.000 đ/kg, loại B 104.000 đ/kg; Ri6 loại A 74.000 đ/kg, loại B 59.000 đ/kg.",
+    "prices": {
+      "ri6_a": 64000,
+      "ri6_b": 59000,
+      "monthong_a": 109000,
+      "monthong_b": 104000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Thị trường sầu riêng Thái đang có xu hướng tăng giá mạnh tại các kho Miền Tây."
+  },
+  {
+    "video_id": "sksUMXe3nS0",
+    "title": "Giá sầu riêng hôm nay ngày 2/12/2026, thị trường sầu riêng, sầu riêng miền tây, thái, Musaking",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=sksUMXe3nS0",
+    "published_at": "2026-12-01T18:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại Cai Lậy, Tiền Giang ngày 2/12/2026: Thái loại A từ 120.000 - 125.000 đ/kg, loại B từ 100.000 - 105.000 đ/kg; Ri6 loại A 73.000 - 74.000 đ/kg, loại B 58.000 - 59.000 đ/kg; Musang King và Chuồng Bò có mức giá ổn định theo từng loại.",
+    "prices": {
+      "ri6_a": 59000,
+      "ri6_b": 58000,
+      "monthong_a": 110000,
+      "monthong_b": 105000,
+      "musang_king": 110000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Thị trường thu mua sầu riêng ổn định, hàng đẹp tuyển chọn có giá tốt."
+  },
+  {
+    "video_id": "-tJdZhXD_-o",
+    "title": "Giá Sầu Riêng Hôm Nay 02/12/2026: Giữ Đà Đi Lên, Hàng Thái BỨT PHÁ +2.500Đ/KG Hôm Nay",
+    "channel_name": "Giá Nông Sản 47",
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "video_url": "https://www.youtube.com/watch?v=-tJdZhXD_-o",
+    "published_at": "2026-12-02T04:20:11+07:00",
+    "region": "Chung",
+    "summary": "Bản tin ngày 02/12/2026 ghi nhận giá sầu riêng tăng mạnh, đặc biệt ở Đồng bằng sông Cửu Long với Thái loại A đạt 120.000 - 130.000 đ/kg.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 105000,
+      "monthong_b": 100000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Giá sầu riêng tiếp tục giữ đà đi lên, hàng Thái bứt phá do sức mua và lực kéo từ thị trường miền Tây."
+  }
+]
