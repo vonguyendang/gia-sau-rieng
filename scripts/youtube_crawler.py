@@ -379,6 +379,25 @@ def fetch_all_channel_videos(channel_id: str, handle: str = "", max_items: int =
 
 
 YTDLP_PLAYER_CLIENTS = ["android_vr", "ios", "tv_embedded", "android", "mweb"]
+_COOKIE_FILE_PATH = None
+
+
+def _get_ytdlp_cookiefile():
+    """Ghi nội dung secret YOUTUBE_COOKIES (nếu có) ra file tạm một lần để yt-dlp dùng."""
+    global _COOKIE_FILE_PATH
+    if _COOKIE_FILE_PATH and os.path.exists(_COOKIE_FILE_PATH):
+        return _COOKIE_FILE_PATH
+    raw = os.getenv("YOUTUBE_COOKIES", "").strip()
+    if not raw:
+        return None
+    try:
+        cookie_path = os.path.join(tempfile.gettempdir(), "gia_sr_yt_cookies.txt")
+        with open(cookie_path, "w", encoding="utf-8") as f:
+            f.write(raw + "\n")
+        _COOKIE_FILE_PATH = cookie_path
+        return cookie_path
+    except Exception:
+        return None
 
 
 def _fetch_watch_description(video_id: str, min_len: int = 120) -> str:
@@ -427,6 +446,9 @@ def get_transcript_via_ytdlp(video_id: str) -> str:
             "no_warnings": True,
             "outtmpl": os.path.join(tmpdir, "%(id)s"),
         }
+        cookie_file = _get_ytdlp_cookiefile()
+        if cookie_file:
+            ydl_opts["cookiefile"] = cookie_file
         with yt_dlp.YoutubeDL(ydl_opts) as ydl:
             ydl.download([f"https://www.youtube.com/watch?v={video_id}"])
 
@@ -505,6 +527,9 @@ def download_video_audio(video_id: str) -> str:
                 "no_warnings": True,
                 "max_filesize": 25 * 1024 * 1024,
             }
+            cookie_file = _get_ytdlp_cookiefile()
+            if cookie_file:
+                ydl_opts["cookiefile"] = cookie_file
             try:
                 with yt_dlp.YoutubeDL(ydl_opts) as ydl:
                     ydl.download([f"https://www.youtube.com/watch?v={video_id}"])
