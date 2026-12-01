@@ -311,6 +311,44 @@ Dự án có **2 workflow độc lập**, bạn sẽ thực hiện bấm **Creat
 
 ---
 
+### Bước 1.5: Cập nhật Hình ảnh & Thông tin Giới thiệu cho Bot (Khuyên dùng)
+
+Để bot hiển thị chuyên nghiệp khi bấm xem hồ sơ hoặc chia sẻ vào nhóm/Supergroup, mở **`@BotFather`** $\rightarrow$ gửi `/mybots` $\rightarrow$ chọn bot vừa tạo $\rightarrow$ **Edit Bot** (hoặc gõ trực tiếp các lệnh sau):
+
+#### 1. Bộ hình ảnh chuẩn dự án (tải về từ repo)
+
+| Loại ảnh | Lệnh `@BotFather` | Kích thước chuẩn | Xem trước & Tải file |
+| :--- | :--- | :---: | :--- |
+| **Ảnh đại diện (Botpic)** | `/setuserpic` | `512 × 512 px` | ![Avatar Giá Sầu Riêng Bot](images/telegram-bot-avatar.png) <br> [`docs/images/telegram-bot-avatar.png`](images/telegram-bot-avatar.png) |
+| **Ảnh banner giới thiệu (Description Picture)** | `/setdescriptionpic` | `640 × 360 px` | ![Banner Giá Sầu Riêng Bot](images/telegram-bot-description.png) <br> [`docs/images/telegram-bot-description.png`](images/telegram-bot-description.png) |
+
+*(Lưu ý: Telegram yêu cầu đúng chuẩn **`640 × 360 px`** cho `/setdescriptionpic` — file trong repo đã được căn đúng kích thước này, khi gửi vào `@BotFather` nhớ bỏ chọn nén ảnh hoặc gửi dưới dạng Photo/File chuẩn).*
+
+#### 2. Nội dung giới thiệu chuẩn (Copy & Dán vào `@BotFather`)
+
+* **Tên hiển thị (`/setname`):**
+  ```text
+  Giá Sầu Riêng Bot
+  ```
+* **Giới thiệu ngắn ở trang hồ sơ (`/setabouttext` — tối đa 120 ký tự):**
+  ```text
+  Bot giám sát tự động & báo giá sầu riêng cắt xô tại vườn (6 giống) từ YouTube qua GitHub Actions + Gemini AI.
+  ```
+* **Mô tả chi tiết ở màn hình chào (`/setdescription` — tối đa 512 ký tự):**
+  ```text
+  🍈 GIÁ SẦU RIÊNG BOT — GIÁM SÁT & BÁO GIÁ TỰ ĐỘNG 24/7
+
+  Bot tự động gửi báo cáo sau mỗi phiên chạy GitHub Actions:
+  • Bảng giá cắt xô tại vườn đủ 6 giống: Ri6, Thái (Monthong), Musang King, Black Thorn, Chuồng Bò, Sáu Hữu (kèm tăng/giảm so với phiên trước).
+  • Thống kê số kênh quét, bản tin mới thu thập, số video xử lý qua Text/Audio/Regex.
+  • Cảnh báo tức thì khi hôm nay 0 tin, YouTube chặn hoặc Gemini API lỗi.
+  • Báo cáo lịch sử backfill & dọn dẹp workflow.
+
+  🌐 Website: https://giasr.dangvo.io.vn
+  ```
+
+---
+
 ### Bước 2: Lấy `TELEGRAM_CHAT_ID` (và `TELEGRAM_THREAD_ID` nếu gửi vào Topic)
 
 * **Cách 1: Dành cho chat cá nhân (Nhanh nhất):**
@@ -360,3 +398,27 @@ Cả 3 workflow (`.github/workflows/update_prices.yml`, `.github/workflows/backf
   * Bảng giá ngày mới nhất **đủ 6 giống sầu riêng** (Ri6, Thái, Musang King, Black Thorn, Chuồng Bò, Sáu Hữu) kèm chênh lệch so với phiên trước.
   * Cảnh báo chủ động khi hôm nay vẫn `0 tin` sau 12h trưa, Circuit Breaker kích hoạt, danh sách video lỗi chờ quét lại và tóm tắt lỗi `[WARN]`/`[ERR]`.
   * Hỗ trợ gửi đúng vào **Topic** trong Supergroup qua `TELEGRAM_THREAD_ID`, không bao giờ làm gián đoạn pipeline nếu mạng Telegram lỗi.
+
+#### Mẫu tin nhắn Bot gửi về Telegram sau mỗi phiên chạy
+
+```text
+✅ Cập nhật giá sầu riêng tự động (schedule · 11:36 01/12/2026)
+• Trạng thái: Hoàn tất ổn định
+• Quét: 7 kênh / 4 video → +3 bản tin (Hôm nay: 5 tin)
+• Nguồn xử lý: Audio 1 | Regex dự phòng 0 | Bỏ qua 1
+• Deploy: Đã commit & push (Cloudflare đang build)
+
+🆕 Bản tin mới thêm:
+  • giá sầu riêng trưa nay ngày 01/12/2026 (ID: abc123)
+  • Giá sầu riêng hôm nay 1/12/2026 miền tây (ID: def456)
+
+📊 Giá ngày 2026-12-01 (6 giống):
+  • Ri6: 55k–58.5k (-0.8k)
+  • Thái: 95k–100k (-5k)
+  • Musang King: 110k (-5k)
+  • Black Thorn: 130k (-5k)
+  • Chuồng Bò: 48.5k (-4.5k)
+  • Sáu Hữu: 60k (-5k)
+
+🔗 Xem log chi tiết trên GitHub Actions
+```
