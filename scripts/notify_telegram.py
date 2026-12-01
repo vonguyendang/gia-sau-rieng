@@ -45,8 +45,8 @@ def parse_run_log(log_path: str) -> dict:
         "added_titles": [],
         "failed_videos": [],
         "circuit_breakers": [],
-        "errors": [],
-        "warnings": [],
+        "errors": {},  # Chuyển sang dict để đếm: { "nội dung": count }
+        "warnings": {},
     }
     if not log_path or not os.path.exists(log_path):
         return info
@@ -57,7 +57,6 @@ def parse_run_log(log_path: str) -> dict:
     except Exception:
         return info
 
-    seen_issues = set()
     current_video = None
 
     for raw_line in lines:
@@ -102,11 +101,17 @@ def parse_run_log(log_path: str) -> dict:
         is_err = any(tag in line for tag in ("[ERR]", "[LỖI]"))
         is_warn = any(tag in line for tag in ("[WARN]", "[CẢNH BÁO]", "[DEBUG yt-dlp", "[DEBUG audio"))
         if is_err or is_warn:
-            short = line.lstrip("-> ").strip()[:150]
-            if short not in seen_issues:
-                seen_issues.add(short)
-                target = info["errors"] if is_err else info["warnings"]
-                target.append(short)
+            display_line = line.lstrip("-> ").strip()
+            # Chuẩn hóa để gom nhóm các lỗi giống nhau (regex loại bỏ thời gian, số lần thử...)
+            # Ví dụ: "Tự động chờ 10.0s... (lần 1/3)" -> "Tự động chờ ...s... (lần ...)"
+            pattern = display_line
+            pattern = re.sub(r"\d+\.\ds", "...s", pattern)
+            pattern = re.sub(r"lần \d+/\d+", "lần ...", pattern)
+            pattern = re.sub(r"ERROR: \[youtube\] [^:]+:", "ERROR: [youtube] ID:", pattern)
+            
+            key = pattern[:150]
+            target = info["errors"] if is_err else info["warnings"]
+            target[key] = target.get(key, 0) + 1
 
     return info
 
@@ -307,10 +312,23 @@ def build_telegram_html(
         lines.extend(["", f"🚨 <b>Cảnh báo & Lỗi ({len(log_info['errors'])} lỗi, {len(log_info['warnings'])} warn):</b>"])
         for a in alerts:
             lines.append(f"  • <b>{html.escape(a)}</b>")
-        for fv in log_info["failed_videos"][:3]:
+        for fv in log_info["failed_videos"][:6]:
             lines.append(f"  • Fail: <code>{html.escape(fv)}</code>")
-        for issue in (log_info["errors"] + log_info["warnings"])[:3]:
+        if len(log_info["failed_videos"]) > 6:
+            lines.append(f"  • <i>...và {len(log_info['failed_videos']) - 6} video lỗi khác</i>")
+
+        # Lấy danh sách để hiển thị: liệt kê lỗi/cảnh báo kèm số lần (nếu >1)
+        issues = []
+        for msg, count in (list(log_info["errors"].items()) + list(log_info["warnings"].items()))[:5]:
+            label = f"{msg} (x{count})" if count > 1 else msg
+            issues.append(label)
+        
+        for issue in issues:
             lines.append(f"  └ <code>{html.escape(issue)}</code>")
+        
+        total_issues = sum(log_info["errors"].values()) + sum(log_info["warnings"].values())
+        if total_issues > 5:
+            lines.append(f"  └ <i>...và {total_issues - 5} cảnh báo khác</i>")
 
     if run_url:
         lines.extend(["", f'🔗 <a href="{html.escape(run_url)}">Xem log chi tiết trên GitHub Actions</a>'])
