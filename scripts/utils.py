@@ -172,11 +172,12 @@ def safe_requests_get(url: str, timeout: int = 15, max_retries: int = 3):
 def is_durian_title(title: str) -> bool:
     """
     Lọc nghiêm ngặt: Tiêu đề video BẮT BUỘC phải chứa chữ 'sầu riêng' hoặc 'sau rieng'
-    (chấp nhận mọi biến thể có dấu/không dấu/hoa/thường). Tuyệt đối bỏ qua video mít, ớt, phân bón.
+    (bỏ qua các tag @handle kênh như @SAURIENGMIENTAY để tránh ăn nhầm video chăm sóc cây).
     """
     if not title:
         return False
-    return bool(DURIAN_TITLE_REGEX.search(title))
+    cleaned = re.sub(r"@\S+", "", title)
+    return bool(DURIAN_TITLE_REGEX.search(cleaned))
 
 
 def has_durian_content(title: str, transcript: str = "") -> bool:

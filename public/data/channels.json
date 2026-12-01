@@ -54,7 +54,7 @@
     "name": "Sầu Riêng Miền Tây",
     "region": "Miền Tây",
     "priority": 2,
-    "enabled": true
+    "enabled": false
   },
   {
     "channel_id": "UCPYUL42YnHLrL2NqxIuqV7w",

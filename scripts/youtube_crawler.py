@@ -18,7 +18,7 @@ import shutil
 from datetime import datetime, timezone
 import xml.etree.ElementTree as ET
 
-from utils import safe_requests_get, parse_relative_time, VN_TZ
+from utils import get_safe_headers, safe_requests_get, parse_relative_time, VN_TZ
 
 # Kiểm tra thư viện phụ thuộc
 try:
@@ -298,10 +298,15 @@ YTDLP_PLAYER_CLIENTS = ["android_vr", "ios", "tv_embedded", "android", "mweb"]
 
 
 def _fetch_watch_description(video_id: str, min_len: int = 120) -> str:
-    """Lấy mô tả chi tiết từ trang watch YouTube (ít bị chặn hơn stream/caption trên IP cloud)."""
+    """Lấy mô tả chi tiết từ trang watch YouTube (gọi 1 lần, không retry sleep 55s khi gặp 429)."""
     try:
-        resp = safe_requests_get(f"https://www.youtube.com/watch?v={video_id}", timeout=12)
-        if not resp or resp.status_code != 200:
+        import requests
+        resp = requests.get(
+            f"https://www.youtube.com/watch?v={video_id}",
+            headers=get_safe_headers(),
+            timeout=8,
+        )
+        if resp.status_code != 200:
             return ""
         m = re.search(r'"shortDescription":"((?:[^"\\]|\\.)*)"', resp.text)
         if not m:
@@ -410,7 +415,6 @@ def download_video_audio(video_id: str) -> str:
                 "extractor_args": {
                     "youtube": {
                         "player_client": client_group,
-                        "player_skip": ["webpage", "configs"],
                     }
                 },
                 "quiet": True,
