@@ -17,36 +17,98 @@ permissions:
   contents: write
 
 jobs:
-  select-runner:
+  fetch-cloud:
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 25
     outputs:
-      runner_label: ${{ steps.pick.outputs.runner_label }}
+      needs_local: ${{ steps.check_block.outputs.needs_local }}
     steps:
-      - name: Kiểm tra trạng thái Self-hosted Runner
-        id: pick
-        env:
-          RUNNER_CHECK_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+      - name: Checkout mã nguồn
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Cài đặt Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Cài đặt các thư viện phụ thuộc
         run: |
-          LABEL="ubuntu-latest"
-          RESP=$(curl -sS -w "\n%{http_code}" \
-            -H "Accept: application/vnd.github+json" \
-            -H "Authorization: Bearer ${RUNNER_CHECK_TOKEN}" \
-            "https://api.github.com/repos/${{ github.repository }}/actions/runners" || true)
-          CODE=$(echo "$RESP" | tail -n1)
-          BODY=$(echo "$RESP" | sed '$d')
-          if [ "$CODE" = "200" ]; then
-            HAS_ONLINE=$(echo "$BODY" | python3 -c "import sys,json; d=json.load(sys.stdin); print('yes' if any(r.get('status')=='online' and not r.get('busy') for r in d.get('runners',[])) else 'no')" 2>/dev/null || echo "no")
-            if [ "$HAS_ONLINE" = "yes" ]; then
-              LABEL="self-hosted"
+          python -m pip install --upgrade pip
+          pip install -r scripts/requirements.txt
+
+      - name: Chạy script lấy và cập nhật giá (Cloud + video_url fallback)
+        id: run_cloud
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          GEMINI_MODEL: "gemini-3.5-flash-lite"
+          YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
+        run: |
+          set -o pipefail
+          python3 -u scripts/fetch_prices.py | tee "${{ runner.temp }}/workflow_run.log"
+
+      - name: Kiểm tra xem có bị chặn IP YouTube cần máy nhà xử lý bù không
+        id: check_block
+        if: always()
+        run: |
+          NEEDS="false"
+          if [ -f "${{ runner.temp }}/workflow_run.log" ]; then
+            if grep -qE "Sign in to confirm|Chưa thể phân tích video" "${{ runner.temp }}/workflow_run.log"; then
+              NEEDS="true"
             fi
           fi
-          echo "runner_label=$LABEL" >> "$GITHUB_OUTPUT"
-          echo "Selected runner: $LABEL (API HTTP $CODE)"
+          echo "needs_local=$NEEDS" >> "$GITHUB_OUTPUT"
+          echo "Needs self-hosted fallback: $NEEDS"
 
-  fetch-and-update:
-    needs: select-runner
-    runs-on: ${{ needs.select-runner.outputs.runner_label }}
+      - name: Tự động commit và push dữ liệu mới
+        id: git_sync
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/data/*.json public/data/sources/*.json
+          if git diff --staged --quiet; then
+            echo "commit_status=no_changes" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "chore(data): tự động cập nhật giá sầu riêng"
+          MAX_RETRIES=4
+          COUNT=0
+          until git push origin main; do
+            COUNT=$((COUNT + 1))
+            if [ $COUNT -ge $MAX_RETRIES ]; then
+              echo "commit_status=failed" >> "$GITHUB_OUTPUT"
+              exit 1
+            fi
+            git fetch origin main
+            git rebase -X theirs origin/main || {
+              git rebase --abort
+              git reset --soft origin/main
+              git add public/data/*.json public/data/sources/*.json
+              git commit -m "chore(data): tự động cập nhật giá sầu riêng"
+            }
+          done
+          echo "commit_status=pushed" >> "$GITHUB_OUTPUT"
+
+      - name: Gửi báo cáo tổng kết & thông báo Telegram
+        if: always() && steps.check_block.outputs.needs_local != 'true'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
+          WORKFLOW_NAME: ${{ github.workflow }}
+          TRIGGER_EVENT: ${{ github.event_name }}
+          JOB_STATUS: ${{ job.status }}
+          COMMIT_STATUS: ${{ steps.git_sync.outputs.commit_status }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          LOG_FILE: ${{ runner.temp }}/workflow_run.log
+        run: python3 scripts/notify_telegram.py
+
+  fetch-local-fallback:
+    needs: fetch-cloud
+    if: needs.fetch-cloud.outputs.needs_local == 'true'
+    runs-on: self-hosted
     timeout-minutes: 25
     steps:
       - name: Checkout mã nguồn
