@@ -269,3 +269,97 @@ Dự án có **2 workflow độc lập**, bạn sẽ thực hiện bấm **Creat
 2. Kiểm tra cột kết quả thực thi:
    * Nếu hiện **Status: 204 No Content** (hoặc `204 OK`) màu xanh lá $\rightarrow$ **Cấu hình chuẩn xác 100%!**
 3. Mở tab **Actions** trên GitHub: Bạn sẽ thấy ngay lập tức tiến trình tương ứng đang quay vòng vàng chạy tức thì mà không hề bị delay dù chỉ 1 giây!
+
+---
+
+## 📲 Phần 4: Giám Sát Workflow & Cấu Hình Bot Thông Báo Telegram (Tùy Chọn)
+
+Để biết mỗi lần workflow chạy **có lấy được bản tin giá mới hay không** hoặc **có gặp lỗi API/YouTube hay không** mà không cần mở GitHub kiểm tra thủ công, bạn có thể theo dõi qua GitHub hoặc gắn Bot Telegram gửi báo cáo thẳng về điện thoại (miễn phí 100%).
+
+### Cách kiểm tra nhanh trên GitHub (Không cần Bot)
+
+| Nội dung cần kiểm tra | Cách xem nhanh |
+| :--- | :--- |
+| **Có lấy được giá mới không?** | Mở danh sách **Commits** của repo: nếu commit `chore(data)` có thay đổi file trong `public/data/sources/YYYY-MM-DD.json` $\rightarrow$ **có bản tin mới**. Nếu chỉ sửa `processed_videos.json` / `latest.json` $\rightarrow$ **chỉ quét, không có giá mới**. |
+| **Có lỗi YouTube / Gemini API không?** | Vào tab **Actions** $\rightarrow$ bấm vào lần chạy gần nhất $\rightarrow$ mở log bước chạy Python và kiểm tra các dòng `[WARN]`, `[ERR]` hoặc dòng tổng kết `=== HOÀN TẤT. Thêm mới X bản ghi... ===`. |
+
+---
+
+### Bước 1: Tạo Bot Telegram & Lấy `TELEGRAM_BOT_TOKEN`
+
+1. Mở ứng dụng **Telegram**, tìm kiếm tài khoản chính thức **`@BotFather`** (có dấu tích xanh).
+2. Nhấn **Start** (hoặc gửi lệnh `/start`).
+3. Gửi lệnh `/newbot` để tạo bot mới:
+   * Nhập **Tên hiển thị** cho bot (ví dụ: `Báo Giá Sầu Riêng`).
+   * Nhập **Username** cho bot, bắt buộc kết thúc bằng `bot` (ví dụ: `giasaurieng_notify_bot`).
+4. `@BotFather` sẽ trả về đoạn mã **HTTP API Token** có dạng:
+   ```text
+   1234567890:AAHxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+   ```
+   $\rightarrow$ Lưu lại chuỗi này làm **`TELEGRAM_BOT_TOKEN`**.
+5. **Quan trọng:** Nhấn vào link bot bạn vừa tạo trong tin nhắn của `@BotFather` và bấm **Start** (hoặc nhắn `/start`) để kích hoạt cuộc hội thoại. *(Telegram chặn bot tự nhắn trước nếu bạn chưa bấm Start).*
+
+---
+
+### Bước 2: Lấy `TELEGRAM_CHAT_ID`
+
+* **Cách 1 (Dành cho cá nhân - Nhanh nhất):**
+  1. Đảm bảo bạn đã nhắn `/start` cho bot mới tạo ở Bước 1.
+  2. Mở trình duyệt và truy cập địa chỉ sau (thay `<TOKEN>` bằng mã bot ở Bước 1):
+     ```text
+     https://api.telegram.org/bot<TOKEN>/getUpdates
+     ```
+  3. Tìm trường `"chat":{"id": 123456789, ...}` trong kết quả JSON trả về. Con số `123456789` chính là **`TELEGRAM_CHAT_ID`** của bạn.
+* **Cách 2 (Nếu muốn gửi vào Nhóm Telegram chung):**
+  1. Thêm bot vừa tạo vào nhóm Telegram.
+  2. Nhắn một tin bất kỳ trong nhóm, sau đó mở link `/getUpdates` như Cách 1.
+  3. `chat.id` của nhóm sẽ là một số âm (ví dụ `-1001234567890`).
+
+---
+
+### Bước 3: Lưu Token & Chat ID vào GitHub Secrets
+
+1. Truy cập repo trên GitHub $\rightarrow$ **Settings** $\rightarrow$ **Secrets and variables** $\rightarrow$ **Actions**.
+2. Nhấn **New repository secret** và tạo lần lượt **2 secrets** sau:
+   * Secret 1:
+     * **Name:** `TELEGRAM_BOT_TOKEN`
+     * **Secret:** Mã token lấy từ `@BotFather`.
+   * Secret 2:
+     * **Name:** `TELEGRAM_CHAT_ID`
+     * **Secret:** ID số nguyên vừa lấy ở Bước 2 (ví dụ `123456789` hoặc `-100...`).
+
+*(Nếu chạy thử trên máy local, có thể khai báo thêm 2 biến này vào file `.env`).*
+
+---
+
+### Bước 4: Cấu hình Step gửi thông báo trong GitHub Actions Workflow
+
+Trong các file workflow (`.github/workflows/update_prices.yml` và `.github/workflows/backfill_history.yml`), thêm bước sử dụng `if: always()` ở cuối `steps:` để luôn nhận thông báo dù workflow thành công hay gặp lỗi:
+
+```yaml
+      - name: Gửi thông báo kết quả qua Telegram
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
+            echo "Chưa cấu hình Telegram Secrets. Bỏ qua thông báo."
+            exit 0
+          fi
+
+          STATUS="✅ Thành công"
+          if [ "${{ job.status }}" != "success" ]; then
+            STATUS="❌ Thất bại (${{ job.status }})"
+          fi
+
+          MSG="🍈 *${{ github.workflow }}*%0A📌 Trạng thái: ${STATUS}%0A🔗 Xem chi tiết: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            -d "chat_id=${TELEGRAM_CHAT_ID}" \
+            -d "parse_mode=Markdown" \
+            -d "text=${MSG}" > /dev/null
+```
+
+> [!TIP]
+> Nên ưu tiên dùng `urllib` hoặc `requests` của Python nếu muốn đính kèm thống kê chi tiết từ file JSON (số tin mới thêm trong ngày, giá Ri6/Thái trung bình, cảnh báo `[ERR]`) vào nội dung tin nhắn `text`.
