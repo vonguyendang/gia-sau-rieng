@@ -65,7 +65,7 @@ def parse_run_log(log_path: str) -> dict:
         if not line:
             continue
 
-        if line.startswith(">> Đang quét kênh:") or line.startswith(">> Đang lấy danh sách video cũ từ:"):
+        if line.startswith(">> Đang quét kênh:") or line.startswith(">> Đang lấy danh sách video cũ"):
             info["channels_scanned"] += 1
             continue
 

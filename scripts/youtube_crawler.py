@@ -18,7 +18,7 @@ import shutil
 from datetime import datetime, timezone
 import xml.etree.ElementTree as ET
 
-from utils import get_safe_headers, safe_requests_get, parse_relative_time, VN_TZ
+from utils import get_safe_headers, parse_title_date, safe_requests_get, parse_relative_time, VN_TZ
 
 # Kiểm tra thư viện phụ thuộc
 try:
@@ -119,17 +119,28 @@ def fetch_channel_videos_via_page(channel_id: str, handle: str = "") -> list:
         return []
 
 
-def fetch_channel_videos_via_playlist(channel_id: str) -> list:
-    """
-    Lấy danh sách lên đến 100 video gần nhất từ Uploads Playlist đặc biệt (UU...) của YouTube.
-    Thay thế 'UC' bằng 'UU' ở channel_id để lấy toàn bộ danh mục video tải lên của kênh.
-    """
-    if not channel_id or not channel_id.startswith("UC"):
-        return []
+def fetch_watch_upload_dt(video_id: str):
+    """Lấy ngày đăng thật (uploadDate/publishDate) từ YouTube watch HTML cho video lịch sử không có ngày trong tiêu đề."""
+    try:
+        import requests
+        resp = requests.get(
+            f"https://www.youtube.com/watch?v={video_id}",
+            headers=get_safe_headers(),
+            timeout=8,
+        )
+        if resp.status_code != 200:
+            return None
+        m = re.search(r'"(?:uploadDate|publishDate)":"([^"]+)"', resp.text)
+        if not m:
+            return None
+        return datetime.fromisoformat(m.group(1)).astimezone(VN_TZ)
+    except Exception:
+        return None
 
-    playlist_id = "UU" + channel_id[2:]
+
+def _parse_playlist_html_fallback(playlist_id: str) -> list:
+    """Fallback lấy tối đa 100 video từ HTML ytInitialData nếu yt-dlp flat playlist lỗi."""
     url = f"https://www.youtube.com/playlist?list={playlist_id}"
-
     try:
         resp = safe_requests_get(url, timeout=15)
         if not resp or resp.status_code != 200:
@@ -158,7 +169,6 @@ def fetch_channel_videos_via_playlist(channel_id: str) -> list:
                     find_lv(i)
 
         find_lv(data)
-
         seen = set()
         videos = []
         now = datetime.now(timezone.utc)
@@ -173,11 +183,82 @@ def fetch_channel_videos_via_playlist(channel_id: str) -> list:
                 "link": f"https://www.youtube.com/watch?v={vid}",
                 "published_dt": now,
                 "published_at": now.astimezone(VN_TZ).isoformat(),
+                "has_exact_pub_date": False,
             })
         return videos
     except Exception as e:
-        print(f"[INFO] Không thể lấy uploads playlist UU cho {channel_id}: {e}")
+        print(f"[INFO] Không thể lấy uploads playlist UU {playlist_id}: {e}")
         return []
+
+
+def fetch_channel_videos_via_playlist(channel_id: str, max_items: int = 4500, stop_check=None) -> list:
+    """
+    Lấy danh sách video lịch sử từ Uploads Playlist (UU...) bằng yt-dlp flat-playlist theo từng đợt 400 video.
+    Cho phép cào lùi tới đủ 1 năm (365 ngày) mà không tốn Gemini quota, tự dừng sớm khi đủ số video cần xử lý hoặc vượt 370 ngày.
+    """
+    if not channel_id or not channel_id.startswith("UC"):
+        return []
+
+    playlist_id = "UU" + channel_id[2:]
+    playlist_url = f"https://www.youtube.com/playlist?list={playlist_id}"
+    now_utc = datetime.now(timezone.utc)
+    now_vn = now_utc.astimezone(VN_TZ)
+    videos = []
+    seen = set()
+    batch_size = 400
+
+    try:
+        import yt_dlp
+        for start in range(1, max_items + 1, batch_size):
+            end = min(start + batch_size - 1, max_items)
+            opts = {
+                "extract_flat": "in_playlist",
+                "playliststart": start,
+                "playlistend": end,
+                "socket_timeout": 15,
+                "quiet": True,
+                "no_warnings": True,
+            }
+            with yt_dlp.YoutubeDL(opts) as ydl:
+                info = ydl.extract_info(playlist_url, download=False)
+            entries = list((info or {}).get("entries") or [])
+            if not entries:
+                break
+
+            reached_cutoff = False
+            for e in entries:
+                vid = e.get("id")
+                title = (e.get("title") or "").strip()
+                if not vid or not title or vid in seen:
+                    continue
+                seen.add(vid)
+
+                # Kiểm tra mốc 370 ngày nếu tiêu đề có ngày rõ ràng
+                td = parse_title_date(title, now_vn)
+                if td and (now_vn.date() - td).days > 370:
+                    reached_cutoff = True
+                    continue
+
+                videos.append({
+                    "video_id": vid,
+                    "title": title,
+                    "link": f"https://www.youtube.com/watch?v={vid}",
+                    "published_dt": now_utc,
+                    "published_at": now_vn.isoformat(),
+                    "has_exact_pub_date": False,
+                })
+
+            if reached_cutoff or len(entries) < batch_size:
+                break
+            if stop_check and stop_check(videos):
+                break
+
+        if videos:
+            return videos
+    except Exception as e:
+        print(f"[INFO] yt-dlp flat playlist fallback cho {playlist_id}: {e}")
+
+    return _parse_playlist_html_fallback(playlist_id)
 
 
 def fetch_channel_videos(channel_id: str, handle: str = "") -> list:
@@ -255,24 +336,25 @@ def fetch_channel_videos(channel_id: str, handle: str = "") -> list:
     return videos
 
 
-def fetch_all_channel_videos(channel_id: str, handle: str = "") -> list:
+def fetch_all_channel_videos(channel_id: str, handle: str = "", max_items: int = 4500, stop_check=None) -> list:
     """
-    Lấy tối đa danh sách video của kênh (kết hợp Uploads Playlist UU + RSS + Trang /videos).
-    Phục vụ cào lùi lịch sử sâu với hàng chục đến 100 video.
+    Lấy danh sách video của kênh trong tối đa 1 năm (kết hợp phân trang Uploads Playlist UU + RSS + Trang /videos).
+    Phục vụ cào lùi lịch sử chậm mỗi ngày từ 100 lên tới hàng nghìn video.
     """
     combined = []
     seen = set()
 
-    # 1. Thử lấy từ Uploads playlist UU (cho tới 100 video)
-    pl_videos = fetch_channel_videos_via_playlist(channel_id)
+    # 1. Lấy từ Uploads playlist UU (phân trang tới tối đa 4.500 video / 1 năm, dừng sớm nếu đủ định mức)
+    pl_videos = fetch_channel_videos_via_playlist(channel_id, max_items=max_items, stop_check=stop_check)
     for v in pl_videos:
         if v["video_id"] not in seen:
             seen.add(v["video_id"])
             combined.append(v)
 
-    # 2. Thử lấy từ RSS để cập nhật ngày đăng chuẩn xác
+    # 2. Thử lấy từ RSS để cập nhật ngày đăng chuẩn xác cho các video gần nhất
     rss_videos = fetch_channel_videos(channel_id, handle)
     for v in rss_videos:
+        v["has_exact_pub_date"] = True
         if v["video_id"] not in seen:
             seen.add(v["video_id"])
             combined.append(v)
@@ -281,12 +363,14 @@ def fetch_all_channel_videos(channel_id: str, handle: str = "") -> list:
                 if c["video_id"] == v["video_id"]:
                     c["published_dt"] = v["published_dt"]
                     c["published_at"] = v["published_at"]
+                    c["has_exact_pub_date"] = True
                     break
 
     # 3. Quét thêm từ trang kênh nếu còn ít
     if len(combined) < 20:
         page_videos = fetch_channel_videos_via_page(channel_id, handle)
         for v in page_videos:
+            v["has_exact_pub_date"] = True
             if v["video_id"] not in seen:
                 seen.add(v["video_id"])
                 combined.append(v)

@@ -62,6 +62,8 @@ from fetch_prices import (
     extract_date_from_title,
     VN_TZ,
 )
+from utils import parse_title_date
+from youtube_crawler import fetch_watch_upload_dt
 
 
 def main():
@@ -86,16 +88,37 @@ def main():
         name = ch.get("name")
         region = ch.get("region", "Chung")
 
-        print(f"\n>> Đang lấy danh sách video cũ từ: {name} ({handle or cid})")
-        videos = fetch_all_channel_videos(cid, handle)
-        print(f"   Tìm thấy {len(videos)} video trên kênh.")
+        now_vn = datetime.now(VN_TZ)
 
-        # Lọc nghiêm ngặt: CHỈ lấy các video mà trong TIÊU ĐỀ có chữ "sầu riêng" (hoặc "sau rieng")
+        def _is_candidate_durian(v):
+            vid_id = v.get("video_id")
+            if not vid_id or not is_durian_title(v.get("title", "")):
+                return False
+            if vid_id in processed_videos:
+                pv = processed_videos[vid_id]
+                if pv.get("has_transcript") is True or pv.get("transcript_retries", 0) >= 2:
+                    return False
+            td = parse_title_date(v.get("title", ""), now_vn)
+            if td and (now_vn.date() - td).days > 366:
+                return False
+            return True
+
+        print(f"\n>> Đang lấy danh sách video cũ trong 1 năm từ: {name} ({handle or cid})")
+        videos = fetch_all_channel_videos(
+            cid,
+            handle,
+            max_items=4500,
+            stop_check=lambda vids: sum(1 for item in vids if _is_candidate_durian(item)) >= max_videos_per_channel,
+        )
+        print(f"   Tìm thấy {len(videos)} video trong phạm vi quét của kênh.")
+
+        # Lọc nghiêm ngặt: TIÊU ĐỀ phải chứa 'sầu riêng' (không tính @handle) và nằm trong 366 ngày
         durian_videos = [
             v for v in videos
             if is_durian_title(v.get("title", ""))
+            and not ((td := parse_title_date(v.get("title", ""), now_vn)) and (now_vn.date() - td).days > 366)
         ]
-        print(f"   -> Có {len(durian_videos)} video có chữ 'sầu riêng' trong tiêu đề.")
+        print(f"   -> Có {len(durian_videos)} video sầu riêng trong vòng 1 năm.")
 
         # Lọc ra các video CHƯA TỪNG xử lý hoặc trước đó chưa kịp có phụ đề (thử lại tối đa 2 lần để không cạn kiệt quota AI)
         unprocessed_videos = [
@@ -197,7 +220,29 @@ NỘI DUNG PHỤ ĐỀ:
             save_json(PROCESSED_FILE, processed_videos)
 
             if is_price_video:
-                day_key = extract_date_from_title(title, pub_dt.astimezone(VN_TZ))
+                has_exact_pub = v.get("has_exact_pub_date", True)
+                if has_exact_pub:
+                    day_key = extract_date_from_title(title, pub_dt.astimezone(VN_TZ), strict_recency=True)
+                    pub_iso = v["published_at"]
+                else:
+                    day_key = extract_date_from_title(title, now_vn, strict_recency=False)
+                    need_upload_check = (not day_key) or (
+                        (now_vn.date() - datetime.strptime(day_key, "%Y-%m-%d").date()).days <= 3
+                    )
+                    upload_dt = fetch_watch_upload_dt(vid) if need_upload_check else None
+                    if upload_dt:
+                        day_key = extract_date_from_title(title, upload_dt, strict_recency=True)
+                    pub_iso = upload_dt.isoformat() if upload_dt else (f"{day_key}T12:00:00+07:00" if day_key else v["published_at"])
+
+                if not day_key:
+                    print("       -> [Bỏ qua] Video cũ không xác định được ngày đăng thực tế.")
+                    continue
+
+                day_age = (now_vn.date() - datetime.strptime(day_key, "%Y-%m-%d").date()).days
+                if day_age > 366:
+                    print(f"       -> [Bỏ qua] Bản tin ngày {day_key} đã quá giới hạn 1 năm ({day_age} ngày).")
+                    continue
+
                 print(f"       -> ✅ Trích xuất thành công ngày {day_key}: {prices}")
 
                 if day_key not in history_data["days"]:
@@ -212,7 +257,7 @@ NỘI DUNG PHỤ ĐỀ:
                     "channel_name": name,
                     "channel_id": cid,
                     "video_url": v["link"],
-                    "published_at": v["published_at"],
+                    "published_at": pub_iso,
                     "region": reg,
                     "summary": summary,
                     "prices": prices,
