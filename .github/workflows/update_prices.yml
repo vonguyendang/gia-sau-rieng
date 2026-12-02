@@ -105,30 +105,6 @@ jobs:
           LOG_FILE: ${{ runner.temp }}/workflow_run.log
         run: python3 scripts/notify_telegram.py
 
-  notify-on-cancel:
-    needs: [fetch-cloud, fetch-local-fallback]
-    if: always() && (needs.fetch-local-fallback.result == 'cancelled' || needs.fetch-local-fallback.result == 'failure')
-    runs-on: ubuntu-latest
-    timeout-minutes: 2
-    steps:
-      - name: Checkout mã nguồn
-        uses: actions/checkout@v4
-
-      - name: Cài đặt requests
-        run: pip install --quiet requests
-
-      - name: Gửi cảnh báo Telegram khi máy nhà bị hủy giữa chừng
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
-          WORKFLOW_NAME: "${{ github.workflow }} (Fallback MacBook)"
-          TRIGGER_EVENT: ${{ github.event_name }}
-          JOB_STATUS: ${{ needs.fetch-local-fallback.result }}
-          COMMIT_STATUS: "no_changes"
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: python3 scripts/notify_telegram.py
-
   fetch-local-fallback:
     needs: fetch-cloud
     if: needs.fetch-cloud.outputs.needs_local == 'true'
