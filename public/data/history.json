@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T15:46:13.846811+07:00",
+  "last_updated": "2026-12-02T19:03:42.746297+07:00",
   "days": {
     "2026-03-18": {
       "daily_average": {
@@ -11294,6 +11294,50 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Giá sầu riêng ổn định ở mức cao với đầy đủ các giống."
+        },
+        {
+          "video_id": "-iZ3ZyveN4o",
+          "title": "giá sầu riêng chiều nay ngày 2/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=-iZ3ZyveN4o",
+          "published_at": "2026-12-02T15:35:02+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng cắt xô tại vườn ngày 2/12/2026: Ri6 miền Tây 55-60k, Thái 105-110k, Musang King 115k, Black Thorn 130-135k, Chuồng Bò 50-53k, Sáu Hữu 60-65k.",
+          "prices": {
+            "ri6_a": 60000,
+            "ri6_b": 55000,
+            "monthong_a": 110000,
+            "monthong_b": 105000,
+            "musang_king": 115000,
+            "black_thorn": 130000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Sầu riêng đang ở mức giá cao, nguồn cung khan hiếm và tiếp tục có xu hướng tăng tốt."
+        },
+        {
+          "video_id": "8G2vNPn3wN0",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ TƯ NGÀY /02/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=8G2vNPn3wN0",
+          "published_at": "2026-12-02T15:54:14+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng chiều ngày 02/12/2026 tăng mạnh trên diện rộng. Sầu Thái xô miền Tây dao động từ 75.000 đến 80.000 đ/kg, Ri6 xô từ 55.000 đến 60.000 đ/kg, các giống đặc sản như Musang King và Black Thorn duy trì mức giá rất cao.",
+          "prices": {
+            "ri6_a": 60000,
+            "ri6_b": 55000,
+            "monthong_a": 80000,
+            "monthong_b": 75000,
+            "musang_king": 115000,
+            "black_thorn": 140000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Sức mua tăng mạnh phục vụ xuất khẩu và dịp Tết Dương lịch, nguồn hàng khan hiếm giúp nông dân nắm thế chủ động."
         }
       ],
       "by_region": {
@@ -11329,6 +11373,99 @@
           "black_thorn": 130000,
           "chuong_bo": 50000,
           "sau_huu": 60000
+        }
+      }
+    },
+    "2026-12-03": {
+      "daily_average": {
+        "ri6_a": 61500,
+        "ri6_b": 58000,
+        "monthong_a": 110000,
+        "monthong_b": 107500,
+        "musang_king": 120000,
+        "black_thorn": 160000,
+        "chuong_bo": 50000,
+        "sau_huu": 57500
+      },
+      "sources": [
+        {
+          "video_id": "umDeAaH7pf8",
+          "title": "giá sầu riêng hôm nay 3/12/2026 giá sầu riêng miền tây, giá sầu thái",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/watch?v=umDeAaH7pf8",
+          "published_at": "2026-12-02T16:40:26+07:00",
+          "region": "Miền Tây",
+          "summary": "Video cập nhật giá sầu riêng tại các kho khu vực Miền Tây, trong đó sầu riêng Thái hàng A đạt mức cao 140.000 đồng/kg, Ri6 xô từ 59.000 - 74.000 đồng/kg.",
+          "prices": {
+            "ri6_a": 64000,
+            "ri6_b": 59000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 130000,
+            "black_thorn": 160000,
+            "chuong_bo": 50000,
+            "sau_huu": 55000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Giá sầu riêng Thái và các giống khác có xu hướng tăng nhẹ, hàng xô vườn được vựa thu mua ổn định."
+        },
+        {
+          "video_id": "Qh5MuRfTBYA",
+          "title": "Giá sầu riêng hôm nay ngày 3/12/2026 , sầu riêng miền tây,  thái, Musaking, thị trường sầu riêng",
+          "channel_name": "Thắm Trần Vlog",
+          "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+          "video_url": "https://www.youtube.com/watch?v=Qh5MuRfTBYA",
+          "published_at": "2026-12-02T17:53:28+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng miền Tây ngày 3/12/2026: Ri6 loại B từ 57.000 - 59.000 đ/kg, Thái loại B 105.000 đ/kg, Musang King loại B 110.000 đ/kg, Chuồng Bò loại B 50.000 đ/kg và Sáu Hữu loại B 60.000 đ/kg.",
+          "prices": {
+            "ri6_a": 59000,
+            "ri6_b": 57000,
+            "monthong_a": 105000,
+            "monthong_b": 105000,
+            "musang_king": 110000,
+            "black_thorn": null,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Thị trường sầu riêng tại miền Tây ổn định với các mặt hàng đạt tiêu chuẩn cơm ngon, mẫu mã đẹp, tiền tươi."
+        }
+      ],
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 61500,
+          "ri6_b": 58000,
+          "monthong_a": 110000,
+          "monthong_b": 107500,
+          "musang_king": 120000,
+          "black_thorn": 160000,
+          "chuong_bo": 50000,
+          "sau_huu": 57500
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 58000,
+          "ri6_b": 55000,
+          "monthong_a": 104000,
+          "monthong_b": 102000,
+          "musang_king": 114000,
+          "black_thorn": 152000,
+          "chuong_bo": 48000,
+          "sau_huu": 55000
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 52000,
+          "ri6_b": 49000,
+          "monthong_a": 121000,
+          "monthong_b": 118000,
+          "musang_king": 132000,
+          "black_thorn": 160000,
+          "chuong_bo": 50000,
+          "sau_huu": 58000
         }
       }
     }

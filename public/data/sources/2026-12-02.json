@@ -152,5 +152,49 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Giá sầu riêng ổn định ở mức cao với đầy đủ các giống."
+  },
+  {
+    "video_id": "-iZ3ZyveN4o",
+    "title": "giá sầu riêng chiều nay ngày 2/12/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=-iZ3ZyveN4o",
+    "published_at": "2026-12-02T15:35:02+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng cắt xô tại vườn ngày 2/12/2026: Ri6 miền Tây 55-60k, Thái 105-110k, Musang King 115k, Black Thorn 130-135k, Chuồng Bò 50-53k, Sáu Hữu 60-65k.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 110000,
+      "monthong_b": 105000,
+      "musang_king": 115000,
+      "black_thorn": 130000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sầu riêng đang ở mức giá cao, nguồn cung khan hiếm và tiếp tục có xu hướng tăng tốt."
+  },
+  {
+    "video_id": "8G2vNPn3wN0",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ TƯ NGÀY /02/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=8G2vNPn3wN0",
+    "published_at": "2026-12-02T15:54:14+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều ngày 02/12/2026 tăng mạnh trên diện rộng. Sầu Thái xô miền Tây dao động từ 75.000 đến 80.000 đ/kg, Ri6 xô từ 55.000 đến 60.000 đ/kg, các giống đặc sản như Musang King và Black Thorn duy trì mức giá rất cao.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 115000,
+      "black_thorn": 140000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sức mua tăng mạnh phục vụ xuất khẩu và dịp Tết Dương lịch, nguồn hàng khan hiếm giúp nông dân nắm thế chủ động."
   }
 ]
