@@ -43,9 +43,11 @@ function toggleSpeechPlayback() {
     .filter(Boolean);
 
   const voices = synth.getVoices() || [];
-  const viVoice = voices.find(
-    v => v.lang && (v.lang.toLowerCase().includes('vi') || v.lang.toUpperCase().includes('VN')) && v.localService !== false
-  ) || voices.find(v => v.lang && (v.lang.toLowerCase().includes('vi') || v.lang.toUpperCase().includes('VN')));
+  const isViVoice = (v) => {
+    const lang = (v.lang || '').replace('_', '-').toLowerCase();
+    return lang.startsWith('vi') || /tiếng việt|vietnam|\blinh\b/i.test(v.name || '');
+  };
+  const viVoice = voices.find(v => isViVoice(v) && v.localService !== false) || voices.find(isViVoice);
 
   setSpeakingState(true);
   let idx = 0;
@@ -59,6 +61,7 @@ function toggleSpeechPlayback() {
 
     const utterance = new SpeechSynthesisUtterance(chunks[idx]);
     currentUtterance = utterance;
+    window._activeUtterance = utterance; // Chống Android Chrome GC thu hồi utterance giữa chừng
     utterance.lang = 'vi-VN';
     utterance.rate = currentSpeechRate;
     utterance.pitch = 1.0;
@@ -81,7 +84,6 @@ function toggleSpeechPlayback() {
         setSpeakingState(false);
         return;
       }
-      // Nếu lỗi do giọng chọn riêng (synthesis-failed/audio-busy), thử lại bằng giọng mặc định của máy
       if (allowCustomVoice) {
         allowCustomVoice = false;
         speakNextChunk();
@@ -89,6 +91,13 @@ function toggleSpeechPlayback() {
       }
       console.warn('Lỗi đọc giọng nói:', errCode || e);
       setSpeakingState(false);
+      const textSpan = document.getElementById('speech-text');
+      if (textSpan) {
+        textSpan.textContent = 'Máy chưa bật giọng Việt';
+        setTimeout(() => {
+          if (!isSpeaking) textSpan.textContent = 'Nghe Báo Giá';
+        }, 3000);
+      }
     };
 
     synth.speak(utterance);
