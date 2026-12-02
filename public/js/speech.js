@@ -65,8 +65,18 @@ function toggleSpeechPlayback() {
       utterance.onend = () => setSpeakingState(false);
     }
     utterance.onerror = (e) => {
-      if (e && e.error !== 'interrupted' && e.error !== 'canceled') {
-        console.warn('Lỗi đọc giọng nói:', e);
+      const errCode = (e && e.error) ? e.error : 'unknown';
+      if (errCode !== 'interrupted' && errCode !== 'canceled') {
+        console.warn('Lỗi đọc giọng nói:', errCode, e);
+        const textSpan = document.getElementById('speech-text');
+        if (textSpan) {
+          setSpeakingState(false);
+          textSpan.textContent = `Lỗi TTS: ${errCode}`;
+          setTimeout(() => {
+            if (!isSpeaking) textSpan.textContent = 'Nghe Báo Giá';
+          }, 4000);
+          return;
+        }
       }
       setSpeakingState(false);
     };
