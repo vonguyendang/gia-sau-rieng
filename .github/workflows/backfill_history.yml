@@ -137,3 +137,27 @@ jobs:
           LOG_FILE: ${{ runner.temp }}/workflow_run.log
         run: python3 scripts/notify_telegram.py
 
+  notify-on-cancel:
+    needs: [select-runner, backfill]
+    if: always() && (needs.backfill.result == 'cancelled' || needs.backfill.result == 'failure')
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Checkout mã nguồn
+        uses: actions/checkout@v4
+
+      - name: Cài đặt requests
+        run: pip install --quiet requests
+
+      - name: Gửi cảnh báo Telegram khi backfill bị hủy hoặc lỗi
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
+          WORKFLOW_NAME: ${{ github.workflow }}
+          TRIGGER_EVENT: ${{ github.event_name }}
+          JOB_STATUS: ${{ needs.backfill.result }}
+          COMMIT_STATUS: "no_changes"
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python3 scripts/notify_telegram.py
+
