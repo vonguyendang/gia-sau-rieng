@@ -8,17 +8,68 @@ const AVAILABLE_SPEECH_RATES = [1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9
 let currentSpeechRate = parseFloat(localStorage.getItem('durian_speech_rate')) || 1.2;
 let isSpeaking = false;
 let currentUtterance = null;
+let currentAudio = null;
+
+function stopAllSpeech() {
+  if (window.speechSynthesis && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
+    window.speechSynthesis.cancel();
+  }
+  if (currentAudio) {
+    currentAudio.pause();
+    currentAudio.src = '';
+    currentAudio = null;
+  }
+}
+
+function splitTtsChunks(text, maxLen = 160) {
+  const sentences = (text.match(/[^.!?]+[.!?]*/g) || [text]).map(s => s.trim()).filter(Boolean);
+  const chunks = [];
+  for (const s of sentences) {
+    if (s.length <= maxLen) {
+      chunks.push(s);
+    } else {
+      let buf = '';
+      for (const p of s.split(/,\s*/)) {
+        if (buf && (buf + ', ' + p).length > maxLen) {
+          chunks.push(buf.trim());
+          buf = p;
+        } else {
+          buf = buf ? `${buf}, ${p}` : p;
+        }
+      }
+      if (buf) chunks.push(buf.trim());
+    }
+  }
+  return chunks;
+}
+
+function playViaTtsApi(chunks) {
+  let idx = 0;
+  function next() {
+    if (!isSpeaking || idx >= chunks.length) {
+      setSpeakingState(false);
+      return;
+    }
+    const audio = new Audio(`/api/tts?q=${encodeURIComponent(chunks[idx])}`);
+    currentAudio = audio;
+    audio.playbackRate = currentSpeechRate;
+
+    audio.onended = () => {
+      idx += 1;
+      if (isSpeaking && idx < chunks.length) next();
+      else setSpeakingState(false);
+    };
+    audio.onerror = () => setSpeakingState(false);
+    audio.play().catch(() => setSpeakingState(false));
+  }
+  next();
+}
 
 function toggleSpeechPlayback() {
-  if (!('speechSynthesis' in window)) {
-    alert('Trình duyệt của bạn chưa hỗ trợ tính năng đọc giọng nói Web Speech.');
-    return;
-  }
-
   const synth = window.speechSynthesis;
 
   if (isSpeaking) {
-    synth.cancel();
+    stopAllSpeech();
     setSpeakingState(false);
     return;
   }
@@ -29,54 +80,36 @@ function toggleSpeechPlayback() {
     return;
   }
 
-  synth.cancel();
+  stopAllSpeech();
+  setSpeakingState(true);
 
-  // Chia thành các đoạn <= 280 ký tự (giữ nguyên toàn bộ nội dung) để không vượt giới hạn Android Google TTS,
-  // và xếp hàng synth.speak() đồng bộ ngay trong thao tác bấm nút.
-  const sentences = (textToRead.match(/[^.!?]+[.!?]*/g) || [textToRead]).map(s => s.trim()).filter(Boolean);
-  const parts = [];
-  let buf = '';
-  for (const s of sentences) {
-    if (buf && (buf + ' ' + s).length > 280) {
-      parts.push(buf);
-      buf = s;
-    } else {
-      buf = buf ? `${buf} ${s}` : s;
-    }
-  }
-  if (buf) parts.push(buf);
-
-  const voices = synth.getVoices() || [];
+  const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '');
+  const voices = synth ? (synth.getVoices() || []) : [];
   const viVoice = voices.find(v => v.lang && (v.lang.includes('vi') || v.lang.includes('VN')));
+
+  // Trên điện thoại (iOS 15.8.7 / Android cài TTSLexx) hoặc khi thiếu giọng Việt -> phát qua /api/tts MP3
+  if (isMobile || !synth || !viVoice) {
+    playViaTtsApi(splitTtsChunks(textToRead, 160));
+    return;
+  }
+
+  const parts = splitTtsChunks(textToRead, 280);
   window._speechQueue = [];
 
   parts.forEach((part, idx) => {
     const utterance = new SpeechSynthesisUtterance(part);
     utterance.lang = 'vi-VN';
+    utterance.voice = viVoice;
     utterance.rate = currentSpeechRate;
     utterance.pitch = 1.0;
-    if (viVoice) {
-      utterance.voice = viVoice;
-    }
-    if (idx === 0) {
-      utterance.onstart = () => setSpeakingState(true);
-    }
     if (idx === parts.length - 1) {
       utterance.onend = () => setSpeakingState(false);
     }
     utterance.onerror = (e) => {
       const errCode = (e && e.error) ? e.error : 'unknown';
       if (errCode !== 'interrupted' && errCode !== 'canceled') {
-        console.warn('Lỗi đọc giọng nói:', errCode, e);
-        const textSpan = document.getElementById('speech-text');
-        if (textSpan) {
-          setSpeakingState(false);
-          textSpan.textContent = `Lỗi TTS: ${errCode}`;
-          setTimeout(() => {
-            if (!isSpeaking) textSpan.textContent = 'Nghe Báo Giá';
-          }, 4000);
-          return;
-        }
+        playViaTtsApi(splitTtsChunks(textToRead, 160));
+        return;
       }
       setSpeakingState(false);
     };
