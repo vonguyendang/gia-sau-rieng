@@ -130,5 +130,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Thị trường hút hàng mạnh do các chợ đầu mối và kho đẩy mạnh thu mua, dự báo giá tiếp tục neo cao."
+  },
+  {
+    "video_id": "RVesACebyAs",
+    "title": "bảng giá sầu riêng hôm nay 2/12/2026 giá sầu riêng tại kho",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/shorts/RVesACebyAs",
+    "published_at": "2026-12-02T13:00:12+07:00",
+    "region": "Miền Tây",
+    "summary": "Bảng giá sầu riêng Miền Tây ngày 2/12/2026: Ri6 loại A 74k, loại B 59k; Thái loại A 130k, loại B 110k; Bát Mồi A 140k; Musang King 110k-130k; Chuồng Bò 65k và Sáu Hữu 78k.",
+    "prices": {
+      "ri6_a": 64000,
+      "ri6_b": 59000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 110000,
+      "black_thorn": 140000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Giá sầu riêng ổn định ở mức cao với đầy đủ các giống."
   }
 ]
