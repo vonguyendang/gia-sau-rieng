@@ -37,17 +37,19 @@ function toggleSpeechPlayback() {
     synth.resume();
   }
 
-  // Chia nhỏ theo từng câu để tránh giới hạn độ dài (~15s/câu) trên Chrome Android & iOS Safari
-  const chunks = textToRead
-    .split(/(?<=[.!?])\s+/)
+  // Chia nhỏ theo từng câu (không dùng regex lookbehind để tương thích 100% iOS Safari cũ)
+  const chunks = (textToRead.match(/[^.!?]+[.!?]*/g) || [textToRead])
     .map(s => s.trim())
     .filter(Boolean);
 
-  const voices = synth.getVoices();
-  const viVoice = voices.find(v => v.lang && (v.lang.toLowerCase().includes('vi') || v.lang.toUpperCase().includes('VN')));
+  const voices = synth.getVoices() || [];
+  const viVoice = voices.find(
+    v => v.lang && (v.lang.toLowerCase().includes('vi') || v.lang.toUpperCase().includes('VN')) && v.localService !== false
+  ) || voices.find(v => v.lang && (v.lang.toLowerCase().includes('vi') || v.lang.toUpperCase().includes('VN')));
 
   setSpeakingState(true);
   let idx = 0;
+  let allowCustomVoice = Boolean(viVoice);
 
   function speakNextChunk() {
     if (!isSpeaking || idx >= chunks.length) {
@@ -60,7 +62,7 @@ function toggleSpeechPlayback() {
     utterance.lang = 'vi-VN';
     utterance.rate = currentSpeechRate;
     utterance.pitch = 1.0;
-    if (viVoice) {
+    if (allowCustomVoice && viVoice) {
       utterance.voice = viVoice;
     }
 
@@ -74,9 +76,18 @@ function toggleSpeechPlayback() {
     };
 
     utterance.onerror = (e) => {
-      if (e && e.error !== 'interrupted' && e.error !== 'canceled') {
-        console.warn('Lỗi đọc giọng nói:', e);
+      const errCode = e && e.error;
+      if (errCode === 'interrupted' || errCode === 'canceled') {
+        setSpeakingState(false);
+        return;
       }
+      // Nếu lỗi do giọng chọn riêng (synthesis-failed/audio-busy), thử lại bằng giọng mặc định của máy
+      if (allowCustomVoice) {
+        allowCustomVoice = false;
+        speakNextChunk();
+        return;
+      }
+      console.warn('Lỗi đọc giọng nói:', errCode || e);
       setSpeakingState(false);
     };
 
