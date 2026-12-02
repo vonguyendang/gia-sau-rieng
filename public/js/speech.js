@@ -54,6 +54,7 @@ function playViaGoogleTtsAudio(chunks, startIdx = 0) {
     const q = encodeURIComponent(chunks[idx]);
     const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=vi&client=tw-ob&q=${q}`;
     const audio = new Audio(url);
+    audio.referrerPolicy = 'no-referrer';
     currentAudio = audio;
     audio.playbackRate = currentSpeechRate;
 
@@ -102,8 +103,7 @@ function toggleSpeechPlayback() {
 
   setSpeakingState(true);
 
-  // Nếu thiết bị (đặc biệt iOS/Android) KHÔNG có giọng tiếng Việt cài sẵn -> dùng ngay Audio Google Tiếng Việt
-  if (!synth || !viVoice) {
+  if (!synth) {
     playViaGoogleTtsAudio(chunks, 0);
     return;
   }
@@ -120,7 +120,9 @@ function toggleSpeechPlayback() {
     currentUtterance = utterance;
     window._activeUtterance = utterance;
     utterance.lang = 'vi-VN';
-    utterance.voice = viVoice;
+    if (viVoice) {
+      utterance.voice = viVoice;
+    }
     utterance.rate = currentSpeechRate;
     utterance.pitch = 1.0;
 
