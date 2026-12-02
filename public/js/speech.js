@@ -83,12 +83,11 @@ function toggleSpeechPlayback() {
   stopAllSpeech();
   setSpeakingState(true);
 
-  const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '');
   const voices = synth ? (synth.getVoices() || []) : [];
   const viVoice = voices.find(v => v.lang && (v.lang.includes('vi') || v.lang.includes('VN')));
 
-  // Trên điện thoại (iOS 15.8.7 / Android cài TTSLexx) hoặc khi thiếu giọng Việt -> phát qua /api/tts MP3
-  if (isMobile || !synth || !viVoice) {
+  // Chỉ dùng /api/tts khi thiết bị KHÔNG có giọng Việt (vd iOS 15.8.7) hoặc khi Web Speech bị lỗi (vd Android cài TTSLexx)
+  if (!synth || !viVoice) {
     playViaTtsApi(splitTtsChunks(textToRead, 160));
     return;
   }
