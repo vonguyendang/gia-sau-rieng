@@ -29,37 +29,61 @@ function toggleSpeechPlayback() {
     return;
   }
 
-  synth.cancel(); // Dừng các âm thanh cũ nếu có
-
-  const utterance = new SpeechSynthesisUtterance(textToRead);
-  currentUtterance = utterance;
-
-  // Cấu hình ngôn ngữ tiếng Việt & Tốc độ đọc
-  utterance.lang = 'vi-VN';
-  utterance.rate = currentSpeechRate; // Mặc định 1.25x nhanh, dứt khoát
-  utterance.pitch = 1.0;
-
-  // Tìm giọng tiếng Việt tối ưu có sẵn trên thiết bị (iOS, Android, Windows, Mac)
-  const voices = synth.getVoices();
-  const viVoice = voices.find(v => v.lang && (v.lang.includes('vi') || v.lang.includes('VN')));
-  if (viVoice) {
-    utterance.voice = viVoice;
+  // Trên iOS/Android, gọi cancel() khi không có gì đang phát có thể làm speak() bị im lặng
+  if (synth.speaking || synth.pending) {
+    synth.cancel();
+  }
+  if (synth.paused) {
+    synth.resume();
   }
 
-  utterance.onstart = () => {
-    setSpeakingState(true);
-  };
+  // Chia nhỏ theo từng câu để tránh giới hạn độ dài (~15s/câu) trên Chrome Android & iOS Safari
+  const chunks = textToRead
+    .split(/(?<=[.!?])\s+/)
+    .map(s => s.trim())
+    .filter(Boolean);
 
-  utterance.onend = () => {
-    setSpeakingState(false);
-  };
+  const voices = synth.getVoices();
+  const viVoice = voices.find(v => v.lang && (v.lang.toLowerCase().includes('vi') || v.lang.toUpperCase().includes('VN')));
 
-  utterance.onerror = (e) => {
-    console.warn('Lỗi đọc giọng nói:', e);
-    setSpeakingState(false);
-  };
+  setSpeakingState(true);
+  let idx = 0;
 
-  synth.speak(utterance);
+  function speakNextChunk() {
+    if (!isSpeaking || idx >= chunks.length) {
+      setSpeakingState(false);
+      return;
+    }
+
+    const utterance = new SpeechSynthesisUtterance(chunks[idx]);
+    currentUtterance = utterance;
+    utterance.lang = 'vi-VN';
+    utterance.rate = currentSpeechRate;
+    utterance.pitch = 1.0;
+    if (viVoice) {
+      utterance.voice = viVoice;
+    }
+
+    utterance.onend = () => {
+      idx += 1;
+      if (isSpeaking && idx < chunks.length) {
+        speakNextChunk();
+      } else {
+        setSpeakingState(false);
+      }
+    };
+
+    utterance.onerror = (e) => {
+      if (e && e.error !== 'interrupted' && e.error !== 'canceled') {
+        console.warn('Lỗi đọc giọng nói:', e);
+      }
+      setSpeakingState(false);
+    };
+
+    synth.speak(utterance);
+  }
+
+  speakNextChunk();
 }
 
 function cycleSpeechSpeed() {
