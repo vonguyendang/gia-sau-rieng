@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T07:45:08.015773+07:00",
+  "last_updated": "2026-12-02T10:02:33.190003+07:00",
   "latest_day": "2026-12-02",
   "available_days": [
     "2026-12-02",
@@ -73,51 +73,51 @@
   "days": {
     "2026-12-02": {
       "daily_average": {
-        "ri6_a": 64750,
-        "ri6_b": 60500,
-        "monthong_a": 109750,
-        "monthong_b": 104750,
-        "musang_king": 122500,
+        "ri6_a": 60000,
+        "ri6_b": 55000,
+        "monthong_a": 110000,
+        "monthong_b": 105000,
+        "musang_king": 115000,
         "black_thorn": 130000,
-        "chuong_bo": 49333,
+        "chuong_bo": 50000,
         "sau_huu": 60000
       },
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 61500,
-          "ri6_b": 58500,
-          "monthong_a": 109500,
-          "monthong_b": 104500,
-          "musang_king": 122500,
+          "ri6_a": 60000,
+          "ri6_b": 55000,
+          "monthong_a": 110000,
+          "monthong_b": 105000,
+          "musang_king": 115000,
           "black_thorn": 130000,
           "chuong_bo": 50000,
           "sau_huu": 60000
         },
         "miendong": {
           "name": "Miền Đông",
-          "ri6_a": 62000,
-          "ri6_b": 57000,
+          "ri6_a": 57000,
+          "ri6_b": 52000,
           "monthong_a": 104000,
           "monthong_b": 100000,
-          "musang_king": 116000,
+          "musang_king": 109000,
           "black_thorn": 124000,
-          "chuong_bo": 47000,
+          "chuong_bo": 48000,
           "sau_huu": 57000
         },
         "taynguyen": {
           "name": "Tây Nguyên",
-          "ri6_a": 55000,
-          "ri6_b": 51000,
+          "ri6_a": 51000,
+          "ri6_b": 47000,
           "monthong_a": 121000,
-          "monthong_b": 115000,
-          "musang_king": 135000,
+          "monthong_b": 116000,
+          "musang_king": 127000,
           "black_thorn": 130000,
-          "chuong_bo": 49000,
+          "chuong_bo": 50000,
           "sau_huu": 60000
         }
       },
-      "source_count": 4,
+      "source_count": 6,
       "sources": [
         {
           "video_id": "CFYlHESy1JU",
@@ -206,6 +206,50 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Thị trường sầu riêng ổn định, Black Thorn giữ mức giá cao nhất."
+        },
+        {
+          "video_id": "cXMyn2Zak9U",
+          "title": "giá sầu riêng trưa nay ngày 2/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=cXMyn2Zak9U",
+          "published_at": "2026-12-02T09:38:25+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng trưa ngày 02/12/2026 tại Miền Tây: Ri6 xô vườn từ 55.000 - 60.000 đ/kg, Thái từ 105.000 - 110.000 đ/kg, các giống đặc sản tăng mạnh.",
+          "prices": {
+            "ri6_a": 60000,
+            "ri6_b": 55000,
+            "monthong_a": 110000,
+            "monthong_b": 105000,
+            "musang_king": 115000,
+            "black_thorn": 130000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Giá sầu riêng tiếp tục tăng mạnh, đặc biệt là sầu riêng Thái và Musang King nhờ nhu cầu hút hàng."
+        },
+        {
+          "video_id": "lJKuoKQmYfk",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /02/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=lJKuoKQmYfk",
+          "published_at": "2026-12-02T08:14:13+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng sáng 02/12/2026 tại khu vực Miền Tây, ghi nhận giá các giống sầu riêng tiếp tục duy trì ở mức cao và ổn định.",
+          "prices": {
+            "ri6_a": 64000,
+            "ri6_b": 59000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 130000,
+            "black_thorn": 160000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Thị trường hút hàng mạnh do các chợ đầu mối và kho đẩy mạnh thu mua, dự báo giá tiếp tục neo cao."
         }
       ]
     },
