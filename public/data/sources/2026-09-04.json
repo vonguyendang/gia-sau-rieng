@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "uZI0EiI9axQ",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ SÁU NGÀY /04/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=uZI0EiI9axQ",
+    "published_at": "2026-09-04T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin chiều ngày 04/09/2026 ghi nhận tín hiệu tích cực khi các kho lớn đồng loạt tăng gom hàng, tiêu chí thu mua hàng xô được nới lỏng và dòng tiền thanh toán nhanh chóng hơn.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 45000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "WGlqzHRz3Wk",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ SÁU NGÀY /04/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=WGlqzHRz3Wk",
+    "published_at": "2026-09-04T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng sáng 04/09/2026 tại vườn và các kho: Ri6 dao động từ 23.000 - 25.000 đ/kg, sầu Thái (Monthong) từ 62.000 - 85.000 đ/kg tùy khu vực và chất lượng.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 67000,
+      "monthong_b": 62000,
+      "musang_king": 45000,
+      "black_thorn": 70000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "OQdgC34tK7s",
+    "title": "giá sầu riêng ngày 19/6  ở Đăk Lăk",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=OQdgC34tK7s",
+    "published_at": "2026-06-19T12:00:00+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Video cập nhật giá sầu riêng Thái tại Đắk Lắk với loại A 80.000 đ/kg và loại B 60.000 đ/kg.",
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "s4ZiI12PruQ",
+    "title": "giá sầu riêng ngày 19/6",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=s4ZiI12PruQ",
+    "published_at": "2026-06-19T12:00:00+07:00",
+    "region": "Đông Nam Bộ",
+    "summary": "Cập nhật giá sầu riêng tại Bình Phước (Thái loại A 85k, loại B 65k; Ri6 loại A 41k, loại B 26k) và Đồng Nai (Thái loại A 77k, loại B 57k; Ri6 loại A 40k, loại B 25k).",
+    "prices": {
+      "ri6_a": 31000,
+      "ri6_b": 26000,
+      "monthong_a": 70000,
+      "monthong_b": 65000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "X3HXUEwUJ2s",
+    "title": "Giá sầu riêng hôm nay ngày 28/4/2026: Thị trường biến động.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=X3HXUEwUJ2s",
+    "published_at": "2026-04-28T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng ngày 28/4/2026 biến động giảm ở cả sầu Thái và Ri6 do nguồn cung tăng và ảnh hưởng từ sầu riêng Thái Lan.",
+    "prices": {
+      "ri6_a": 45000,
+      "ri6_b": 40000,
+      "monthong_a": 105000,
+      "monthong_b": 100000,
+      "musang_king": 95000,
+      "black_thorn": 125000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

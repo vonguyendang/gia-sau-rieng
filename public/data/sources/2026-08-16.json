@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "ws17WGo2tpA",
+    "title": "giá sầu riêng hôm nay ngày 16/8/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=ws17WGo2tpA",
+    "published_at": "2026-08-16T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng tại vườn ngày 16/8/2026 cho thấy giá các loại Ri6 và Thái ổn định ở mức thấp so với năm trước. Ri6 dao động từ 22.000 - 25.000 đ/kg tuỳ khu vực.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 53000,
+      "monthong_b": 48000,
+      "musang_king": 50000,
+      "black_thorn": 70000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]
