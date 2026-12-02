@@ -435,8 +435,8 @@ Cả 3 workflow (`.github/workflows/update_prices.yml`, `.github/workflows/backf
 
 Kiến trúc **Hybrid Runner** đã tích hợp sẵn trong [`.github/workflows/update_prices.yml`](../.github/workflows/update_prices.yml) và [`.github/workflows/backfill_history.yml`](../.github/workflows/backfill_history.yml):
 
-* **Khi máy tính ở nhà đang bật (Runner Online):** Job `select-runner` tự động đẩy phiên chạy về **`self-hosted`** (dùng IP mạng dân cư VN $\to$ YouTube không chặn bot, tải phụ đề/audio mượt 100%).
-* **Khi máy tính ở nhà đang tắt/ngủ (Runner Offline):** `select-runner` tự động rơi về **`ubuntu-latest`** (Cloud GitHub + `video_url` fallback) để không bao giờ bị treo hay lỡ khung giờ.
+* **Khi máy tính ở nhà đang bật (Runner Online):** Nếu bước Cloud vẫn còn video bị YouTube chặn hoàn toàn, job `fetch-local-fallback` tự động chạy trên **`self-hosted`** bằng IP mạng VN.
+* **Khi máy tính ở nhà đang tắt/ngủ (Runner Offline):** GitHub giữ `fetch-local-fallback` ở trạng thái `Queued` tới khi mở máy; nếu bị hủy/tắt máy giữa chừng (`cancelled`), job `notify-on-cancel` trên Cloud (`ubuntu-latest`) vẫn tự động bắn thông báo về Telegram.
 
 ### Bước 1: Cài đặt Self-hosted Runner trên máy Mac (Làm 1 lần)
 
