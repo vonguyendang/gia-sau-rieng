@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "t6zuup1PHIY",
+    "title": "giá sầu riêng hôm nay 11/6/2026 giá lại tăng khu bình phước",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=t6zuup1PHIY",
+    "published_at": "2026-06-11T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật bảng giá sầu riêng tại các kho khu vực Bình Phước, Đồng Nai và miền Tây với xu hướng tăng nhẹ so với hôm trước.",
+    "prices": {
+      "ri6_a": 34000,
+      "ri6_b": 29000,
+      "monthong_a": 74000,
+      "monthong_b": 69000,
+      "musang_king": 85000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

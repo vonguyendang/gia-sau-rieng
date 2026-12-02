@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "qDiQVWoKsoI",
+    "title": "giá sầu riêng hôm nay 9/6/2026 Huỳnh Miền Đông mới nhất",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=qDiQVWoKsoI",
+    "published_at": "2026-06-09T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Video cập nhật bảng giá sầu riêng tại các kho của các khu vực Đồng Nai, Bình Phước, Miền Tây và Long Khánh với Ri6 và sầu riêng Thái có các mức giá tùy thuộc vào hàng đẹp hay hàng lỗi.",
+    "prices": {
+      "ri6_a": 34000,
+      "ri6_b": 29000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 80000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "op1mrmpNX2M",
+    "title": "Giá Sầu Riêng Hôm Nay 30/09/2026: Hồi Hộp Ri Sáu Miền Tây Giảm Sâu",
+    "channel_name": "Giá Nông Sản 47",
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "video_url": "https://www.youtube.com/watch?v=op1mrmpNX2M",
+    "published_at": "2026-09-30T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin giá sầu riêng ngày 30/09/2026 ghi nhận sầu riêng Ri6 tại miền Tây giảm 8.000 đồng/kg, trong khi giá Thái đi ngang.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 69000,
+      "monthong_b": 64000,
+      "musang_king": 65000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

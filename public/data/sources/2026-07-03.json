@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "aaTt1rxy-qE",
+    "title": "giá sầu riêng hôm nay ngày 3/7/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=aaTt1rxy-qE",
+    "published_at": "2026-07-03T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 3/7/2026 tại các vùng miền Tây, Miền Đông và Tây Nguyên. Giá sầu riêng biến động giảm mạnh, Ri6 dao động quanh mức 22.000 - 25.000 đ/kg và Thái từ 40.000 - 53.000 đ/kg.",
+    "prices": {
+      "ri6_a": 24000,
+      "ri6_b": 22000,
+      "monthong_a": 45000,
+      "monthong_b": 40000,
+      "musang_king": 60000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

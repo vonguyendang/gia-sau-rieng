@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "4pIKbWe_hwo",
+    "title": "giá sầu riêng trưa nay ngày 25/6/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=4pIKbWe_hwo",
+    "published_at": "2026-06-25T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 25/6/2026 tại Miền Tây, Tây Ninh, Bình Phước, Đồng Nai và Tây Nguyên. Giá Ri6 và Thái giảm sâu, Ri6 xô vườn dao động từ 22.000 - 24.000 đ/kg.",
+    "prices": {
+      "ri6_a": 24000,
+      "ri6_b": 22000,
+      "monthong_a": 52000,
+      "monthong_b": 50000,
+      "musang_king": 58000,
+      "black_thorn": 88000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

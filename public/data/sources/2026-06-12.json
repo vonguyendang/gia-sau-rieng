@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "93XpRvlChuM",
+    "title": "Giá sầu riêng hôm nay 12/6/2026 giá sầu riêng đang lên",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=93XpRvlChuM",
+    "published_at": "2026-06-12T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Video cập nhật giá sầu riêng tại các kho (kho anh Dũng, kho chị Diệu) với Ri6 loại A khoảng 44k-45k, loại B khoảng 27k-29k; sầu riêng Thái (Monthong) loại A từ 88k-92k, loại B từ 67k-72k và Musang King khoảng 82k.",
+    "prices": {
+      "ri6_a": 34000,
+      "ri6_b": 29000,
+      "monthong_a": 77000,
+      "monthong_b": 72000,
+      "musang_king": 82000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

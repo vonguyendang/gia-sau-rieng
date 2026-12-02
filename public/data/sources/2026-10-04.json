@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "84-URFhn3a4",
+    "title": "Giá Sầu Riêng Hôm Nay 04/10/2026: Hoang Mang Thái Tụt, Ri Sáu Bật Lên",
+    "channel_name": "Giá Nông Sản 47",
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "video_url": "https://www.youtube.com/watch?v=84-URFhn3a4",
+    "published_at": "2026-10-04T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin giá sầu riêng ngày 04/10/2026 ghi nhận Ri6 miền Tây tăng nhẹ còn Thái giảm mạnh, các vùng khác có sự biến động trái chiều.",
+    "prices": {
+      "ri6_a": 55000,
+      "ri6_b": 50000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": 65000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

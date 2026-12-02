@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "ETXB__lczT4",
+    "title": "Giá sầu riêng hôm nay 13/6/2026 giá sầu riêng miền đông bình phước",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=ETXB__lczT4",
+    "published_at": "2026-06-13T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật giá sầu riêng tại các kho khu vực miền Tây, Miền Đông và Bình Phước với Thái loại A 93k, loại B 73k; Ri6 loại A 45k, loại B 30k.",
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 30000,
+      "monthong_a": 78000,
+      "monthong_b": 73000,
+      "musang_king": 84000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

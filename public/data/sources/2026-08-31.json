@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "GFvtlXBnpmI",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI NGÀY /31/08/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=GFvtlXBnpmI",
+    "published_at": "2026-08-31T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều 31/08/2026 tại Miền Tây: Ri6 xô vườn 23.000 - 25.000 đ/kg, Thái xô vườn 45.000 - 50.000 đ/kg, Musang King xô vườn quanh 45.000 đ/kg. Thị trường giao dịch ổn định, kho thu mua xuyên lễ.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": 45000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "bW4JOhhuPqw",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ HAI NGÀY /31/08/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=bW4JOhhuPqw",
+    "published_at": "2026-08-31T12:00:00+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Cập nhật giá sầu riêng ngày 31/08/2026 tại khu vực Đắk Lắk (Tây Nguyên). Sầu Thái Monthong dao động từ 70.000 đến 81.000 đ/kg, Ri6 từ 17.000 đến 20.000 đ/kg, Musang King từ 40.000 đến 45.000 đ/kg.",
+    "prices": {
+      "ri6_a": 20000,
+      "ri6_b": 17000,
+      "monthong_a": 79000,
+      "monthong_b": 70000,
+      "musang_king": 40000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

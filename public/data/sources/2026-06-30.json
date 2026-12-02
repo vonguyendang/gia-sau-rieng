@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "3_q6IyPXZLU",
+    "title": "giá sầu riêng trưa nay ngày 30/6/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=3_q6IyPXZLU",
+    "published_at": "2026-06-30T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 30/6/2026: Sầu riêng Ri6 xô vườn dao động từ 22.000 - 24.000 đ/kg, sầu riêng Thái (Monthong) xô vườn từ 50.000 - 60.000 đ/kg tùy khu vực Miền Tây, Tây Nguyên và Đông Nam Bộ.",
+    "prices": {
+      "ri6_a": 24000,
+      "ri6_b": 22000,
+      "monthong_a": 60000,
+      "monthong_b": 50000,
+      "musang_king": 60000,
+      "black_thorn": 85000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]
