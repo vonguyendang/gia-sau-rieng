@@ -31,32 +31,49 @@ function toggleSpeechPlayback() {
 
   synth.cancel();
 
-  const utterance = new SpeechSynthesisUtterance(textToRead);
-  currentUtterance = utterance;
-  utterance.lang = 'vi-VN';
-  utterance.rate = currentSpeechRate;
-  utterance.pitch = 1.0;
+  // Chia thành các đoạn <= 280 ký tự (giữ nguyên toàn bộ nội dung) để không vượt giới hạn Android Google TTS,
+  // và xếp hàng synth.speak() đồng bộ ngay trong thao tác bấm nút.
+  const sentences = (textToRead.match(/[^.!?]+[.!?]*/g) || [textToRead]).map(s => s.trim()).filter(Boolean);
+  const parts = [];
+  let buf = '';
+  for (const s of sentences) {
+    if (buf && (buf + ' ' + s).length > 280) {
+      parts.push(buf);
+      buf = s;
+    } else {
+      buf = buf ? `${buf} ${s}` : s;
+    }
+  }
+  if (buf) parts.push(buf);
 
   const voices = synth.getVoices() || [];
   const viVoice = voices.find(v => v.lang && (v.lang.includes('vi') || v.lang.includes('VN')));
-  if (viVoice) {
-    utterance.voice = viVoice;
-  }
+  window._speechQueue = [];
 
-  utterance.onstart = () => {
-    setSpeakingState(true);
-  };
-
-  utterance.onend = () => {
-    setSpeakingState(false);
-  };
-
-  utterance.onerror = (e) => {
-    console.warn('Lỗi đọc giọng nói:', e);
-    setSpeakingState(false);
-  };
-
-  synth.speak(utterance);
+  parts.forEach((part, idx) => {
+    const utterance = new SpeechSynthesisUtterance(part);
+    utterance.lang = 'vi-VN';
+    utterance.rate = currentSpeechRate;
+    utterance.pitch = 1.0;
+    if (viVoice) {
+      utterance.voice = viVoice;
+    }
+    if (idx === 0) {
+      utterance.onstart = () => setSpeakingState(true);
+    }
+    if (idx === parts.length - 1) {
+      utterance.onend = () => setSpeakingState(false);
+    }
+    utterance.onerror = (e) => {
+      if (e && e.error !== 'interrupted' && e.error !== 'canceled') {
+        console.warn('Lỗi đọc giọng nói:', e);
+      }
+      setSpeakingState(false);
+    };
+    window._speechQueue.push(utterance);
+    currentUtterance = utterance;
+    synth.speak(utterance);
+  });
 }
 
 function cycleSpeechSpeed() {
