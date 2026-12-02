@@ -8,76 +8,17 @@ const AVAILABLE_SPEECH_RATES = [1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9
 let currentSpeechRate = parseFloat(localStorage.getItem('durian_speech_rate')) || 1.2;
 let isSpeaking = false;
 let currentUtterance = null;
-let currentAudio = null;
-
-function stopAllSpeech() {
-  if (window.speechSynthesis && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
-    window.speechSynthesis.cancel();
-  }
-  if (currentAudio) {
-    currentAudio.pause();
-    currentAudio.src = '';
-    currentAudio = null;
-  }
-}
-
-function splitSpeechChunks(text, maxLen = 160) {
-  const sentences = (text.match(/[^.!?]+[.!?]*/g) || [text]).map(s => s.trim()).filter(Boolean);
-  const chunks = [];
-  for (const s of sentences) {
-    if (s.length <= maxLen) {
-      chunks.push(s);
-    } else {
-      const parts = s.split(/,\s*/);
-      let buf = '';
-      for (const p of parts) {
-        if ((buf + ', ' + p).length > maxLen && buf) {
-          chunks.push(buf.trim());
-          buf = p;
-        } else {
-          buf = buf ? `${buf}, ${p}` : p;
-        }
-      }
-      if (buf) chunks.push(buf.trim());
-    }
-  }
-  return chunks;
-}
-
-function playViaGoogleTtsAudio(chunks, startIdx = 0) {
-  let idx = startIdx;
-  function next() {
-    if (!isSpeaking || idx >= chunks.length) {
-      setSpeakingState(false);
-      return;
-    }
-    const q = encodeURIComponent(chunks[idx]);
-    const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=vi&client=tw-ob&q=${q}`;
-    const audio = new Audio(url);
-    audio.referrerPolicy = 'no-referrer';
-    currentAudio = audio;
-    audio.playbackRate = currentSpeechRate;
-
-    audio.onended = () => {
-      idx += 1;
-      if (isSpeaking && idx < chunks.length) next();
-      else setSpeakingState(false);
-    };
-    audio.onerror = () => {
-      setSpeakingState(false);
-    };
-    audio.play().catch(() => {
-      setSpeakingState(false);
-    });
-  }
-  next();
-}
 
 function toggleSpeechPlayback() {
+  if (!('speechSynthesis' in window)) {
+    alert('Trình duyệt của bạn chưa hỗ trợ tính năng đọc giọng nói Web Speech.');
+    return;
+  }
+
   const synth = window.speechSynthesis;
 
   if (isSpeaking) {
-    stopAllSpeech();
+    synth.cancel();
     setSpeakingState(false);
     return;
   }
@@ -88,67 +29,34 @@ function toggleSpeechPlayback() {
     return;
   }
 
-  stopAllSpeech();
-  if (synth && synth.paused) {
-    synth.resume();
+  synth.cancel();
+
+  const utterance = new SpeechSynthesisUtterance(textToRead);
+  currentUtterance = utterance;
+  utterance.lang = 'vi-VN';
+  utterance.rate = currentSpeechRate;
+  utterance.pitch = 1.0;
+
+  const voices = synth.getVoices() || [];
+  const viVoice = voices.find(v => v.lang && (v.lang.includes('vi') || v.lang.includes('VN')));
+  if (viVoice) {
+    utterance.voice = viVoice;
   }
 
-  const chunks = splitSpeechChunks(textToRead, 160);
-  const voices = synth ? (synth.getVoices() || []) : [];
-  const isViVoice = (v) => {
-    const lang = (v.lang || '').replace('_', '-').toLowerCase();
-    return lang.startsWith('vi') || /tiếng việt|vietnam|\blinh\b/i.test(v.name || '');
+  utterance.onstart = () => {
+    setSpeakingState(true);
   };
-  const viVoice = voices.find(v => isViVoice(v) && v.localService !== false) || voices.find(isViVoice);
 
-  setSpeakingState(true);
+  utterance.onend = () => {
+    setSpeakingState(false);
+  };
 
-  if (!synth) {
-    playViaGoogleTtsAudio(chunks, 0);
-    return;
-  }
+  utterance.onerror = (e) => {
+    console.warn('Lỗi đọc giọng nói:', e);
+    setSpeakingState(false);
+  };
 
-  let idx = 0;
-
-  function speakNextChunk() {
-    if (!isSpeaking || idx >= chunks.length) {
-      setSpeakingState(false);
-      return;
-    }
-
-    const utterance = new SpeechSynthesisUtterance(chunks[idx]);
-    currentUtterance = utterance;
-    window._activeUtterance = utterance;
-    utterance.lang = 'vi-VN';
-    if (viVoice) {
-      utterance.voice = viVoice;
-    }
-    utterance.rate = currentSpeechRate;
-    utterance.pitch = 1.0;
-
-    utterance.onend = () => {
-      idx += 1;
-      if (isSpeaking && idx < chunks.length) {
-        speakNextChunk();
-      } else {
-        setSpeakingState(false);
-      }
-    };
-
-    utterance.onerror = (e) => {
-      const errCode = e && e.error;
-      if (errCode === 'interrupted' || errCode === 'canceled') {
-        setSpeakingState(false);
-        return;
-      }
-      // Nếu Web Speech trên Android/iOS lỗi giữa chừng -> chuyển mượt sang Audio Google Tiếng Việt
-      playViaGoogleTtsAudio(chunks, idx);
-    };
-
-    synth.speak(utterance);
-  }
-
-  speakNextChunk();
+  synth.speak(utterance);
 }
 
 function cycleSpeechSpeed() {
