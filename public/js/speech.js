@@ -8,17 +8,75 @@ const AVAILABLE_SPEECH_RATES = [1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9
 let currentSpeechRate = parseFloat(localStorage.getItem('durian_speech_rate')) || 1.2;
 let isSpeaking = false;
 let currentUtterance = null;
+let currentAudio = null;
+
+function stopAllSpeech() {
+  if (window.speechSynthesis && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
+    window.speechSynthesis.cancel();
+  }
+  if (currentAudio) {
+    currentAudio.pause();
+    currentAudio.src = '';
+    currentAudio = null;
+  }
+}
+
+function splitSpeechChunks(text, maxLen = 160) {
+  const sentences = (text.match(/[^.!?]+[.!?]*/g) || [text]).map(s => s.trim()).filter(Boolean);
+  const chunks = [];
+  for (const s of sentences) {
+    if (s.length <= maxLen) {
+      chunks.push(s);
+    } else {
+      const parts = s.split(/,\s*/);
+      let buf = '';
+      for (const p of parts) {
+        if ((buf + ', ' + p).length > maxLen && buf) {
+          chunks.push(buf.trim());
+          buf = p;
+        } else {
+          buf = buf ? `${buf}, ${p}` : p;
+        }
+      }
+      if (buf) chunks.push(buf.trim());
+    }
+  }
+  return chunks;
+}
+
+function playViaGoogleTtsAudio(chunks, startIdx = 0) {
+  let idx = startIdx;
+  function next() {
+    if (!isSpeaking || idx >= chunks.length) {
+      setSpeakingState(false);
+      return;
+    }
+    const q = encodeURIComponent(chunks[idx]);
+    const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=vi&client=tw-ob&q=${q}`;
+    const audio = new Audio(url);
+    currentAudio = audio;
+    audio.playbackRate = currentSpeechRate;
+
+    audio.onended = () => {
+      idx += 1;
+      if (isSpeaking && idx < chunks.length) next();
+      else setSpeakingState(false);
+    };
+    audio.onerror = () => {
+      setSpeakingState(false);
+    };
+    audio.play().catch(() => {
+      setSpeakingState(false);
+    });
+  }
+  next();
+}
 
 function toggleSpeechPlayback() {
-  if (!('speechSynthesis' in window)) {
-    alert('Trình duyệt của bạn chưa hỗ trợ tính năng đọc giọng nói Web Speech.');
-    return;
-  }
-
   const synth = window.speechSynthesis;
 
   if (isSpeaking) {
-    synth.cancel();
+    stopAllSpeech();
     setSpeakingState(false);
     return;
   }
@@ -29,20 +87,13 @@ function toggleSpeechPlayback() {
     return;
   }
 
-  // Trên iOS/Android, gọi cancel() khi không có gì đang phát có thể làm speak() bị im lặng
-  if (synth.speaking || synth.pending) {
-    synth.cancel();
-  }
-  if (synth.paused) {
+  stopAllSpeech();
+  if (synth && synth.paused) {
     synth.resume();
   }
 
-  // Chia nhỏ theo từng câu (không dùng regex lookbehind để tương thích 100% iOS Safari cũ)
-  const chunks = (textToRead.match(/[^.!?]+[.!?]*/g) || [textToRead])
-    .map(s => s.trim())
-    .filter(Boolean);
-
-  const voices = synth.getVoices() || [];
+  const chunks = splitSpeechChunks(textToRead, 160);
+  const voices = synth ? (synth.getVoices() || []) : [];
   const isViVoice = (v) => {
     const lang = (v.lang || '').replace('_', '-').toLowerCase();
     return lang.startsWith('vi') || /tiếng việt|vietnam|\blinh\b/i.test(v.name || '');
@@ -50,8 +101,14 @@ function toggleSpeechPlayback() {
   const viVoice = voices.find(v => isViVoice(v) && v.localService !== false) || voices.find(isViVoice);
 
   setSpeakingState(true);
+
+  // Nếu thiết bị (đặc biệt iOS/Android) KHÔNG có giọng tiếng Việt cài sẵn -> dùng ngay Audio Google Tiếng Việt
+  if (!synth || !viVoice) {
+    playViaGoogleTtsAudio(chunks, 0);
+    return;
+  }
+
   let idx = 0;
-  let allowCustomVoice = Boolean(viVoice);
 
   function speakNextChunk() {
     if (!isSpeaking || idx >= chunks.length) {
@@ -61,13 +118,11 @@ function toggleSpeechPlayback() {
 
     const utterance = new SpeechSynthesisUtterance(chunks[idx]);
     currentUtterance = utterance;
-    window._activeUtterance = utterance; // Chống Android Chrome GC thu hồi utterance giữa chừng
+    window._activeUtterance = utterance;
     utterance.lang = 'vi-VN';
+    utterance.voice = viVoice;
     utterance.rate = currentSpeechRate;
     utterance.pitch = 1.0;
-    if (allowCustomVoice && viVoice) {
-      utterance.voice = viVoice;
-    }
 
     utterance.onend = () => {
       idx += 1;
@@ -84,20 +139,8 @@ function toggleSpeechPlayback() {
         setSpeakingState(false);
         return;
       }
-      if (allowCustomVoice) {
-        allowCustomVoice = false;
-        speakNextChunk();
-        return;
-      }
-      console.warn('Lỗi đọc giọng nói:', errCode || e);
-      setSpeakingState(false);
-      const textSpan = document.getElementById('speech-text');
-      if (textSpan) {
-        textSpan.textContent = 'Máy chưa bật giọng Việt';
-        setTimeout(() => {
-          if (!isSpeaking) textSpan.textContent = 'Nghe Báo Giá';
-        }, 3000);
-      }
+      // Nếu Web Speech trên Android/iOS lỗi giữa chừng -> chuyển mượt sang Audio Google Tiếng Việt
+      playViaGoogleTtsAudio(chunks, idx);
     };
 
     synth.speak(utterance);
