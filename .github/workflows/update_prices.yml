@@ -55,7 +55,7 @@ jobs:
         run: |
           NEEDS="false"
           if [ -f "${{ runner.temp }}/workflow_run.log" ]; then
-            if grep -qE "Sign in to confirm|Chưa thể phân tích video" "${{ runner.temp }}/workflow_run.log"; then
+            if grep -qE "Chưa thể phân tích video|\[LỖI\] Không nhận được phản hồi" "${{ runner.temp }}/workflow_run.log"; then
               NEEDS="true"
             fi
           fi
