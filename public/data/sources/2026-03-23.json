@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "fNnISJkbXDY",
+    "title": "Giá sầu riêng hôm nay ngày 23/3/2026: Sầu riêng Ri6 loại A có giá từ 90.000 - 95.000 đồng/kg.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=fNnISJkbXDY",
+    "published_at": "2026-03-23T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng ngày 23/3/2026 tiếp tục tăng ở các giống chủ lực như Ri6 và Thái do nguồn cung cuối vụ giảm mạnh và nhu cầu thu mua tăng.",
+    "prices": {
+      "ri6_a": 95000,
+      "ri6_b": 90000,
+      "monthong_a": 145000,
+      "monthong_b": 140000,
+      "musang_king": 140000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
+  }
+]

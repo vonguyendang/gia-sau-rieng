@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "iXrRfw8pJl8",
+    "title": "Giá sầu riêng hôm nay ngày 1/4/2026: Sầu Thái VIP A lập đỉnh.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=iXrRfw8pJl8",
+    "published_at": "2026-04-01T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 1/4/2026: Sầu Thái VIP loại A đạt mức giá cao từ 150.000 đến 160.000 đ/kg, các loại sầu Thái, Ri6, Musang King và Chuồng Bò có mức giá biến động theo từng khu vực và chất lượng.",
+    "prices": {
+      "ri6_a": 71000,
+      "ri6_b": 65000,
+      "monthong_a": 135000,
+      "monthong_b": 130000,
+      "musang_king": 120000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  }
+]

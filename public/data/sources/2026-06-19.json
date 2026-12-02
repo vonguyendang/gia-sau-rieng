@@ -38,5 +38,45 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "e5boKB2tgJ8",
+    "title": "giá sầu riêng hôm 19/6 tại kho",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=e5boKB2tgJ8",
+    "published_at": "2026-06-19T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 19/6/2026 tại Bình Phước và Miền Tây, trong đó Bình Phước Thái 80-82k, Miền Tây Ri6 38-23k, Thái 70-72k.",
+    "prices": {
+      "ri6_a": 32000,
+      "ri6_b": 27000,
+      "monthong_a": 82000,
+      "monthong_b": 80000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "wqWe9PmC2Co",
+    "title": "giá sầu riêng hôm nay 19/6/2026  tình hình giá tại kho",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=wqWe9PmC2Co",
+    "published_at": "2026-06-19T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Video cap nhat gia sau rieng tai nhieu kho vuc voi Thai loai A 78k, loai B 58k; Ri6 loai A 42k, loai B 27k; Musang King loai A 73k, loai B 53k.",
+    "prices": {
+      "ri6_a": 32000,
+      "ri6_b": 27000,
+      "monthong_a": 63000,
+      "monthong_b": 58000,
+      "musang_king": 73000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

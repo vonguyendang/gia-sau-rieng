@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "C6Os4mzm8Ns",
+    "title": "Giá Sầu Riêng Hôm Nay 07/10/2026: Hồi Hộp Giá Phân Hóa Rõ Rệt",
+    "channel_name": "Giá Nông Sản 47",
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "video_url": "https://www.youtube.com/watch?v=C6Os4mzm8Ns",
+    "published_at": "2026-10-07T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin giá sầu riêng ngày 07/10/2026 ghi nhận sự phân hóa giá mạnh giữa các vùng và các giống, Ri6 miền Tây tăng giá nhẹ trong khi Thái loại B tại Đắk Lắk giảm nhẹ.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 56000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

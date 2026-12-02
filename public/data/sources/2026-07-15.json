@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "Sy4AavV0S4o",
+    "title": "giá sầu riêng trưa nay ngày 15/7/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=Sy4AavV0S4o",
+    "published_at": "2026-07-15T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 15/7/2026 tại các khu vực Miền Tây, Miền Đông và Tây Nguyên. Ri6 dao động từ 22.000 đến 24.000 đ/kg, Thái (Monthong) từ 45.000 đến 53.000 đ/kg.",
+    "prices": {
+      "ri6_a": 24000,
+      "ri6_b": 22000,
+      "monthong_a": 53000,
+      "monthong_b": 45000,
+      "musang_king": 55000,
+      "black_thorn": 75000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

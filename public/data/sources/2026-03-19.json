@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "bRRI5SkgGCs",
+    "title": "Giá sầu riêng hôm nay ngày 19/3/2026: Thị trường tiếp tục duy trì mức cao.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=bRRI5SkgGCs",
+    "published_at": "2026-03-19T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 19/3/2026: Sầu Thái loại B dao động 115.000 - 125.000 đ/kg, Ri6 loại B từ 67.000 - 71.000 đ/kg tùy khu vực.",
+    "prices": {
+      "ri6_a": 71000,
+      "ri6_b": 67000,
+      "monthong_a": 125000,
+      "monthong_b": 115000,
+      "musang_king": 120000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
+  }
+]

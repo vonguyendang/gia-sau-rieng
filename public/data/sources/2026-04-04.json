@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "wylB9rwM0Jo",
+    "title": "Giá sầu riêng hôm nay ngày 4/4/2026: Tăng trở lại tại nhiều nơi.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=wylB9rwM0Jo",
+    "published_at": "2026-04-04T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng ngày 04/04/2026 ghi nhận đà tăng trở lại tại khu vực Đồng bằng sông Cửu Long. Giá xô Tháidao động từ 134.000 - 145.000 đ/kg và Ri6 xô từ 85.000 - 95.000 đ/kg.",
+    "prices": {
+      "ri6_a": 95000,
+      "ri6_b": 85000,
+      "monthong_a": 145000,
+      "monthong_b": 134000,
+      "musang_king": 112000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "fxVD7aAuy-M",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ TƯ NGÀY /02/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=fxVD7aAuy-M",
+    "published_at": "2026-09-02T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều 02/09/2026 tại Miền Tây: Ri6 xô vườn từ 23.000 - 25.000 đ/kg, Thái xô vườn từ 45.000 - 50.000 đ/kg, Musang King từ 40.000 - 45.000 đ/kg và Black Thorn từ 70.000 - 80.000 đ/kg.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": 45000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "tu3n_2cgLk0",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /02/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=tu3n_2cgLk0",
+    "published_at": "2026-09-02T12:00:00+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Giá sầu riêng sau lễ tăng mạnh ở một số kho vựa, khu vực Tây Nguyên sầu Thái đẹp từ 55.000 - 60.000 đ/kg.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 45000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

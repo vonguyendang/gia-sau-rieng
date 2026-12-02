@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "-W_cWJXiqfI",
+    "title": "giá sầu riêng trưa nay ngày 4/8/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=-W_cWJXiqfI",
+    "published_at": "2026-08-04T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 4/8/2026 tại Miền Tây, Miền Đông và Tây Nguyên. Giá sầu riêng Thái và các loại có xu hướng tiếp tục tăng.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 64000,
+      "monthong_b": 58000,
+      "musang_king": 60000,
+      "black_thorn": 70000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

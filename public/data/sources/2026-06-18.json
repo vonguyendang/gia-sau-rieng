@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "p-SEl4s9BhE",
+    "title": "giá sầu riêng miền tây 18/6",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=p-SEl4s9BhE",
+    "published_at": "2026-06-18T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng miền Tây ngày 18/6, Ri6 loại A giá 72.000 đ/kg, loại B (giá xô) 52.000 đ/kg.",
+    "prices": {
+      "ri6_a": 57000,
+      "ri6_b": 52000,
+      "monthong_a": null,
+      "monthong_b": null,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "5dq1-jVZqLM",
+    "title": "Giá sầu riêng hôm nay 18/6/2026 thắm trần vlog",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=5dq1-jVZqLM",
+    "published_at": "2026-06-18T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật giá sầu riêng Thái và Ri6 tại khu vực Miền Tây và Bình Phước với giá Thái dao động từ 60.000 đến 80.000 đ/kg, Ri6 từ 25.000 đến 40.000 đ/kg.",
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

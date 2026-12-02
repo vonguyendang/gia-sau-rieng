@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "x2Yq8fYRl1I",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA NGÀY /01/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=x2Yq8fYRl1I",
+    "published_at": "2026-09-01T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 01/09/2026 tại Miền Tây và các vùng. Sầu riêng Ri6 xô từ 23.000 - 25.000 đ/kg, Thái xô từ 45.000 - 50.000 đ/kg, Musang King xô từ 40.000 - 45.000 đ/kg. Thị trường ghi nhận tín hiệu tăng giá ở các kho.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": 45000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "Mcx2P9nSD_Y",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA NGÀY /01/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=Mcx2P9nSD_Y",
+    "published_at": "2026-09-01T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng sáng 01/09/2026: Ri6 miền Tây dao động từ 23.000 - 25.000 đ/kg, sầu Thái từ 45.000 - 50.000 đ/kg, Musang Kinh miền Tây khoảng 40.000 - 45.000 đ/kg. Thị trường duy trì ổn định trong dịp lễ.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": 45000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]
