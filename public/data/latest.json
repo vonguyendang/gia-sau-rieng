@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T06:01:29.018035+07:00",
+  "last_updated": "2026-12-02T07:45:08.015773+07:00",
   "latest_day": "2026-12-02",
   "available_days": [
     "2026-12-02",
@@ -73,13 +73,13 @@
   "days": {
     "2026-12-02": {
       "daily_average": {
-        "ri6_a": 61000,
-        "ri6_b": 57333,
-        "monthong_a": 108000,
-        "monthong_b": 103000,
-        "musang_king": 126667,
-        "black_thorn": null,
-        "chuong_bo": 50000,
+        "ri6_a": 64750,
+        "ri6_b": 60500,
+        "monthong_a": 109750,
+        "monthong_b": 104750,
+        "musang_king": 122500,
+        "black_thorn": 130000,
+        "chuong_bo": 49333,
         "sau_huu": 60000
       },
       "by_region": {
@@ -90,34 +90,34 @@
           "monthong_a": 109500,
           "monthong_b": 104500,
           "musang_king": 122500,
-          "black_thorn": null,
+          "black_thorn": 130000,
           "chuong_bo": 50000,
           "sau_huu": 60000
         },
         "miendong": {
           "name": "Miền Đông",
-          "ri6_a": 58000,
-          "ri6_b": 54000,
-          "monthong_a": 103000,
-          "monthong_b": 98000,
-          "musang_king": 120000,
-          "black_thorn": null,
-          "chuong_bo": 48000,
+          "ri6_a": 62000,
+          "ri6_b": 57000,
+          "monthong_a": 104000,
+          "monthong_b": 100000,
+          "musang_king": 116000,
+          "black_thorn": 124000,
+          "chuong_bo": 47000,
           "sau_huu": 57000
         },
         "taynguyen": {
           "name": "Tây Nguyên",
-          "ri6_a": 52000,
-          "ri6_b": 49000,
-          "monthong_a": 119000,
-          "monthong_b": 113000,
-          "musang_king": 139000,
-          "black_thorn": null,
-          "chuong_bo": 50000,
+          "ri6_a": 55000,
+          "ri6_b": 51000,
+          "monthong_a": 121000,
+          "monthong_b": 115000,
+          "musang_king": 135000,
+          "black_thorn": 130000,
+          "chuong_bo": 49000,
           "sau_huu": 60000
         }
       },
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         {
           "video_id": "CFYlHESy1JU",
@@ -184,6 +184,28 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Giá sầu riêng tiếp tục giữ đà đi lên, hàng Thái bứt phá do sức mua và lực kéo từ thị trường miền Tây."
+        },
+        {
+          "video_id": "wpqydeUup3w",
+          "title": "Giá sầu riêng hôm nay ngày 2/12/2026: Black Thorn có giá cao nhất.",
+          "channel_name": "VTC Nông Nghiệp Xanh",
+          "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+          "video_url": "https://www.youtube.com/watch?v=wpqydeUup3w",
+          "published_at": "2026-12-02T07:34:43+07:00",
+          "region": "Chung",
+          "summary": "Cập nhật giá sầu riêng ngày 2/12/2026 tại các vùng trọng điểm với sầu Thái loại A 130.000 đ/kg và Black Thorn dẫn đầu.",
+          "prices": {
+            "ri6_a": 76000,
+            "ri6_b": 70000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 110000,
+            "black_thorn": 130000,
+            "chuong_bo": 48000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Thị trường sầu riêng ổn định, Black Thorn giữ mức giá cao nhất."
         }
       ]
     },

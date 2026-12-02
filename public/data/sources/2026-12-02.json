@@ -64,5 +64,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Giá sầu riêng tiếp tục giữ đà đi lên, hàng Thái bứt phá do sức mua và lực kéo từ thị trường miền Tây."
+  },
+  {
+    "video_id": "wpqydeUup3w",
+    "title": "Giá sầu riêng hôm nay ngày 2/12/2026: Black Thorn có giá cao nhất.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=wpqydeUup3w",
+    "published_at": "2026-12-02T07:34:43+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 2/12/2026 tại các vùng trọng điểm với sầu Thái loại A 130.000 đ/kg và Black Thorn dẫn đầu.",
+    "prices": {
+      "ri6_a": 76000,
+      "ri6_b": 70000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 110000,
+      "black_thorn": 130000,
+      "chuong_bo": 48000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Thị trường sầu riêng ổn định, Black Thorn giữ mức giá cao nhất."
   }
 ]
