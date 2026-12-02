@@ -164,7 +164,21 @@ function generateSpeechScript() {
           let speechName = f.name.replace(' Xô', '');
           if (f.keyMin.includes('ri6')) speechName = 'Ri Sáu';
           else if (f.keyMin.includes('monthong')) speechName = 'Thái';
-          fcParts.push(`${speechName} dự báo ${f.trendText.toLowerCase()}`);
+
+          const mn = f.projectedMin3d || f.projectedMid3d;
+          const mx = f.projectedMax3d || f.projectedMid3d;
+          const targetPrice = (mn && mx && mn !== mx)
+            ? `${formatSpeechNumber(mn)} đến ${formatSpeechNumber(mx)}`
+            : formatSpeechNumber(f.projectedMid3d || mx || mn);
+
+          const delta = f.projectedDelta3d || 0;
+          if (delta > 0) {
+            fcParts.push(`${speechName} dự báo tăng khoảng ${formatSpeechNumber(delta)}, lên mức ${targetPrice}`);
+          } else if (delta < 0) {
+            fcParts.push(`${speechName} dự báo giảm khoảng ${formatSpeechNumber(Math.abs(delta))}, về mức ${targetPrice}`);
+          } else {
+            fcParts.push(`${speechName} dự báo đi ngang quanh mức ${targetPrice}`);
+          }
         });
         if (fcParts.length > 0) {
           script += `Dự báo xu hướng 3 đến 5 ngày tới: ${fcParts.join(', ')}. `;
