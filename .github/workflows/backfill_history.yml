@@ -65,10 +65,14 @@ jobs:
           cache: pip
           cache-dependency-path: '**/requirements.txt'
 
-      - name: Cài đặt các thư viện phụ thuộc
+      - name: Cài đặt các thư viện phụ trợ
+        env:
+          PIP_CACHE_DIR: /Users/dangvo/Projects/gia-sr/.cache/pip
+          PYTHONUSERBASE: /Users/dangvo/Projects/gia-sr/.cache/python-user
         run: |
+          mkdir -p /Users/dangvo/Projects/gia-sr/.cache/pip /Users/dangvo/Projects/gia-sr/.cache/python-user
           python -m pip install --upgrade pip
-          pip install -r scripts/requirements.txt
+          pip install --user -r scripts/requirements.txt
 
       - name: Chạy script cào lùi lịch sử tự động
         env:
