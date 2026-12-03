@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T17:21:23.097312+07:00",
+  "last_updated": "2026-12-03T19:04:31.214899+07:00",
   "days": {
     "2026-03-18": {
       "daily_average": {
@@ -14848,6 +14848,50 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Giá sầu riêng ổn định tại khu vực Miền Tây với đầy đủ các giống được cập nhật tại kho."
+        },
+        {
+          "video_id": "3lbHxi-wkZs",
+          "title": "giá sầu riêng chiều nay ngày 3/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=3lbHxi-wkZs",
+          "published_at": "2026-12-03T16:20:16+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại vườn ngày 3/12/2026: Sầu riêng Ri6 miền Tây dao động từ 55.000 - 60.000 đ/kg, sầu riêng Thái (Monthong) từ 108.000 - 115.000 đ/kg, thị trường tiếp tục đà tăng mạnh.",
+          "prices": {
+            "ri6_a": 60000,
+            "ri6_b": 55000,
+            "monthong_a": 115000,
+            "monthong_b": 108000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Kho đang gom hàng đi Trung Quốc với số lượng lớn, dự báo giá sầu riêng tiếp tục giữ vững và tăng ổn định."
+        },
+        {
+          "video_id": "7YF6b0AZWLk",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ NĂM NGÀY /03/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=7YF6b0AZWLk",
+          "published_at": "2026-12-03T16:14:13+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng chiều ngày 03/12/2026 tiếp tục duy trì đà tăng mạnh, đặc biệt sầu Thái và các giống đặc sản giữ mức rất cao do thiếu hụt nguồn cung.",
+          "prices": {
+            "ri6_a": 60000,
+            "ri6_b": 55000,
+            "monthong_a": 115000,
+            "monthong_b": 108000,
+            "musang_king": 115000,
+            "black_thorn": 130000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Nguồn cung sầu Thái vụ nghịch khan hiếm, kho gom hàng mạnh đẩy giá tăng cao."
         }
       ],
       "by_region": {
@@ -14883,6 +14927,99 @@
           "black_thorn": 130000,
           "chuong_bo": 50000,
           "sau_huu": 60000
+        }
+      }
+    },
+    "2026-12-04": {
+      "daily_average": {
+        "ri6_a": 61500,
+        "ri6_b": 58000,
+        "monthong_a": 111500,
+        "monthong_b": 106500,
+        "musang_king": 113000,
+        "black_thorn": null,
+        "chuong_bo": 50000,
+        "sau_huu": null
+      },
+      "sources": [
+        {
+          "video_id": "in9hHqetE28",
+          "title": "Giá sầu riêng hôm nay 4/12/2026 giá sầu riêng thái tiếp tục tăng, ri6 bình ổn",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/watch?v=in9hHqetE28",
+          "published_at": "2026-12-03T16:40:30+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng Thái (Monthong/Dona) tại vườn tiếp tục xu hướng tăng nhẹ, dao động từ 103.000 đến 108.000 đ/kg. Sầu riêng Ri6 giữ mức ổn định từ 58.000 đến 60.000 đ/kg.",
+          "prices": {
+            "ri6_a": 60000,
+            "ri6_b": 58000,
+            "monthong_a": 108000,
+            "monthong_b": 103000,
+            "musang_king": null,
+            "black_thorn": null,
+            "chuong_bo": null,
+            "sau_huu": null
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Sức mua tại các kho vựa đang khá hút hàng chuẩn bị đi Trung Quốc, dự báo giá sầu riêng có thể tiếp tục neo cao hoặc tăng nhẹ."
+        },
+        {
+          "video_id": "iQ2p8icwZ6I",
+          "title": "Giá sầu riêng hôm nay ngày 4/12/2026, sầu riêng miền tây, thị trường sầu riêng",
+          "channel_name": "Thắm Trần Vlog",
+          "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+          "video_url": "https://www.youtube.com/watch?v=iQ2p8icwZ6I",
+          "published_at": "2026-12-03T18:10:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại Miền Tây ngày 4/12/2026: Sầu Thái loại B từ 110k, loại A 115k-135k; Ri6 loại B 58k-59k, loại A 73k-74k; Musang King loại B 113k, loại A 133k; Chuồng Bò loại B 50k, loại A 65k.",
+          "prices": {
+            "ri6_a": 63000,
+            "ri6_b": 58000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 113000,
+            "black_thorn": null,
+            "chuong_bo": 50000,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng ổn định theo từng chuẩn loại và quy cách trái tại vựa miền Tây."
+        }
+      ],
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 61500,
+          "ri6_b": 58000,
+          "monthong_a": 111500,
+          "monthong_b": 106500,
+          "musang_king": 113000,
+          "black_thorn": null,
+          "chuong_bo": 50000,
+          "sau_huu": null
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 58000,
+          "ri6_b": 55000,
+          "monthong_a": 106000,
+          "monthong_b": 101000,
+          "musang_king": 107000,
+          "black_thorn": null,
+          "chuong_bo": 48000,
+          "sau_huu": null
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 52000,
+          "ri6_b": 49000,
+          "monthong_a": 123000,
+          "monthong_b": 117000,
+          "musang_king": 124000,
+          "black_thorn": null,
+          "chuong_bo": 50000,
+          "sau_huu": null
         }
       }
     }

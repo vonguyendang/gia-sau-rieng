@@ -152,5 +152,49 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Giá sầu riêng ổn định tại khu vực Miền Tây với đầy đủ các giống được cập nhật tại kho."
+  },
+  {
+    "video_id": "3lbHxi-wkZs",
+    "title": "giá sầu riêng chiều nay ngày 3/12/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=3lbHxi-wkZs",
+    "published_at": "2026-12-03T16:20:16+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại vườn ngày 3/12/2026: Sầu riêng Ri6 miền Tây dao động từ 55.000 - 60.000 đ/kg, sầu riêng Thái (Monthong) từ 108.000 - 115.000 đ/kg, thị trường tiếp tục đà tăng mạnh.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 115000,
+      "monthong_b": 108000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 53000,
+      "sau_huu": 65000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Kho đang gom hàng đi Trung Quốc với số lượng lớn, dự báo giá sầu riêng tiếp tục giữ vững và tăng ổn định."
+  },
+  {
+    "video_id": "7YF6b0AZWLk",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ NĂM NGÀY /03/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=7YF6b0AZWLk",
+    "published_at": "2026-12-03T16:14:13+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều ngày 03/12/2026 tiếp tục duy trì đà tăng mạnh, đặc biệt sầu Thái và các giống đặc sản giữ mức rất cao do thiếu hụt nguồn cung.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 115000,
+      "monthong_b": 108000,
+      "musang_king": 115000,
+      "black_thorn": 130000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Nguồn cung sầu Thái vụ nghịch khan hiếm, kho gom hàng mạnh đẩy giá tăng cao."
   }
 ]
