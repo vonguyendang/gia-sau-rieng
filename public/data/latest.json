@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T02:28:38.329830+07:00",
+  "last_updated": "2026-12-03T10:02:40.730488+07:00",
   "latest_day": "2026-12-03",
   "available_days": [
     "2026-12-03",
@@ -129,51 +129,51 @@
   "days": {
     "2026-12-03": {
       "daily_average": {
-        "ri6_a": 61500,
-        "ri6_b": 58000,
-        "monthong_a": 110000,
-        "monthong_b": 107500,
-        "musang_king": 120000,
+        "ri6_a": 64500,
+        "ri6_b": 60750,
+        "monthong_a": 112800,
+        "monthong_b": 108800,
+        "musang_king": 122000,
         "black_thorn": 160000,
-        "chuong_bo": 50000,
-        "sau_huu": 57500
+        "chuong_bo": 53333,
+        "sau_huu": 56667
       },
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 61500,
-          "ri6_b": 58000,
-          "monthong_a": 110000,
-          "monthong_b": 107500,
-          "musang_king": 120000,
+          "ri6_a": 64500,
+          "ri6_b": 60750,
+          "monthong_a": 113750,
+          "monthong_b": 110000,
+          "musang_king": 122000,
           "black_thorn": 160000,
-          "chuong_bo": 50000,
-          "sau_huu": 57500
+          "chuong_bo": 53333,
+          "sau_huu": 56667
         },
         "miendong": {
           "name": "Miền Đông",
-          "ri6_a": 58000,
-          "ri6_b": 55000,
-          "monthong_a": 104000,
-          "monthong_b": 102000,
-          "musang_king": 114000,
+          "ri6_a": 61000,
+          "ri6_b": 58000,
+          "monthong_a": 107000,
+          "monthong_b": 103000,
+          "musang_king": 116000,
           "black_thorn": 152000,
-          "chuong_bo": 48000,
-          "sau_huu": 55000
+          "chuong_bo": 51000,
+          "sau_huu": 54000
         },
         "taynguyen": {
           "name": "Tây Nguyên",
-          "ri6_a": 52000,
-          "ri6_b": 49000,
-          "monthong_a": 121000,
-          "monthong_b": 118000,
-          "musang_king": 132000,
+          "ri6_a": 55000,
+          "ri6_b": 52000,
+          "monthong_a": 124000,
+          "monthong_b": 120000,
+          "musang_king": 134000,
           "black_thorn": 160000,
-          "chuong_bo": 50000,
-          "sau_huu": 58000
+          "chuong_bo": 53000,
+          "sau_huu": 57000
         }
       },
-      "source_count": 2,
+      "source_count": 5,
       "sources": [
         {
           "video_id": "umDeAaH7pf8",
@@ -218,6 +218,72 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Thị trường sầu riêng tại miền Tây ổn định với các mặt hàng đạt tiêu chuẩn cơm ngon, mẫu mã đẹp, tiền tươi."
+        },
+        {
+          "video_id": "4DpEA0XEfu0",
+          "title": "Giá sầu riêng hôm nay ngày 3/12/2026: Sầu Thái loại A tăng 5.000 đồng/ki lô gam.",
+          "channel_name": "VTC Nông Nghiệp Xanh",
+          "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+          "video_url": "https://www.youtube.com/watch?v=4DpEA0XEfu0",
+          "published_at": "2026-12-03T08:51:24+07:00",
+          "region": "Chung",
+          "summary": "Giá sầu riêng ngày 3/12/2026 ghi nhận sầu Thái loại A tăng 5.000 đồng/kg, giao dịch quanh mức 124.000 - 135.000 đồng/kg, loại B dao động 104.000 - 115.000 đồng/kg.",
+          "prices": {
+            "ri6_a": null,
+            "ri6_b": null,
+            "monthong_a": 109000,
+            "monthong_b": 104000,
+            "musang_king": null,
+            "black_thorn": null,
+            "chuong_bo": null,
+            "sau_huu": null
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Sầu Thái loại A tăng 5.000 đồng/kg, thị trường có xu hướng tăng nhẹ."
+        },
+        {
+          "video_id": "9ydSqvTI1uk",
+          "title": "Giá Sầu Riêng Hôm Nay 03/12/2026: Vẫn Neo Cao, Sầu Thái A Giữ Vững 120.000-130.000Đ/KG",
+          "channel_name": "Giá Nông Sản 47",
+          "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+          "video_url": "https://www.youtube.com/watch?v=9ydSqvTI1uk",
+          "published_at": "2026-12-03T04:20:20+07:00",
+          "region": "Miền Tây",
+          "summary": "Bản tin giá sầu riêng ngày 03/12/2026 ghi nhận sầu Thái loại A tại ĐBSCL duy trì ở mức 120.000 - 130.000 đồng/kg, các vùng khác đi ngang.",
+          "prices": {
+            "ri6_a": 60000,
+            "ri6_b": 55000,
+            "monthong_a": 105000,
+            "monthong_b": 100000,
+            "musang_king": 110000,
+            "black_thorn": null,
+            "chuong_bo": null,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng hiện đang đi ngang ở hầu hết các vùng và giống nếu nguồn hàng không thay đổi lớn."
+        },
+        {
+          "video_id": "s3qFaRQPQoc",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ NĂM NGÀY /03/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=s3qFaRQPQoc",
+          "published_at": "2026-12-03T08:25:13+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng sáng ngày 03/12/2026 ghi nhận mức tăng kỷ lục ở tất cả các giống, đặc biệt là sầu riêng Thái và Musang King, do nhu cầu tiêu thụ và tích trữ dịp lễ tăng cao.",
+          "prices": {
+            "ri6_a": 75000,
+            "ri6_b": 72000,
+            "monthong_a": 130000,
+            "monthong_b": 125000,
+            "musang_king": 138000,
+            "black_thorn": 160000,
+            "chuong_bo": 60000,
+            "sau_huu": 55000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Sức hút từ các chợ đầu mối biên giới phục vụ dịp Tết Dương lịch đẩy giá sầu riêng tăng mạnh, nguồn cung tại vườn khan hiếm."
         }
       ]
     },
