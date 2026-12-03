@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "5PznFQD-BZM",
+    "title": "Giá sầu riêng hôm nay 31/5/2026 giá Tăng lại nha cả nhà",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=5PznFQD-BZM",
+    "published_at": "2026-05-31T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Video cập nhật giá sầu riêng tại nhiều khu vực (Miền Tây, Đồng Nai, Bình Phước) với Thái loại A từ 74.000 - 77.000 đ/kg, Ri6 từ 40.000 - 45.000 đ/kg.",
+    "prices": {
+      "ri6_a": 32000,
+      "ri6_b": 27000,
+      "monthong_a": 59000,
+      "monthong_b": 54000,
+      "musang_king": 85000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

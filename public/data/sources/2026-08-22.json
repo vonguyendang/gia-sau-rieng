@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "0sfRSD3RaKw",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY NGÀY /22/08/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=0sfRSD3RaKw",
+    "published_at": "2026-08-22T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Thị trường sầu riêng tại các vùng cuối vụ ở Miền Tây và Miền Đông đã cạn lúa, lực thu mua đang dồn về Tây Nguyên với nhu cầu xuất khẩu cao, giúp chân giá duy trì ổn định và có cơ hội tăng.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 62000,
+      "monthong_b": 57000,
+      "musang_king": 45000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "js5VjR-c95I",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BẢY NGÀY /22/08/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=js5VjR-c95I",
+    "published_at": "2026-08-22T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Thị trường sầu riêng ngày 22/08/2026 ghi nhận lực cầu tăng nhẹ dịp cuối tuần, thời tiết thuận lợi giúp chân giá tại vườn duy trì ổn định.",
+    "prices": {
+      "ri6_a": 38000,
+      "ri6_b": 35000,
+      "monthong_a": 78000,
+      "monthong_b": 72000,
+      "musang_king": 65000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

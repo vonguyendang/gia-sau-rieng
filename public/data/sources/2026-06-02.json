@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "iXCAnSlNAIU",
+    "title": "Giá sầu riêng hôm nay 2/6/2026 kho bông sầu riêng lên được 80k",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=iXCAnSlNAIU",
+    "published_at": "2026-06-02T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Video cập nhật giá sầu riêng tại các kho, trong đó sầu riêng Thái (Monthong) tại kho Bông có giá cao nhất đạt 80k/kg loại A.",
+    "prices": {
+      "ri6_a": 42000,
+      "ri6_b": 32000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]
