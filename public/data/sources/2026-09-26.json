@@ -18,5 +18,25 @@
       "chuong_bo": 37000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "COmI3sdDM-I",
+    "title": "Giá Sầu Riêng Hôm Nay 26/09/2026: Sốc Mạnh Miền Tây Giá Xô Bứt Phá",
+    "channel_name": "Giá Nông Sản 47",
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "video_url": "https://www.youtube.com/watch?v=COmI3sdDM-I",
+    "published_at": "2026-09-26T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin ngày 26/09/2026 ghi nhận giá sầu riêng xô tại miền Tây tăng mạnh, đặc biệt sầu Thái loại B tăng lên 55.000 đồng/kg, trong khi giá hàng tuyển cơm chuẩn tại các kho có xu hướng giảm.",
+    "prices": {
+      "ri6_a": 45000,
+      "ri6_b": 40000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 65000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

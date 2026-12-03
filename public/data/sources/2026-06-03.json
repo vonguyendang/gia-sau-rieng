@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "rjfvUIeNGKI",
+    "title": "Giá sầu riêng hôm nay 3/6/2026 cập nhật giá mới nhất các kho",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=rjfvUIeNGKI",
+    "published_at": "2026-06-03T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Video cập nhật bảng giá sầu riêng tại nhiều kho thu mua, trong đó sầu Thái mẫu đẹp dao động quanh mức 77.000 - 80.000 đ/kg, Ri6 xô từ 30.000 đến 44.000 đ/kg tùy khu vực và kho.",
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 30000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": 80000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

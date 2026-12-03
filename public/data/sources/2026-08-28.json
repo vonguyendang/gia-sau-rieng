@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "nWeEvZMWmdk",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ SÁU NGÀY /28/08/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=nWeEvZMWmdk",
+    "published_at": "2026-08-28T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng tại các vùng miền Tây, miền Đông và Tây Nguyên. Sầu riêng Ri6 xô vườn dao động từ 23.000 - 25.000 đ/kg, sầu riêng Thái xô từ 45.000 - 50.000 đ/kg.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": 45000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

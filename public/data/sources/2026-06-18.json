@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "g5ThJOEqyN4",
+    "title": "giá sầu riêng trưa nay ngày 18/6/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=g5ThJOEqyN4",
+    "published_at": "2026-06-18T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa 18/6/2026 tại Miền Tây, ghi nhận giá tăng ở các giống Ri6, Thái, Musang King và Black Thorn.",
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 58000,
+      "monthong_b": 55000,
+      "musang_king": 63000,
+      "black_thorn": 90000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

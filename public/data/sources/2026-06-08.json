@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "eXWKSA7LBN4",
+    "title": "giá sầu riêng hôm nay 8/6/2026 huỳnh miền đông",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=eXWKSA7LBN4",
+    "published_at": "2026-06-08T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Video cập nhật giá thu mua sầu riêng Ri6, Thái và Musang King tại các kho khu vực miền Tây, Bình Phước và Đồng Nai với mức giá dao động ổn định.",
+    "prices": {
+      "ri6_a": 34000,
+      "ri6_b": 29000,
+      "monthong_a": 66000,
+      "monthong_b": 61000,
+      "musang_king": 62000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]
