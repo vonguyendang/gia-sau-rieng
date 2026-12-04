@@ -91,6 +91,10 @@ jobs:
           done
           echo "commit_status=pushed" >> "$GITHUB_OUTPUT"
 
+      - name: Cài đặt requests
+        if: always()
+        run: pip install --quiet requests
+
       - name: Gửi báo cáo tổng kết & thông báo Telegram
         if: always() && steps.check_block.outputs.needs_local != 'true'
         env:
@@ -124,13 +128,9 @@ jobs:
           cache-dependency-path: '**/requirements.txt'
 
       - name: Cài đặt các thư viện phụ trợ
-        env:
-          PIP_CACHE_DIR: /Users/dangvo/Projects/gia-sr/.cache/pip
-          PYTHONUSERBASE: /Users/dangvo/Projects/gia-sr/.cache/python-user
         run: |
-          mkdir -p /Users/dangvo/Projects/gia-sr/.cache/pip /Users/dangvo/Projects/gia-sr/.cache/python-user
           python -m pip install --upgrade pip
-          pip install --user -r scripts/requirements.txt
+          pip install -r scripts/requirements.txt
 
       - name: Chạy script lấy và cập nhật giá
         env:
@@ -181,6 +181,10 @@ jobs:
           done
           echo "commit_status=pushed" >> "$GITHUB_OUTPUT"
           echo "Đã push dữ liệu mới thành công!"
+
+      - name: Cài đặt requests
+        if: always()
+        run: pip install --quiet requests
 
       - name: Gửi báo cáo tổng kết & thông báo Telegram
         if: always()
