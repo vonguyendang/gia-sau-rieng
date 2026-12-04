@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "W4fgSmSuceA",
+    "title": "giá sầu riêng thái 18/5/2026 khu vực miền tây",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=W4fgSmSuceA",
+    "published_at": "2026-05-18T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng Thái tại khu vực Miền Tây ngày 18/5/2026 với giá loại A là 82.000 đ/kg và loại B là 62.000 đ/kg.",
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": 67000,
+      "monthong_b": 62000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "8enVHfVVWx4",
+    "title": "Giá sầu riêng hôm nay 18/5/2026 cần thơ lần đầu tiên giá thấp",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=8enVHfVVWx4",
+    "published_at": "2026-05-18T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Video cập nhật bảng giá thu mua sầu riêng tại các kho ở khu vực Miền Tây, Tiền Giang, Phong Điền, Bình Phước với Ri6 loại A từ 50-52k, loại B từ 30-35k và Thái từ 80-110k/kg.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 39000,
+      "sau_huu": null
+    }
+  }
+]

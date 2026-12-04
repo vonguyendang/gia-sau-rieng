@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "bBAlvvPyoho",
+    "title": "Giá sầu riêng hôm nay 5/12/2026 sầu riêng miền tây, giá sầu riêng thái",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=bBAlvvPyoho",
+    "published_at": "2026-12-04T16:40:30+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại các kho khu vực miền Tây với Ri6 từ 59k - 74k, Thái (Monthong) từ 115k - 135k tùy loại và kho.",
+    "prices": {
+      "ri6_a": 64000,
+      "ri6_b": 59000,
+      "monthong_a": 120000,
+      "monthong_b": 115000,
+      "musang_king": 133000,
+      "black_thorn": 160000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
+  }
+]

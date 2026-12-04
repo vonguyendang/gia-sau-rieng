@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "bYbfbG1w10g",
+    "title": "Giá sầu riêng hôm nay 17/5/2026 giá miền đông đang giá cao",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=bYbfbG1w10g",
+    "published_at": "2026-05-17T12:00:00+07:00",
+    "region": "Đông Nam Bộ",
+    "summary": "Cập nhật giá sầu riêng tại các kho Bình Phước, Tây Ninh, Đồng Nai. Giá Ri6 mua xô tại vườn dao động 34.000 - 38.000 đ/kg (loại B 33.000 - 35.000 đ/kg), Thái xô khoảng 67.000 đ/kg, Chuồng Bò 45.000 đ/kg và Musang King loại B đạt 68.000 đ/kg.",
+    "prices": {
+      "ri6_a": 38000,
+      "ri6_b": 34000,
+      "monthong_a": 67000,
+      "monthong_b": 67000,
+      "musang_king": 68000,
+      "black_thorn": null,
+      "chuong_bo": 45000,
+      "sau_huu": null
+    }
+  }
+]

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T15:33:41.754308+07:00",
+  "last_updated": "2026-12-04T17:11:48.045175+07:00",
   "days": {
     "2026-03-18": {
       "daily_average": {
@@ -762,12 +762,12 @@
     },
     "2026-05-02": {
       "daily_average": {
-        "ri6_a": 33000,
+        "ri6_a": 32000,
         "ri6_b": 28000,
         "monthong_a": 85000,
-        "monthong_b": 80000,
-        "musang_king": 90000,
-        "black_thorn": 130000,
+        "monthong_b": 82000,
+        "musang_king": 70000,
+        "black_thorn": 95000,
         "chuong_bo": null,
         "sau_huu": null
       },
@@ -791,39 +791,59 @@
             "chuong_bo": null,
             "sau_huu": null
           }
+        },
+        {
+          "video_id": "INYtBBXTBNQ",
+          "title": "giá sầu riêng chiều nay ngày 2/5/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=INYtBBXTBNQ",
+          "published_at": "2026-05-02T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại Miền Tây và các khu vực lân cận ngày 2/5/2026: Ri6 xô vườn từ 28.000 đến 32.000 đ/kg, Thái (Monthong) từ 82.000 đến 85.000 đ/kg, Musang King từ 65.000 đến 70.000 đ/kg, Black Thorn từ 90.000 đến 95.000 đ/kg.",
+          "prices": {
+            "ri6_a": 32000,
+            "ri6_b": 28000,
+            "monthong_a": 85000,
+            "monthong_b": 82000,
+            "musang_king": 70000,
+            "black_thorn": 95000,
+            "chuong_bo": null,
+            "sau_huu": null
+          }
         }
       ],
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 35000,
-          "ri6_b": 29000,
+          "ri6_a": 32000,
+          "ri6_b": 28000,
           "monthong_a": 85000,
-          "monthong_b": 80000,
-          "musang_king": 90000,
-          "black_thorn": 130000,
+          "monthong_b": 82000,
+          "musang_king": 70000,
+          "black_thorn": 95000,
           "chuong_bo": null,
           "sau_huu": null
         },
         "miendong": {
           "name": "Miền Đông",
-          "ri6_a": 31000,
+          "ri6_a": 30000,
           "ri6_b": 27000,
           "monthong_a": 81000,
-          "monthong_b": 76000,
-          "musang_king": 86000,
-          "black_thorn": 124000,
+          "monthong_b": 78000,
+          "musang_king": 66000,
+          "black_thorn": 90000,
           "chuong_bo": null,
           "sau_huu": null
         },
         "taynguyen": {
           "name": "Tây Nguyên",
-          "ri6_a": 28000,
+          "ri6_a": 27000,
           "ri6_b": 24000,
           "monthong_a": 94000,
-          "monthong_b": 88000,
-          "musang_king": 99000,
-          "black_thorn": 130000,
+          "monthong_b": 90000,
+          "musang_king": 77000,
+          "black_thorn": 95000,
           "chuong_bo": null,
           "sau_huu": null
         }
@@ -855,6 +875,46 @@
             "ri6_b": 28000,
             "monthong_a": 90000,
             "monthong_b": 85000,
+            "musang_king": 70000,
+            "black_thorn": 95000,
+            "chuong_bo": null,
+            "sau_huu": null
+          }
+        },
+        {
+          "video_id": "TOoex58u8gc",
+          "title": "giá sầu riêng trưa nay ngày 4/5/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=TOoex58u8gc",
+          "published_at": "2026-05-04T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng ngày 4/5/2026 tại Miền Tây: Ri6 xô vườn 28-32k, Thái 85-90k, Musang King 65-70k, Black Thorn 90-95k đ/kg.",
+          "prices": {
+            "ri6_a": 32000,
+            "ri6_b": 28000,
+            "monthong_a": 90000,
+            "monthong_b": 85000,
+            "musang_king": 70000,
+            "black_thorn": 95000,
+            "chuong_bo": null,
+            "sau_huu": null
+          }
+        },
+        {
+          "video_id": "OIbe7I69eWg",
+          "title": "giá sầu riêng chiều nay ngày 3/4/5/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=OIbe7I69eWg",
+          "published_at": "2026-05-04T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng cập nhật ngày 3/4/5/2026 tại Miền Tây: Ri6 xô vườn 28-32k, Thái 82-85k, Musang King 65-70k, Black Thorn 90-95k/kg.",
+          "prices": {
+            "ri6_a": 32000,
+            "ri6_b": 28000,
+            "monthong_a": 85000,
+            "monthong_b": 82000,
             "musang_king": 70000,
             "black_thorn": 95000,
             "chuong_bo": null,
@@ -1329,6 +1389,164 @@
           "black_thorn": 95000,
           "chuong_bo": 32000,
           "sau_huu": 55000
+        }
+      }
+    },
+    "2026-05-17": {
+      "daily_average": {
+        "ri6_a": 38000,
+        "ri6_b": 34000,
+        "monthong_a": 67000,
+        "monthong_b": 67000,
+        "musang_king": 68000,
+        "black_thorn": null,
+        "chuong_bo": 45000,
+        "sau_huu": null
+      },
+      "sources": [
+        {
+          "video_id": "bYbfbG1w10g",
+          "title": "Giá sầu riêng hôm nay 17/5/2026 giá miền đông đang giá cao",
+          "channel_name": "Thắm Trần Vlog",
+          "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+          "video_url": "https://www.youtube.com/watch?v=bYbfbG1w10g",
+          "published_at": "2026-05-17T12:00:00+07:00",
+          "region": "Đông Nam Bộ",
+          "summary": "Cập nhật giá sầu riêng tại các kho Bình Phước, Tây Ninh, Đồng Nai. Giá Ri6 mua xô tại vườn dao động 34.000 - 38.000 đ/kg (loại B 33.000 - 35.000 đ/kg), Thái xô khoảng 67.000 đ/kg, Chuồng Bò 45.000 đ/kg và Musang King loại B đạt 68.000 đ/kg.",
+          "prices": {
+            "ri6_a": 38000,
+            "ri6_b": 34000,
+            "monthong_a": 67000,
+            "monthong_b": 67000,
+            "musang_king": 68000,
+            "black_thorn": null,
+            "chuong_bo": 45000,
+            "sau_huu": null
+          }
+        }
+      ],
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 40000,
+          "ri6_b": 36000,
+          "monthong_a": 67000,
+          "monthong_b": 67000,
+          "musang_king": 68000,
+          "black_thorn": null,
+          "chuong_bo": 45000,
+          "sau_huu": null
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 38000,
+          "ri6_b": 34000,
+          "monthong_a": 67000,
+          "monthong_b": 67000,
+          "musang_king": 68000,
+          "black_thorn": null,
+          "chuong_bo": 45000,
+          "sau_huu": null
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 32000,
+          "ri6_b": 29000,
+          "monthong_a": 74000,
+          "monthong_b": 74000,
+          "musang_king": 75000,
+          "black_thorn": null,
+          "chuong_bo": 45000,
+          "sau_huu": null
+        }
+      }
+    },
+    "2026-05-18": {
+      "daily_average": {
+        "ri6_a": 40000,
+        "ri6_b": 35000,
+        "monthong_a": 76000,
+        "monthong_b": 71000,
+        "musang_king": null,
+        "black_thorn": null,
+        "chuong_bo": 39000,
+        "sau_huu": null
+      },
+      "sources": [
+        {
+          "video_id": "W4fgSmSuceA",
+          "title": "giá sầu riêng thái 18/5/2026 khu vực miền tây",
+          "channel_name": "Thắm Trần Vlog",
+          "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+          "video_url": "https://www.youtube.com/watch?v=W4fgSmSuceA",
+          "published_at": "2026-05-18T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng Thái tại khu vực Miền Tây ngày 18/5/2026 với giá loại A là 82.000 đ/kg và loại B là 62.000 đ/kg.",
+          "prices": {
+            "ri6_a": null,
+            "ri6_b": null,
+            "monthong_a": 67000,
+            "monthong_b": 62000,
+            "musang_king": null,
+            "black_thorn": null,
+            "chuong_bo": null,
+            "sau_huu": null
+          }
+        },
+        {
+          "video_id": "8enVHfVVWx4",
+          "title": "Giá sầu riêng hôm nay 18/5/2026 cần thơ lần đầu tiên giá thấp",
+          "channel_name": "Thắm Trần Vlog",
+          "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+          "video_url": "https://www.youtube.com/watch?v=8enVHfVVWx4",
+          "published_at": "2026-05-18T12:00:00+07:00",
+          "region": "Chung",
+          "summary": "Video cập nhật bảng giá thu mua sầu riêng tại các kho ở khu vực Miền Tây, Tiền Giang, Phong Điền, Bình Phước với Ri6 loại A từ 50-52k, loại B từ 30-35k và Thái từ 80-110k/kg.",
+          "prices": {
+            "ri6_a": 40000,
+            "ri6_b": 35000,
+            "monthong_a": 85000,
+            "monthong_b": 80000,
+            "musang_king": null,
+            "black_thorn": null,
+            "chuong_bo": 39000,
+            "sau_huu": null
+          }
+        }
+      ],
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 40000,
+          "ri6_b": 35000,
+          "monthong_a": 76000,
+          "monthong_b": 71000,
+          "musang_king": null,
+          "black_thorn": null,
+          "chuong_bo": 39000,
+          "sau_huu": null
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 38000,
+          "ri6_b": 33000,
+          "monthong_a": 72000,
+          "monthong_b": 67000,
+          "musang_king": null,
+          "black_thorn": null,
+          "chuong_bo": 37000,
+          "sau_huu": null
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 34000,
+          "ri6_b": 30000,
+          "monthong_a": 84000,
+          "monthong_b": 78000,
+          "musang_king": null,
+          "black_thorn": null,
+          "chuong_bo": 39000,
+          "sau_huu": null
         }
       }
     },
@@ -5144,6 +5362,26 @@
             "chuong_bo": null,
             "sau_huu": null
           }
+        },
+        {
+          "video_id": "F--JEd6KN58",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ TƯ NGÀY /12/08/2026| Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=F--JEd6KN58",
+          "published_at": "2026-08-12T12:00:00+07:00",
+          "region": "Tây Nguyên",
+          "summary": "Bản tin chiều 12/08/2026 ghi nhận giá sầu riêng Thái tại kho và vườn có xu hướng nhích tăng nhẹ, trong khi hàng ở Miền Tây và Miền Đông đã cạn vụ, tập trung thu hoạch chính ở Tây Nguyên.",
+          "prices": {
+            "ri6_a": 25000,
+            "ri6_b": 23000,
+            "monthong_a": 51000,
+            "monthong_b": 46000,
+            "musang_king": 65000,
+            "black_thorn": 70000,
+            "chuong_bo": null,
+            "sau_huu": null
+          }
         }
       ],
       "by_region": {
@@ -5182,14 +5420,83 @@
         }
       }
     },
+    "2026-08-13": {
+      "daily_average": {
+        "ri6_a": 38000,
+        "ri6_b": 35000,
+        "monthong_a": 81000,
+        "monthong_b": 78000,
+        "musang_king": 65000,
+        "black_thorn": 80000,
+        "chuong_bo": null,
+        "sau_huu": null
+      },
+      "sources": [
+        {
+          "video_id": "xL1LYDn8mwM",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ NĂM NGÀY /13/08/2026| Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=xL1LYDn8mwM",
+          "published_at": "2026-08-13T12:00:00+07:00",
+          "region": "Chung",
+          "summary": "Cập nhật giá sầu riêng sáng 13/08/2026 tại các vùng trọng điểm. Sầu riêng Thái và hàng đẹp xuất khẩu giữ mức giá cao, kho vựa tích cực gom hàng.",
+          "prices": {
+            "ri6_a": 38000,
+            "ri6_b": 35000,
+            "monthong_a": 81000,
+            "monthong_b": 78000,
+            "musang_king": 65000,
+            "black_thorn": 80000,
+            "chuong_bo": null,
+            "sau_huu": null
+          }
+        }
+      ],
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 38000,
+          "ri6_b": 35000,
+          "monthong_a": 81000,
+          "monthong_b": 78000,
+          "musang_king": 65000,
+          "black_thorn": 80000,
+          "chuong_bo": null,
+          "sau_huu": null
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 36000,
+          "ri6_b": 33000,
+          "monthong_a": 77000,
+          "monthong_b": 74000,
+          "musang_king": 62000,
+          "black_thorn": 76000,
+          "chuong_bo": null,
+          "sau_huu": null
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 32000,
+          "ri6_b": 30000,
+          "monthong_a": 89000,
+          "monthong_b": 86000,
+          "musang_king": 72000,
+          "black_thorn": 80000,
+          "chuong_bo": null,
+          "sau_huu": null
+        }
+      }
+    },
     "2026-08-14": {
       "daily_average": {
-        "ri6_a": 25000,
-        "ri6_b": 23000,
-        "monthong_a": 63000,
+        "ri6_a": 31500,
+        "ri6_b": 29000,
+        "monthong_a": 62500,
         "monthong_b": 57000,
-        "musang_king": 45000,
-        "black_thorn": 70000,
+        "musang_king": 60500,
+        "black_thorn": 75000,
         "chuong_bo": null,
         "sau_huu": null
       },
@@ -5213,39 +5520,59 @@
             "chuong_bo": null,
             "sau_huu": null
           }
+        },
+        {
+          "video_id": "JljsceRC10c",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ SÁU NGÀY /14/08/2026| Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=JljsceRC10c",
+          "published_at": "2026-08-14T12:00:00+07:00",
+          "region": "Chung",
+          "summary": "Bản tin cập nhật giá sầu riêng ngày 14/08/2026 ghi nhận nguồn cung miền Tây và miền Đông đang cạn cuối vụ, trong khi khu vực Tây Nguyên bước vào chính vụ với lực mua xuất khẩu cao, đẩy giá có xu hướng tăng mạnh.",
+          "prices": {
+            "ri6_a": 38000,
+            "ri6_b": 35000,
+            "monthong_a": 62000,
+            "monthong_b": 57000,
+            "musang_king": 76000,
+            "black_thorn": 80000,
+            "chuong_bo": null,
+            "sau_huu": null
+          }
         }
       ],
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 25000,
-          "ri6_b": 23000,
-          "monthong_a": 63000,
+          "ri6_a": 31500,
+          "ri6_b": 29000,
+          "monthong_a": 62500,
           "monthong_b": 57000,
-          "musang_king": 45000,
-          "black_thorn": 70000,
+          "musang_king": 60500,
+          "black_thorn": 75000,
           "chuong_bo": null,
           "sau_huu": null
         },
         "miendong": {
           "name": "Miền Đông",
-          "ri6_a": 24000,
-          "ri6_b": 22000,
-          "monthong_a": 60000,
+          "ri6_a": 30000,
+          "ri6_b": 28000,
+          "monthong_a": 59000,
           "monthong_b": 54000,
-          "musang_king": 43000,
-          "black_thorn": 66000,
+          "musang_king": 57000,
+          "black_thorn": 71000,
           "chuong_bo": null,
           "sau_huu": null
         },
         "taynguyen": {
           "name": "Tây Nguyên",
-          "ri6_a": 21000,
-          "ri6_b": 20000,
+          "ri6_a": 27000,
+          "ri6_b": 25000,
           "monthong_a": 69000,
           "monthong_b": 63000,
-          "musang_king": 50000,
-          "black_thorn": 70000,
+          "musang_king": 67000,
+          "black_thorn": 75000,
           "chuong_bo": null,
           "sau_huu": null
         }
@@ -17607,6 +17934,75 @@
           "black_thorn": 135000,
           "chuong_bo": 53000,
           "sau_huu": 65000
+        }
+      }
+    },
+    "2026-12-05": {
+      "daily_average": {
+        "ri6_a": 64000,
+        "ri6_b": 59000,
+        "monthong_a": 120000,
+        "monthong_b": 115000,
+        "musang_king": 133000,
+        "black_thorn": 160000,
+        "chuong_bo": 50000,
+        "sau_huu": 55000
+      },
+      "sources": [
+        {
+          "video_id": "bBAlvvPyoho",
+          "title": "Giá sầu riêng hôm nay 5/12/2026 sầu riêng miền tây, giá sầu riêng thái",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/watch?v=bBAlvvPyoho",
+          "published_at": "2026-12-04T16:40:30+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại các kho khu vực miền Tây với Ri6 từ 59k - 74k, Thái (Monthong) từ 115k - 135k tùy loại và kho.",
+          "prices": {
+            "ri6_a": 64000,
+            "ri6_b": 59000,
+            "monthong_a": 120000,
+            "monthong_b": 115000,
+            "musang_king": 133000,
+            "black_thorn": 160000,
+            "chuong_bo": 50000,
+            "sau_huu": 55000
+          }
+        }
+      ],
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 64000,
+          "ri6_b": 59000,
+          "monthong_a": 120000,
+          "monthong_b": 115000,
+          "musang_king": 133000,
+          "black_thorn": 160000,
+          "chuong_bo": 50000,
+          "sau_huu": 55000
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 61000,
+          "ri6_b": 56000,
+          "monthong_a": 114000,
+          "monthong_b": 109000,
+          "musang_king": 126000,
+          "black_thorn": 152000,
+          "chuong_bo": 48000,
+          "sau_huu": 52000
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 54000,
+          "ri6_b": 50000,
+          "monthong_a": 132000,
+          "monthong_b": 127000,
+          "musang_king": 146000,
+          "black_thorn": 160000,
+          "chuong_bo": 50000,
+          "sau_huu": 55000
         }
       }
     }

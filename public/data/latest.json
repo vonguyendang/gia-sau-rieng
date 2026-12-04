@@ -1,7 +1,8 @@
 {
-  "last_updated": "2026-12-04T15:33:41.754308+07:00",
-  "latest_day": "2026-12-04",
+  "last_updated": "2026-12-04T17:11:48.045175+07:00",
+  "latest_day": "2026-12-05",
   "available_days": [
+    "2026-12-05",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
@@ -111,6 +112,7 @@
     "2026-08-16",
     "2026-08-15",
     "2026-08-14",
+    "2026-08-13",
     "2026-08-12",
     "2026-08-06",
     "2026-08-04",
@@ -161,6 +163,8 @@
     "2026-05-21",
     "2026-05-20",
     "2026-05-19",
+    "2026-05-18",
+    "2026-05-17",
     "2026-05-15",
     "2026-05-10",
     "2026-05-08",
@@ -182,6 +186,76 @@
     "2026-03-18"
   ],
   "days": {
+    "2026-12-05": {
+      "daily_average": {
+        "ri6_a": 64000,
+        "ri6_b": 59000,
+        "monthong_a": 120000,
+        "monthong_b": 115000,
+        "musang_king": 133000,
+        "black_thorn": 160000,
+        "chuong_bo": 50000,
+        "sau_huu": 55000
+      },
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 64000,
+          "ri6_b": 59000,
+          "monthong_a": 120000,
+          "monthong_b": 115000,
+          "musang_king": 133000,
+          "black_thorn": 160000,
+          "chuong_bo": 50000,
+          "sau_huu": 55000
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 61000,
+          "ri6_b": 56000,
+          "monthong_a": 114000,
+          "monthong_b": 109000,
+          "musang_king": 126000,
+          "black_thorn": 152000,
+          "chuong_bo": 48000,
+          "sau_huu": 52000
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 54000,
+          "ri6_b": 50000,
+          "monthong_a": 132000,
+          "monthong_b": 127000,
+          "musang_king": 146000,
+          "black_thorn": 160000,
+          "chuong_bo": 50000,
+          "sau_huu": 55000
+        }
+      },
+      "source_count": 1,
+      "sources": [
+        {
+          "video_id": "bBAlvvPyoho",
+          "title": "Giá sầu riêng hôm nay 5/12/2026 sầu riêng miền tây, giá sầu riêng thái",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/watch?v=bBAlvvPyoho",
+          "published_at": "2026-12-04T16:40:30+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại các kho khu vực miền Tây với Ri6 từ 59k - 74k, Thái (Monthong) từ 115k - 135k tùy loại và kho.",
+          "prices": {
+            "ri6_a": 64000,
+            "ri6_b": 59000,
+            "monthong_a": 120000,
+            "monthong_b": 115000,
+            "musang_king": 133000,
+            "black_thorn": 160000,
+            "chuong_bo": 50000,
+            "sau_huu": 55000
+          }
+        }
+      ]
+    },
     "2026-12-04": {
       "daily_average": {
         "ri6_a": 60000,
@@ -229,140 +303,7 @@
         }
       },
       "source_count": 6,
-      "sources": [
-        {
-          "video_id": "in9hHqetE28",
-          "title": "Giá sầu riêng hôm nay 4/12/2026 giá sầu riêng thái tiếp tục tăng, ri6 bình ổn",
-          "channel_name": "Vườn Nhà Tôi Vlog",
-          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
-          "video_url": "https://www.youtube.com/watch?v=in9hHqetE28",
-          "published_at": "2026-12-03T16:40:30+07:00",
-          "region": "Miền Tây",
-          "summary": "Giá sầu riêng Thái (Monthong/Dona) tại vườn tiếp tục xu hướng tăng nhẹ, dao động từ 103.000 đến 108.000 đ/kg. Sầu riêng Ri6 giữ mức ổn định từ 58.000 đến 60.000 đ/kg.",
-          "prices": {
-            "ri6_a": 60000,
-            "ri6_b": 58000,
-            "monthong_a": 108000,
-            "monthong_b": 103000,
-            "musang_king": null,
-            "black_thorn": null,
-            "chuong_bo": null,
-            "sau_huu": null
-          },
-          "market_sentiment": "tang",
-          "forecast_notes": "Sức mua tại các kho vựa đang khá hút hàng chuẩn bị đi Trung Quốc, dự báo giá sầu riêng có thể tiếp tục neo cao hoặc tăng nhẹ."
-        },
-        {
-          "video_id": "iQ2p8icwZ6I",
-          "title": "Giá sầu riêng hôm nay ngày 4/12/2026, sầu riêng miền tây, thị trường sầu riêng",
-          "channel_name": "Thắm Trần Vlog",
-          "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
-          "video_url": "https://www.youtube.com/watch?v=iQ2p8icwZ6I",
-          "published_at": "2026-12-03T18:10:00+07:00",
-          "region": "Miền Tây",
-          "summary": "Cập nhật giá sầu riêng tại Miền Tây ngày 4/12/2026: Sầu Thái loại B từ 110k, loại A 115k-135k; Ri6 loại B 58k-59k, loại A 73k-74k; Musang King loại B 113k, loại A 133k; Chuồng Bò loại B 50k, loại A 65k.",
-          "prices": {
-            "ri6_a": 63000,
-            "ri6_b": 58000,
-            "monthong_a": 115000,
-            "monthong_b": 110000,
-            "musang_king": 113000,
-            "black_thorn": null,
-            "chuong_bo": 50000,
-            "sau_huu": null
-          },
-          "market_sentiment": "on_dinh",
-          "forecast_notes": "Giá sầu riêng ổn định theo từng chuẩn loại và quy cách trái tại vựa miền Tây."
-        },
-        {
-          "video_id": "Y7disHFdehs",
-          "title": "kho sầu riêng miền tây phát giá 4/12 #shorts",
-          "channel_name": "Vườn Nhà Tôi Vlog",
-          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
-          "video_url": "https://www.youtube.com/shorts/Y7disHFdehs",
-          "published_at": "2026-12-04T09:00:32+07:00",
-          "region": "Miền Tây",
-          "summary": "Cập nhật bảng giá sầu riêng tại kho Miền Tây ngày 4/12: Sầu Thái A 126k-130k, B 106k-110k; Ri6 A 72k-74k, B 57k-59k; Musang King 110k-130k; Backthorn 130k-160k.",
-          "prices": {
-            "ri6_a": 62000,
-            "ri6_b": 57000,
-            "monthong_a": 111000,
-            "monthong_b": 106000,
-            "musang_king": 110000,
-            "black_thorn": 130000,
-            "chuong_bo": null,
-            "sau_huu": null
-          },
-          "market_sentiment": "on_dinh",
-          "forecast_notes": "Giá các loại sầu riêng tại kho Miền Tây ổn định, Thái loại A 130k, Ri6 loại B 57k."
-        },
-        {
-          "video_id": "Ax6zGFUd76w",
-          "title": "Giá sầu riêng hôm nay ngày 4/12/2026: Sầu Thái loại A chạm mốc 145.000 đồng/kg.",
-          "channel_name": "VTC Nông Nghiệp Xanh",
-          "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
-          "video_url": "https://www.youtube.com/watch?v=Ax6zGFUd76w",
-          "published_at": "2026-12-04T08:02:39+07:00",
-          "region": "Chung",
-          "summary": "Cập nhật giá sầu riêng ngày 4/12/2026: Sầu Thái loại A đạt 145.000 đồng/kg, các giống khác dao động ổn định theo từng khu vực.",
-          "prices": {
-            "ri6_a": 65000,
-            "ri6_b": 60000,
-            "monthong_a": 130000,
-            "monthong_b": 125000,
-            "musang_king": 135000,
-            "black_thorn": 160000,
-            "chuong_bo": 50000,
-            "sau_huu": 60000
-          },
-          "market_sentiment": "on_dinh",
-          "forecast_notes": "Thị trường sầu riêng ổn định, giá các giống cao cấp duy trì ở mức cao."
-        },
-        {
-          "video_id": "4os0JxIgrUI",
-          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ SÁU NGÀY /04/12/2026|Giải Trí Miền Tây",
-          "channel_name": "Giải Trí Miền Tây",
-          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
-          "video_url": "https://www.youtube.com/watch?v=4os0JxIgrUI",
-          "published_at": "2026-12-04T08:41:20+07:00",
-          "region": "Miền Tây",
-          "summary": "Giá sầu riêng sáng ngày 04/12/2026 tiếp tục tăng mạnh trên diện rộng ở các khu vực Miền Tây, Miền Đông và Tây Nguyên khi nguồn cung nghịch vụ cạn kiện trong khi nhu cầu gom hàng xuất khẩu rất cao.",
-          "prices": {
-            "ri6_a": 64000,
-            "ri6_b": 59000,
-            "monthong_a": 115000,
-            "monthong_b": 110000,
-            "musang_king": 135000,
-            "black_thorn": 160000,
-            "chuong_bo": 50000,
-            "sau_huu": 55000
-          },
-          "market_sentiment": "tang",
-          "forecast_notes": "Sức mua tại các kho và chợ đầu mối biên giới rất lớn, nhu cầu tích trữ dịp lễ tết đẩy giá sầu riêng tiếp tục tăng cao."
-        },
-        {
-          "video_id": "279DcnQOGAA",
-          "title": "giá sầu riêng trưa nay ngày 4/12/2026",
-          "channel_name": "Giá Nông Sản Hôm Nay Channel",
-          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
-          "video_url": "https://www.youtube.com/watch?v=279DcnQOGAA",
-          "published_at": "2026-12-04T11:19:17+07:00",
-          "region": "Chung",
-          "summary": "Giá sầu riêng trưa ngày 4/12/2026 ghi nhận mức cao kỷ lục trong năm. Ri6 miền Tây dao động 55.000 - 60.000 đ/kg, Thái (Monthong) từ 108.000 - 115.000 đ/kg, Sáu Hữu 60.000 - 65.000 đ/kg, Chuồng Bò 50.000 - 53.000 đ/kg, Musang King 115.000 đ/kg và Black Thorn 130.000 - 135.000 đ/kg.",
-          "prices": {
-            "ri6_a": 60000,
-            "ri6_b": 55000,
-            "monthong_a": 115000,
-            "monthong_b": 108000,
-            "musang_king": 115000,
-            "black_thorn": 135000,
-            "chuong_bo": 53000,
-            "sau_huu": 65000
-          },
-          "market_sentiment": "tang",
-          "forecast_notes": "Sầu riêng tại Việt Nam đang ở mức kỷ lục và tiếp tục đà tăng do nguồn cung khan hiếm trong khi các nước khác đã hết vụ."
-        }
-      ]
+      "sources": []
     },
     "2026-12-03": {
       "daily_average": {
@@ -5609,46 +5550,95 @@
     },
     "2026-08-14": {
       "daily_average": {
-        "ri6_a": 25000,
-        "ri6_b": 23000,
-        "monthong_a": 63000,
+        "ri6_a": 31500,
+        "ri6_b": 29000,
+        "monthong_a": 62500,
         "monthong_b": 57000,
-        "musang_king": 45000,
-        "black_thorn": 70000,
+        "musang_king": 60500,
+        "black_thorn": 75000,
         "chuong_bo": null,
         "sau_huu": null
       },
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 25000,
-          "ri6_b": 23000,
-          "monthong_a": 63000,
+          "ri6_a": 31500,
+          "ri6_b": 29000,
+          "monthong_a": 62500,
           "monthong_b": 57000,
-          "musang_king": 45000,
-          "black_thorn": 70000,
+          "musang_king": 60500,
+          "black_thorn": 75000,
           "chuong_bo": null,
           "sau_huu": null
         },
         "miendong": {
           "name": "Miền Đông",
-          "ri6_a": 24000,
-          "ri6_b": 22000,
-          "monthong_a": 60000,
+          "ri6_a": 30000,
+          "ri6_b": 28000,
+          "monthong_a": 59000,
           "monthong_b": 54000,
-          "musang_king": 43000,
-          "black_thorn": 66000,
+          "musang_king": 57000,
+          "black_thorn": 71000,
           "chuong_bo": null,
           "sau_huu": null
         },
         "taynguyen": {
           "name": "Tây Nguyên",
-          "ri6_a": 21000,
-          "ri6_b": 20000,
+          "ri6_a": 27000,
+          "ri6_b": 25000,
           "monthong_a": 69000,
           "monthong_b": 63000,
-          "musang_king": 50000,
-          "black_thorn": 70000,
+          "musang_king": 67000,
+          "black_thorn": 75000,
+          "chuong_bo": null,
+          "sau_huu": null
+        }
+      },
+      "source_count": 2,
+      "sources": []
+    },
+    "2026-08-13": {
+      "daily_average": {
+        "ri6_a": 38000,
+        "ri6_b": 35000,
+        "monthong_a": 81000,
+        "monthong_b": 78000,
+        "musang_king": 65000,
+        "black_thorn": 80000,
+        "chuong_bo": null,
+        "sau_huu": null
+      },
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 38000,
+          "ri6_b": 35000,
+          "monthong_a": 81000,
+          "monthong_b": 78000,
+          "musang_king": 65000,
+          "black_thorn": 80000,
+          "chuong_bo": null,
+          "sau_huu": null
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 36000,
+          "ri6_b": 33000,
+          "monthong_a": 77000,
+          "monthong_b": 74000,
+          "musang_king": 62000,
+          "black_thorn": 76000,
+          "chuong_bo": null,
+          "sau_huu": null
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 32000,
+          "ri6_b": 30000,
+          "monthong_a": 89000,
+          "monthong_b": 86000,
+          "musang_king": 72000,
+          "black_thorn": 80000,
           "chuong_bo": null,
           "sau_huu": null
         }
@@ -5702,7 +5692,7 @@
           "sau_huu": null
         }
       },
-      "source_count": 2,
+      "source_count": 3,
       "sources": []
     },
     "2026-08-06": {
@@ -8106,6 +8096,104 @@
       "source_count": 1,
       "sources": []
     },
+    "2026-05-18": {
+      "daily_average": {
+        "ri6_a": 40000,
+        "ri6_b": 35000,
+        "monthong_a": 76000,
+        "monthong_b": 71000,
+        "musang_king": null,
+        "black_thorn": null,
+        "chuong_bo": 39000,
+        "sau_huu": null
+      },
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 40000,
+          "ri6_b": 35000,
+          "monthong_a": 76000,
+          "monthong_b": 71000,
+          "musang_king": null,
+          "black_thorn": null,
+          "chuong_bo": 39000,
+          "sau_huu": null
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 38000,
+          "ri6_b": 33000,
+          "monthong_a": 72000,
+          "monthong_b": 67000,
+          "musang_king": null,
+          "black_thorn": null,
+          "chuong_bo": 37000,
+          "sau_huu": null
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 34000,
+          "ri6_b": 30000,
+          "monthong_a": 84000,
+          "monthong_b": 78000,
+          "musang_king": null,
+          "black_thorn": null,
+          "chuong_bo": 39000,
+          "sau_huu": null
+        }
+      },
+      "source_count": 2,
+      "sources": []
+    },
+    "2026-05-17": {
+      "daily_average": {
+        "ri6_a": 38000,
+        "ri6_b": 34000,
+        "monthong_a": 67000,
+        "monthong_b": 67000,
+        "musang_king": 68000,
+        "black_thorn": null,
+        "chuong_bo": 45000,
+        "sau_huu": null
+      },
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 40000,
+          "ri6_b": 36000,
+          "monthong_a": 67000,
+          "monthong_b": 67000,
+          "musang_king": 68000,
+          "black_thorn": null,
+          "chuong_bo": 45000,
+          "sau_huu": null
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 38000,
+          "ri6_b": 34000,
+          "monthong_a": 67000,
+          "monthong_b": 67000,
+          "musang_king": 68000,
+          "black_thorn": null,
+          "chuong_bo": 45000,
+          "sau_huu": null
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 32000,
+          "ri6_b": 29000,
+          "monthong_a": 74000,
+          "monthong_b": 74000,
+          "musang_king": 75000,
+          "black_thorn": null,
+          "chuong_bo": 45000,
+          "sau_huu": null
+        }
+      },
+      "source_count": 1,
+      "sources": []
+    },
     "2026-05-15": {
       "daily_average": {
         "ri6_a": 35000,
@@ -8446,56 +8534,56 @@
           "sau_huu": null
         }
       },
-      "source_count": 1,
+      "source_count": 3,
       "sources": []
     },
     "2026-05-02": {
       "daily_average": {
-        "ri6_a": 33000,
+        "ri6_a": 32000,
         "ri6_b": 28000,
         "monthong_a": 85000,
-        "monthong_b": 80000,
-        "musang_king": 90000,
-        "black_thorn": 130000,
+        "monthong_b": 82000,
+        "musang_king": 70000,
+        "black_thorn": 95000,
         "chuong_bo": null,
         "sau_huu": null
       },
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 35000,
-          "ri6_b": 29000,
+          "ri6_a": 32000,
+          "ri6_b": 28000,
           "monthong_a": 85000,
-          "monthong_b": 80000,
-          "musang_king": 90000,
-          "black_thorn": 130000,
+          "monthong_b": 82000,
+          "musang_king": 70000,
+          "black_thorn": 95000,
           "chuong_bo": null,
           "sau_huu": null
         },
         "miendong": {
           "name": "Miền Đông",
-          "ri6_a": 31000,
+          "ri6_a": 30000,
           "ri6_b": 27000,
           "monthong_a": 81000,
-          "monthong_b": 76000,
-          "musang_king": 86000,
-          "black_thorn": 124000,
+          "monthong_b": 78000,
+          "musang_king": 66000,
+          "black_thorn": 90000,
           "chuong_bo": null,
           "sau_huu": null
         },
         "taynguyen": {
           "name": "Tây Nguyên",
-          "ri6_a": 28000,
+          "ri6_a": 27000,
           "ri6_b": 24000,
           "monthong_a": 94000,
-          "monthong_b": 88000,
-          "musang_king": 99000,
-          "black_thorn": 130000,
+          "monthong_b": 90000,
+          "musang_king": 77000,
+          "black_thorn": 95000,
           "chuong_bo": null,
           "sau_huu": null
         }
       },
-      "source_count": 1,
+      "source_count": 2,
       "sources": []
     },
     "2026-05-01": {

@@ -18,5 +18,45 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "TOoex58u8gc",
+    "title": "giá sầu riêng trưa nay ngày 4/5/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=TOoex58u8gc",
+    "published_at": "2026-05-04T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng ngày 4/5/2026 tại Miền Tây: Ri6 xô vườn 28-32k, Thái 85-90k, Musang King 65-70k, Black Thorn 90-95k đ/kg.",
+    "prices": {
+      "ri6_a": 32000,
+      "ri6_b": 28000,
+      "monthong_a": 90000,
+      "monthong_b": 85000,
+      "musang_king": 70000,
+      "black_thorn": 95000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "OIbe7I69eWg",
+    "title": "giá sầu riêng chiều nay ngày 3/4/5/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=OIbe7I69eWg",
+    "published_at": "2026-05-04T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng cập nhật ngày 3/4/5/2026 tại Miền Tây: Ri6 xô vườn 28-32k, Thái 82-85k, Musang King 65-70k, Black Thorn 90-95k/kg.",
+    "prices": {
+      "ri6_a": 32000,
+      "ri6_b": 28000,
+      "monthong_a": 85000,
+      "monthong_b": 82000,
+      "musang_king": 70000,
+      "black_thorn": 95000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
