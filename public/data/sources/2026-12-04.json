@@ -130,5 +130,49 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Sầu riêng tại Việt Nam đang ở mức kỷ lục và tiếp tục đà tăng do nguồn cung khan hiếm trong khi các nước khác đã hết vụ."
+  },
+  {
+    "video_id": "wr71VZ50vzg",
+    "title": "giá sầu riêng chiều nay ngày 4/12/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=wr71VZ50vzg",
+    "published_at": "2026-12-04T16:00:46+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 4/12/2026 tại Miền Tây và các vùng lân cận. Giá Ri6 xô vườn dao động 55.000 - 60.000 đ/kg, sầu riêng Thái (Monthong) xô vườn từ 110.000 - 115.000 đ/kg, các giống đặc sản khác cũng ở mức cao kỷ lục.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 130000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sầu riêng đang vào vụ nghịch, lượng hàng khan hiếm trong khi các kho thu mua mạnh, dự báo giá tiếp tục giữ ở mức cao và ổn định."
+  },
+  {
+    "video_id": "lKiL48iQUHY",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ SÁU NGÀY /04/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=lKiL48iQUHY",
+    "published_at": "2026-12-04T15:51:17+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều 04/12/2026 tại Miền Tây: sầu riêng Thái và các dòng cao cấp tiếp tục neo ở mức giá cao do nguồn cung khan hiếm.",
+    "prices": {
+      "ri6_a": 63000,
+      "ri6_b": 58000,
+      "monthong_a": 120000,
+      "monthong_b": 115000,
+      "musang_king": 133000,
+      "black_thorn": 135000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Kho đang ráo riết gom hàng cho cao điểm cuối năm, giá sầu riêng Thái và các giống cao cấp duy trì mức rất cao."
   }
 ]

@@ -18,5 +18,27 @@
       "chuong_bo": 50000,
       "sau_huu": 55000
     }
+  },
+  {
+    "video_id": "nn99QWiDISQ",
+    "title": "Giá sầu riêng hôm nay ngày 5/12/2026, sầu riêng miền tây, thị trường sầu riêng, Thắm Trần vlog",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=nn99QWiDISQ",
+    "published_at": "2026-12-04T18:00:35+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng ngày 5/12/2026 tại khu vực miền Tây (Cai Lậy, Cái Bè): Ri6 loại A dao động 72-75k, loại B 57-60k; Thái loại A 127-130k, loại B 107-110k; Musang King loại A 130k, loại B 110k; Black Thorn loại A 160k, loại B 140k; Chuồng Bò loại A 63-65k, loại B 48-50k.",
+    "prices": {
+      "ri6_a": 62000,
+      "ri6_b": 57000,
+      "monthong_a": 112000,
+      "monthong_b": 107000,
+      "musang_king": 110000,
+      "black_thorn": 140000,
+      "chuong_bo": 48000,
+      "sau_huu": null
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Giá sầu riêng ổn định, các vựa thu mua tích cực hàng đẹp chất lượng."
   }
 ]
