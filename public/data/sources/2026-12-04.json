@@ -108,5 +108,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Sức mua tại các kho và chợ đầu mối biên giới rất lớn, nhu cầu tích trữ dịp lễ tết đẩy giá sầu riêng tiếp tục tăng cao."
+  },
+  {
+    "video_id": "279DcnQOGAA",
+    "title": "giá sầu riêng trưa nay ngày 4/12/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=279DcnQOGAA",
+    "published_at": "2026-12-04T11:19:17+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng trưa ngày 4/12/2026 ghi nhận mức cao kỷ lục trong năm. Ri6 miền Tây dao động 55.000 - 60.000 đ/kg, Thái (Monthong) từ 108.000 - 115.000 đ/kg, Sáu Hữu 60.000 - 65.000 đ/kg, Chuồng Bò 50.000 - 53.000 đ/kg, Musang King 115.000 đ/kg và Black Thorn 130.000 - 135.000 đ/kg.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 115000,
+      "monthong_b": 108000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 53000,
+      "sau_huu": 65000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sầu riêng tại Việt Nam đang ở mức kỷ lục và tiếp tục đà tăng do nguồn cung khan hiếm trong khi các nước khác đã hết vụ."
   }
 ]
