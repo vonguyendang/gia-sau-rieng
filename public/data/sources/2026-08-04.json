@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "DOfuixmUDFo",
+    "title": "Giá sầu riêng hôm nay 4/8/2026 tình hình sầu riêng, sầu riêng xuất khẩu",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=DOfuixmUDFo",
+    "published_at": "2026-08-04T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Video cập nhật giá sầu riêng tại các kho thuộc khu vực miền Tây, Tây Nguyên và Đông Nam Bộ với sầu Thái loại đẹp từ 73.000 - 80.000 đ/kg, Ri6 dao động từ 38.000 - 40.000 đ/kg.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 38000,
+      "monthong_a": 58000,
+      "monthong_b": 53000,
+      "musang_king": 70000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

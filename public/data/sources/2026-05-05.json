@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "WUv7vXP1viE",
+    "title": "giá sầu riêng chiều nay ngày 5/5/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=WUv7vXP1viE",
+    "published_at": "2026-05-05T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều nay ngày 5/5/2026 giảm mạnh ở các giống Ri6, Thái và Musang King do khó khăn trong việc kiểm tra mẫu và xuất khẩu.",
+    "prices": {
+      "ri6_a": 27000,
+      "ri6_b": 25000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": 65000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "bR_5d5qpB7Q",
+    "title": "giá sầu riêng trưa nay ngày 5/5/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=bR_5d5qpB7Q",
+    "published_at": "2026-05-05T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng trưa ngày 5/5/2026 tại Miền Tây giảm mạnh, Ri6 xô vườn còn 25.000 - 28.000 đ/kg, Thái xô vườn 60.000 - 65.000 đ/kg, Musang King 65.000 - 70.000 đ/kg do khâu kiểm định xuất khẩu.",
+    "prices": {
+      "ri6_a": 28000,
+      "ri6_b": 25000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": 70000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

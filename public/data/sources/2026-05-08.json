@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "tMxFWGyChH8",
+    "title": "giá sầu riêng trưa nay ngày 8/5/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=tMxFWGyChH8",
+    "published_at": "2026-05-08T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 8/5/2026: Ri6 miền Tây xô vườn 23-25k, Thái 62-65k, Musang King 65-70k, Black Thorn 95-98k. Thị trường đang sụt giảm mạnh và nông dân vô cùng lo lắng.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 65000,
+      "monthong_b": 62000,
+      "musang_king": 70000,
+      "black_thorn": 98000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

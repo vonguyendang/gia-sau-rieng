@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "vzSBQtUtyu4",
+    "title": "giá sầu riêng chiều nay ngày 6/5/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=vzSBQtUtyu4",
+    "published_at": "2026-05-06T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng cắt xô tại vườn ngày 6/5/2026: Ri6 xô từ 25.000 - 41.000 đ/kg, Thái/Monthong từ 65.000 - 85.000 đ/kg tuỳ khu vực.",
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 70000,
+      "monthong_b": 65000,
+      "musang_king": 65000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

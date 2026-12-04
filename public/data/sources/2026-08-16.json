@@ -18,5 +18,45 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "KoRpMTgZb1M",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY CHỦ NHẬT NGÀY /16/08/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=KoRpMTgZb1M",
+    "published_at": "2026-08-16T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng chiều 16/08/2026 tại các tỉnh Miền Tây, Miền Đông và Tây Nguyên. Thị trường duy trì ổn định, nhu cầu xuất khẩu cao tạo áp lực gom hàng cho các kho vựa.",
+    "prices": {
+      "ri6_a": 38000,
+      "ri6_b": 35000,
+      "monthong_a": 76000,
+      "monthong_b": 74000,
+      "musang_king": 67000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "SSdlkxk-09s",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY CHỦ NHẬT NGÀY /16/08/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=SSdlkxk-09s",
+    "published_at": "2026-08-16T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin cập nhật giá sầu riêng sáng ngày 16/08/2026 cho thấy sự phân hóa theo vùng miền, với nguồn hàng tập trung chủ yếu ở Tây Nguyên trong khi miền Tây và miền Đông đã gần cuối vụ.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 58000,
+      "monthong_b": 53000,
+      "musang_king": 50000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
