@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "WHo27WpBgfM",
+    "title": "Giá sầu riêng hôm nay 14/5/2026 nhiều kho bổ sung giá cao",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=WHo27WpBgfM",
+    "published_at": "2026-05-14T12:00:00+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Cập nhật giá sầu riêng hôm nay tại các kho, Ri6 loại B dao động quanh mức 33.000 - 35.000 đ/kg, sầu Thái hàng đẹp giá cao khoảng 80.000 - 85.000 đ/kg.",
+    "prices": {
+      "ri6_a": 38000,
+      "ri6_b": 33000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": 88000,
+      "black_thorn": null,
+      "chuong_bo": 42000,
+      "sau_huu": null
+    }
+  }
+]

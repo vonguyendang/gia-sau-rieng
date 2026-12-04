@@ -18,5 +18,65 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "Y9mGnz0S0zM",
+    "title": "giá sầu riêng chiều nay ngày 1/5/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=Y9mGnz0S0zM",
+    "published_at": "2026-05-01T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật giá sầu riêng tại Miền Tây, Bình Phước và Tây Ninh ngày 1/5/2026. Ri6 xô vườn Miền Tây dao động 28.000 - 32.000 đ/kg, Thái xô vườn 82.000 - 85.000 đ/kg, Musang King 65.000 - 70.000 đ/kg và Black Thorn 90.000 - 95.000 đ/kg.",
+    "prices": {
+      "ri6_a": 32000,
+      "ri6_b": 28000,
+      "monthong_a": 85000,
+      "monthong_b": 82000,
+      "musang_king": 70000,
+      "black_thorn": 95000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "HxJxsIPaNe0",
+    "title": "giá sầu riêng trưa nay ngày 1/5/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=HxJxsIPaNe0",
+    "published_at": "2026-05-01T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng Thái và Ri6 tại khu vực Miền Tây tăng nhẹ từ 2 đến 5 ngàn đồng/kg so với ngày hôm qua; sầu riêng Ri6 xô vườn dao động từ 28.000 đến 32.000 đ/kg và sầu riêng Thái từ 80.000 đến 85.000 đ/kg.",
+    "prices": {
+      "ri6_a": 32000,
+      "ri6_b": 28000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 70000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "Rl1Nz5DhevQ",
+    "title": "giá sầu riêng hôm nay ngày 1/5/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=Rl1Nz5DhevQ",
+    "published_at": "2026-05-01T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng ngày 1/5/2026 tại Miền Tây, Tây Ninh và Bình Phước: Ri6 xô vườn ổn định từ 28.000 - 30.000 đ/kg, Thái (Monthong) dao động từ 80.000 - 85.000 đ/kg.",
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 28000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 70000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

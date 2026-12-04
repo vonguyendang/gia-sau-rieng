@@ -18,5 +18,25 @@
       "chuong_bo": 32000,
       "sau_huu": 55000
     }
+  },
+  {
+    "video_id": "_9v01bukCIc",
+    "title": "Giá sầu riêng hôm nay 15/5/2026 sầu riêng tăng giá",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=_9v01bukCIc",
+    "published_at": "2026-05-15T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Video cập nhật giá sầu riêng tại kho của một số khu vực như Bình Phước, Đồng Nai và miền Tây với Ri6 dao động từ 48.000 - 52.000 đ/kg, Thái từ 80.000 - 87.000 đ/kg.",
+    "prices": {
+      "ri6_a": 52000,
+      "ri6_b": 48000,
+      "monthong_a": 87000,
+      "monthong_b": 80000,
+      "musang_king": 90000,
+      "black_thorn": 110000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
   }
 ]

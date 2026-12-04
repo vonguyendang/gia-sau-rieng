@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "WLfyjULegTQ",
+    "title": "Giá sầu riêng hôm nay 13/5/2026 cập nhật các kho phát giá ổn định",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=WLfyjULegTQ",
+    "published_at": "2026-05-13T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Video cập nhật giá sầu riêng tại các kho lớn nhỏ, ghi nhận mức giảm đối với cả sầu riêng Ri6, Thái (Monthong) và Chuồng Bò.",
+    "prices": {
+      "ri6_a": 36000,
+      "ri6_b": 31000,
+      "monthong_a": 110000,
+      "monthong_b": 108000,
+      "musang_king": 88000,
+      "black_thorn": null,
+      "chuong_bo": 42000,
+      "sau_huu": null
+    }
+  }
+]

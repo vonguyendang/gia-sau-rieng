@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "QUaqZeDPgwo",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI/ 10/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=QUaqZeDPgwo",
+    "published_at": "2026-08-10T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 10/08/2026 tại các kho và vườn thuộc khu vực Đăk Lăk, Khánh Sơn, Buôn Hồ. Sầu riêng Thái và các giống cao cấp nhích nhẹ do hàng đẹp khan hiếm.",
+    "prices": {
+      "ri6_a": 38000,
+      "ri6_b": 35000,
+      "monthong_a": 79000,
+      "monthong_b": 73000,
+      "musang_king": 60000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "4wJHFyN-EdU",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ HAI/ 10/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=4wJHFyN-EdU",
+    "published_at": "2026-08-10T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng sáng 10/08/2026 tại Miền Tây, Miền Đông và Tây Nguyên. Sầu riêng Thái và Ri6 duy trì mức giá ổn định, hàng tuyển khan hiếm trong khi hàng xô được thương lái thu mua đều đặn.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 53000,
+      "monthong_b": 48000,
+      "musang_king": 55000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

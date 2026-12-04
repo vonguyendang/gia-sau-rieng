@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "YRzM7a_a0Wo",
+    "title": "giá sầu riêng hôm nay 16/7/2026 cập nhật 3 miền",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=YRzM7a_a0Wo",
+    "published_at": "2026-07-16T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng xô tại vườn các tỉnh Miền Tây, Tây Nguyên và Đông Nam Bộ. Sầu riêng Ri6 và Thái (Monthong/Bình Phước) có xu hướng tăng nhẹ tại nhiều kho.",
+    "prices": {
+      "ri6_a": 27000,
+      "ri6_b": 22000,
+      "monthong_a": 55000,
+      "monthong_b": 50000,
+      "musang_king": 112000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

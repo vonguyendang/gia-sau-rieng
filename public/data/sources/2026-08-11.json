@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "mTS1FTROoYQ",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA/ 11/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=mTS1FTROoYQ",
+    "published_at": "2026-08-11T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin cập nhật giá sầu riêng chiều ngày 11/08/2026 ghi nhận sự phân hóa mạnh giữa các dòng. Sầu riêng Thái duy trì mức giá cao nhờ sức mua xuất khẩu tốt, trong khi các dòng sầu riêng Ri6 và Musang King ở miền Tây và miền Đông đang ở cuối vụ có sự điều chỉnh nhẹ.",
+    "prices": {
+      "ri6_a": 28000,
+      "ri6_b": 23000,
+      "monthong_a": 63000,
+      "monthong_b": 58000,
+      "musang_king": 65000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "YBJq2qmWFJM",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA/ 11/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=YBJq2qmWFJM",
+    "published_at": "2026-08-11T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng sáng 11/08/2026 tại các vùng trọng điểm. Sầu riêng Thái và Ri6 tiếp tục duy trì mức giá ổn định tại các kho và vựa thu mua lớn.",
+    "prices": {
+      "ri6_a": 38000,
+      "ri6_b": 35000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 60000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]
