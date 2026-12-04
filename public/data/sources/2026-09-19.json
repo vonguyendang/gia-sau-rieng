@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "KYgXosaPf68",
+    "title": "Giá Sầu Riêng Hôm Nay 19/09/2026: Sốc Mạnh Ri Sáu Miền Tây Bứt Phá",
+    "channel_name": "Giá Nông Sản 47",
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "video_url": "https://www.youtube.com/watch?v=KYgXosaPf68",
+    "published_at": "2026-09-19T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin ngày 19/09/2026 ghi nhận giá sầu riêng Ri6 tại miền Tây tăng mạnh 15.000 đ/kg lên mức 40.000 - 55.000 đ/kg, trong khi sầu Thái tại Đắk Lắk, Gia Lai và các tỉnh khác đồng loạt giảm mạnh.",
+    "prices": {
+      "ri6_a": 45000,
+      "ri6_b": 40000,
+      "monthong_a": 58000,
+      "monthong_b": 53000,
+      "musang_king": 65000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

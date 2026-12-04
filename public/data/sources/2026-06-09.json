@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "KlngIkJwTkM",
+    "title": "giá sầu riêng trưa nay ngày 9/6/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=KlngIkJwTkM",
+    "published_at": "2026-06-09T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 9/6/2026: Ri6 Miền Tây xô vườn từ 27.000 - 30.000 đ/kg, Thái xô vườn từ 52.000 - 55.000 đ/kg, Musang King từ 60.000 - 63.000 đ/kg, Black Thorn từ 90.000 - 92.000 đ/kg.",
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 27000,
+      "monthong_a": 55000,
+      "monthong_b": 52000,
+      "musang_king": 63000,
+      "black_thorn": 92000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

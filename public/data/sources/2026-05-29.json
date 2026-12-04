@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "p9DOqigG03M",
+    "title": "Giá sầu riêng hôm nay 29/5/2026 giá có thay đổi nhẹ buổi sáng",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=p9DOqigG03M",
+    "published_at": "2026-05-29T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng sáng ngày 29/5/2026 tại khu vực Bình Phước và miền Tây: Ri6 loại A 44.000 đ/kg, loại B 27.000 đ/kg; Thái loại A 72.000 đ/kg, loại B 52.000 đ/kg.",
+    "prices": {
+      "ri6_a": 32000,
+      "ri6_b": 27000,
+      "monthong_a": 57000,
+      "monthong_b": 52000,
+      "musang_king": 55000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

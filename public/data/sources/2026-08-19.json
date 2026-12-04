@@ -1,0 +1,62 @@
+[
+  {
+    "video_id": "E9zfjSzopBw",
+    "title": "kho sầu riêng daklak phát giá 19/8",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=E9zfjSzopBw",
+    "published_at": "2026-08-19T12:00:00+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Kho sầu riêng tại Đăk Lăk cập nhật giá ngày 19/8 với Thái xô từ 72-74k, Ri6 xô từ 38-40k.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 38000,
+      "monthong_a": 74000,
+      "monthong_b": 72000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "IYcPxwLLFxo",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ TƯ NGÀY /19/08/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=IYcPxwLLFxo",
+    "published_at": "2026-08-19T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 19/08/2026 ghi nhận đà giảm nối tiếp ở các khu vực do lượng hàng về vựa dồn dập trong thời gian ngắn.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 53000,
+      "monthong_b": 48000,
+      "musang_king": 45000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "zaxtxJvLZys",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /19/08/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=zaxtxJvLZys",
+    "published_at": "2026-08-19T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin giá sầu riêng ngày 19/08/2026 ghi nhận thị trường có xu hướng quay đầu giảm nhẹ do áp lực nguồn cung dồn dập từ Tây Nguyên vào vụ thu hoạch rộ.",
+    "prices": {
+      "ri6_a": 28000,
+      "ri6_b": 23000,
+      "monthong_a": 57000,
+      "monthong_b": 52000,
+      "musang_king": 45000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

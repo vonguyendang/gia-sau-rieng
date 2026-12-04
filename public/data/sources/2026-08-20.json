@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "EFqD1Ykfmzo",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ NĂM NGÀY /20/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=EFqD1Ykfmzo",
+    "published_at": "2026-08-20T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Bản tin cập nhật giá sầu riêng chiều 20/08/2026 tại Miền Tây, Miền Đông và Tây Nguyên. Ri6 miền Tây dao động 23.000 - 25.000 đ/kg, sầu Thái xô dao động 45.000 - 50.000 đ/kg.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": 45000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "QdMwfOGwEkU",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ NĂM NGÀY /20/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=QdMwfOGwEkU",
+    "published_at": "2026-08-20T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 20/08/2026 tại Miền Tây, Miền Đông và Tây Nguyên. Sầu riêng Ri6 và Thái ghi nhận điều chỉnh giảm do áp lực nguồn cung tăng cao và thời tiết không thuận lợi.",
+    "prices": {
+      "ri6_a": 28000,
+      "ri6_b": 23000,
+      "monthong_a": 62000,
+      "monthong_b": 57000,
+      "musang_king": 45000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

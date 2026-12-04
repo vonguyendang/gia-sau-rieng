@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "lv5FkE5rwvc",
+    "title": "Giá Sầu Riêng Hôm Nay 15/09/2026: Phấn Khởi Hàng Thái Tây Nguyên Tăng Mạnh",
+    "channel_name": "Giá Nông Sản 47",
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "video_url": "https://www.youtube.com/watch?v=lv5FkE5rwvc",
+    "published_at": "2026-09-15T12:00:00+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Bản tin ngày 15/09/2026 ghi nhận giá sầu riêng Thái tại Tây Nguyên tăng thêm 5.000 đồng/kg, dao động từ 57.000 đến 90.000 đồng/kg tùy loại.",
+    "prices": {
+      "ri6_a": 20000,
+      "ri6_b": 20000,
+      "monthong_a": 62000,
+      "monthong_b": 57000,
+      "musang_king": 56000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

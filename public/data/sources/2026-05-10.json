@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "yVFg4s3LAWg",
+    "title": "giá sầu riêng chiều nay ngày 10/5/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=yVFg4s3LAWg",
+    "published_at": "2026-05-10T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại Miền Tây chiều ngày 10/5/2026: Ri6 xô vườn 26-29k/kg, Thái xô vườn 58-62k/kg.",
+    "prices": {
+      "ri6_a": 29000,
+      "ri6_b": 26000,
+      "monthong_a": 62000,
+      "monthong_b": 58000,
+      "musang_king": 70000,
+      "black_thorn": 95000,
+      "chuong_bo": 30000,
+      "sau_huu": null
+    }
+  }
+]

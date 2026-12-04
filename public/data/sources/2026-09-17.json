@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "-GcZa7q21u4",
+    "title": "Giá Sầu Riêng Hôm Nay 17/09/2026: Bất Ngờ Gia Lai Tăng Giá Mạnh",
+    "channel_name": "Giá Nông Sản 47",
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "video_url": "https://www.youtube.com/watch?v=-GcZa7q21u4",
+    "published_at": "2026-09-17T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin giá sầu riêng ngày 17/09/2026 ghi nhận sầu riêng Thái cơm chuẩn tại Gia Lai tăng thêm 7.000đ - 9.000đ/kg, trong khi các vùng khác ổn định.",
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 63000,
+      "monthong_b": 58000,
+      "musang_king": 65000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
