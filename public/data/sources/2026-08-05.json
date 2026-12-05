@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "hy9Q4mAkYSU",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ TƯ/ 05/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=hy9Q4mAkYSU",
+    "published_at": "2026-08-05T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng chiều 05/08/2026 tại các khu vực Tây Nguyên, Miền Đông và Miền Tây với xu hướng sức mua tăng mạnh.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 70000,
+      "monthong_b": 65000,
+      "musang_king": 65000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "z484jp0Ov6U",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ/ 05/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=z484jp0Ov6U",
+    "published_at": "2026-08-05T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 05/08/2026 ghi nhận thị trường có xu hướng phục hồi và tăng giá nhẹ ở nhiều vùng trọng điểm như Tây Nguyên và Miền Đông.",
+    "prices": {
+      "ri6_a": 38000,
+      "ri6_b": 35000,
+      "monthong_a": 78000,
+      "monthong_b": 72000,
+      "musang_king": 67000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

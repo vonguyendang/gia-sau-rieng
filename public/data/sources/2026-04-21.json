@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "rXCGRzmqWaA",
+    "title": "giá sầu riêng trưa nay ngày 21/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=rXCGRzmqWaA",
+    "published_at": "2026-04-21T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng cắt xô tại vườn ở Miền Tây ghi nhận mức giảm mạnh trong phiên trưa 21/4/2026 với Ri6 dao động từ 38.000 - 56.000 đ/kg và Thái từ 80.000 - 105.000 đ/kg tùy kho và tỉ lệ xô.",
+    "prices": {
+      "ri6_a": 43000,
+      "ri6_b": 38000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 108000,
+      "black_thorn": 123000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "lcpqC6TmiPU",
+    "title": "giá sầu riêng hôm nay ngày 21/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=lcpqC6TmiPU",
+    "published_at": "2026-04-21T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng hôm nay 21/4/2026 tại Miền Tây: Ri6 xô loại B dao động từ 54.000 - 57.000 đ/kg, Thái/Monthong loại B khoảng 80.000 đ/kg và loại A khoảng 100.000 đ/kg.",
+    "prices": {
+      "ri6_a": 57000,
+      "ri6_b": 54000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 115000,
+      "black_thorn": 125000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

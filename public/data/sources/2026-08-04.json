@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "uoeBJKdC-II",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA/ 04/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=uoeBJKdC-II",
+    "published_at": "2026-08-04T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Thị trường sầu riêng chiều 04/08/2026 ghi nhận đà tăng giá mạnh tại các vựa và kho. Sầu riêng Thái và các giống đặc sản tiếp tục giữ mức giá cao, nhu cầu xuất khẩu sôi động.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 45000,
+      "monthong_b": 40000,
+      "musang_king": 65000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

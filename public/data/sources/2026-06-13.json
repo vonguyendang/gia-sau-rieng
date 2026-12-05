@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "RtloY2ZeyfU",
+    "title": "giá sầu riêng hôm nay 13/6/2026 khu bình phước sầu riêng đang ổn định",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=RtloY2ZeyfU",
+    "published_at": "2026-06-13T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng hôm nay: Ri6 loại A dao động quanh mức 43.000 - 45.000 đ/kg, loại B khoảng 28.000 - 30.000 đ/kg; sầu riêng Thái loại A đạt 90.000 - 93.000 đ/kg, loại B khoảng 70.000 - 73.000 đ/kg tùy kho và khu vực.",
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 30000,
+      "monthong_a": 78000,
+      "monthong_b": 73000,
+      "musang_king": 80000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

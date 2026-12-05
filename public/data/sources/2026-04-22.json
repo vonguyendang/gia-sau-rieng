@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "Ilgd4yKImaI",
+    "title": "giá sầu riêng hôm nay ngày 22/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=Ilgd4yKImaI",
+    "published_at": "2026-04-22T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng ngày 22/4/2026 tại khu vực Miền Tây giảm mạnh. Cụ thể Ri6 hàng B giá 38.000 - 40.000 đ/kg, hàng A 50.000 - 56.000 đ/kg; Thái hàng B 80.000 - 85.000 đ/kg, hàng A 100.000 - 105.000 đ/kg tùy kho.",
+    "prices": {
+      "ri6_a": 41000,
+      "ri6_b": 38000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 105000,
+      "black_thorn": 123000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
