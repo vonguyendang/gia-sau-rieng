@@ -20,5 +20,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Sầu riêng Việt Nam đứng đầu thế giới, nhu cầu xuất khẩu cao giúp giá tiếp tục duy trì đà tăng mạnh."
+  },
+  {
+    "video_id": "EMJLG2zgwbg",
+    "title": "Giá sầu riêng hôm nay ngày 6/12/2026 giá sầu riêng miền tây, thị trường sầu riêng, Thắm Trần vlog",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=EMJLG2zgwbg",
+    "published_at": "2026-12-05T20:31:50+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại khu vực Miền Tây ngày 6/12/2026: Sầu Thái loại A từ 130k-135k, loại B từ 110k-115k; Ri6 loại A 75k-77k, loại B 60k-62k; Chuồng Bò loại A 63k-65k, loại B 48k-50k.",
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 110000,
+      "black_thorn": 140000,
+      "chuong_bo": 48000,
+      "sau_huu": null
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Thị trường sầu riêng tại Miền Tây ổn định, hàng đạt chuẩn chất lượng giao dịch tốt."
   }
 ]
