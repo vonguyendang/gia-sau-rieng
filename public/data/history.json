@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T08:56:19.770277+07:00",
+  "last_updated": "2026-12-05T10:02:39.521340+07:00",
   "days": {
     "2026-03-18": {
       "daily_average": {
@@ -18953,14 +18953,14 @@
     },
     "2026-12-05": {
       "daily_average": {
-        "ri6_a": 62500,
-        "ri6_b": 57500,
-        "monthong_a": 118000,
-        "monthong_b": 113000,
-        "musang_king": 123250,
-        "black_thorn": 145000,
-        "chuong_bo": 49333,
-        "sau_huu": 57500
+        "ri6_a": 63000,
+        "ri6_b": 60000,
+        "monthong_a": 115000,
+        "monthong_b": 110000,
+        "musang_king": 115000,
+        "black_thorn": 130000,
+        "chuong_bo": 50000,
+        "sau_huu": 60000
       },
       "sources": [
         {
@@ -19044,41 +19044,85 @@
             "chuong_bo": 50000,
             "sau_huu": 60000
           }
+        },
+        {
+          "video_id": "wi6XdR7Kt1U",
+          "title": "giá sầu riêng trưa nay ngày 5/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=wi6XdR7Kt1U",
+          "published_at": "2026-12-05T09:17:47+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng trưa ngày 5/12/2026: Sầu riêng Ri6, Thái, Musang King, Black Thorn, Chuồng Bò và Sáu Hữu đều tăng mạnh ở nhiều khu vực miền Tây, Đông Nam Bộ và Tây Nguyên.",
+          "prices": {
+            "ri6_a": 63000,
+            "ri6_b": 60000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 115000,
+            "black_thorn": 130000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Giá sầu riêng tiếp tục tăng mạnh, nguồn cung khan hiếm, dự báo giá giữ vững hoặc tăng thêm."
+        },
+        {
+          "video_id": "niwyfZs1mYU",
+          "title": "Giá Sầu Riêng Hôm Nay 5/12/2026: Thị Trường Giữ Giá Cao, Nhà Vườn Phấn Khởi!",
+          "channel_name": "VTC Nông Nghiệp Xanh",
+          "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+          "video_url": "https://www.youtube.com/watch?v=niwyfZs1mYU",
+          "published_at": "2026-12-05T07:04:09+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng ngày 05/12/2026 tại khu vực ĐBSCL: Sầu riêng Thái loại A dao động 130k-144k, loại B 110k; Ri6 loại A 74k, loại B 59k.",
+          "prices": {
+            "ri6_a": 64000,
+            "ri6_b": 59000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 113000,
+            "black_thorn": 130000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Thị trường sầu riêng giữ mức giá cao và ổn định, kho tiếp tục gom hàng phân hóa theo chất lượng."
         }
       ],
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 62500,
-          "ri6_b": 57500,
-          "monthong_a": 118000,
-          "monthong_b": 113000,
-          "musang_king": 123250,
-          "black_thorn": 145000,
-          "chuong_bo": 49333,
-          "sau_huu": 57500
+          "ri6_a": 63000,
+          "ri6_b": 60000,
+          "monthong_a": 115000,
+          "monthong_b": 110000,
+          "musang_king": 115000,
+          "black_thorn": 130000,
+          "chuong_bo": 50000,
+          "sau_huu": 60000
         },
         "miendong": {
           "name": "Miền Đông",
-          "ri6_a": 59000,
-          "ri6_b": 55000,
-          "monthong_a": 112000,
-          "monthong_b": 107000,
-          "musang_king": 117000,
-          "black_thorn": 138000,
-          "chuong_bo": 47000,
-          "sau_huu": 55000
+          "ri6_a": 60000,
+          "ri6_b": 57000,
+          "monthong_a": 109000,
+          "monthong_b": 104000,
+          "musang_king": 109000,
+          "black_thorn": 124000,
+          "chuong_bo": 48000,
+          "sau_huu": 57000
         },
         "taynguyen": {
           "name": "Tây Nguyên",
-          "ri6_a": 53000,
-          "ri6_b": 49000,
-          "monthong_a": 130000,
-          "monthong_b": 124000,
-          "musang_king": 136000,
-          "black_thorn": 145000,
-          "chuong_bo": 49000,
-          "sau_huu": 58000
+          "ri6_a": 54000,
+          "ri6_b": 51000,
+          "monthong_a": 127000,
+          "monthong_b": 121000,
+          "musang_king": 127000,
+          "black_thorn": 130000,
+          "chuong_bo": 50000,
+          "sau_huu": 60000
         }
       }
     }
