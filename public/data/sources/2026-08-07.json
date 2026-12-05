@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "rkRtod4nySw",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ SÁU/ 07/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=rkRtod4nySw",
+    "published_at": "2026-08-07T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng chiều 07/08/2026 tại các khu vực. Ri6 dao động từ 20.000 - 40.000 đ/kg, Thái (Monthong) từ 53.000 - 79.000 đ/kg tuỳ loại và kho.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 58000,
+      "monthong_b": 53000,
+      "musang_king": 65000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "56tUYr145YU",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ SÁU/ 07/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=56tUYr145YU",
+    "published_at": "2026-08-07T12:00:00+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Bản tin giá sầu riêng ngày 07/08/2026 ghi nhận thị trường Tây Nguyên sôi động, xuất khẩu bùng nổ mạnh mẽ, giá sầu riêng Thái và các giống khác duy trì ở mức cao và ổn định.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 63000,
+      "monthong_b": 58000,
+      "musang_king": 65000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

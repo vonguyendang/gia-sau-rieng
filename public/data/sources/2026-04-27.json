@@ -18,5 +18,45 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "8KbkJ9bR0yk",
+    "title": "giá sầu riêng trưa nay ngày 27/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=8KbkJ9bR0yk",
+    "published_at": "2026-04-27T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 27/04/2026 tại Miền Tây: Ri6 xô loại B dao động từ 27.000 - 30.000 đ/kg, Thái (Monthong) xô từ 80.000 đ/kg, và Musang King biến động mạnh xuống quanh 65.000 - 70.000 đ/kg.",
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 30000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 70000,
+      "black_thorn": 103000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "FgX1CDhtxXg",
+    "title": "giá sầu riêng hôm nay ngày 27/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=FgX1CDhtxXg",
+    "published_at": "2026-04-27T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng ngày 27/4/2026 tại Miền Tây và Tây Ninh. Ri6 xô vườn từ 30-38k/kg, Thái (Monthong) từ 80-85k/kg, Musang King và Black Thorn có mức giá chi tiết theo từng kho.",
+    "prices": {
+      "ri6_a": 38000,
+      "ri6_b": 32000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 73000,
+      "black_thorn": 123000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

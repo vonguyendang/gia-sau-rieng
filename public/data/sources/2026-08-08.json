@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "yPsf3T3WBuM",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY/ 08/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=yPsf3T3WBuM",
+    "published_at": "2026-08-08T12:00:00+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Video cập nhật giá sầu riêng tại các kho khu vực Đắk Lắk chiều 08/08/2026. Thái xô mẫu đẹp dao động 75.000 - 78.000 đ/kg, Ri6 xô từ 35.000 - 38.000 đ/kg.",
+    "prices": {
+      "ri6_a": 38000,
+      "ri6_b": 35000,
+      "monthong_a": 78000,
+      "monthong_b": 75000,
+      "musang_king": 65000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "M1MqFtSjDhA",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BẢY/ 08/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=M1MqFtSjDhA",
+    "published_at": "2026-08-08T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng sáng 08/08/2026 tại Tây Nguyên, Miền Đông và Miền Tây; Thái và Ri6 duy trì ổn định, trong khi phân khúc cao cấp như Musang King có nhịp điều chỉnh giảm nhẹ.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 58000,
+      "monthong_b": 53000,
+      "musang_king": 65000,
+      "black_thorn": 70000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

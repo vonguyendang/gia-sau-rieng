@@ -18,5 +18,45 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "7jwTuBP-I-0",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ NĂM/ 06/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=7jwTuBP-I-0",
+    "published_at": "2026-08-06T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin chiều ngày 06/08/2026 ghi nhận thị trường sầu riêng ổn định và có xu hướng tăng nhẹ tại các kho lớn nhằm phục vụ xuất khẩu.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 63000,
+      "monthong_b": 58000,
+      "musang_king": 65000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "QyiQYqYNYAk",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ NĂM/ 06/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=QyiQYqYNYAk",
+    "published_at": "2026-08-06T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng sáng 06/08/2026 tại Tây Nguyên, Miền Tây và Miền Đông. Sầu riêng Thái và các giống đặc sản tiếp tục duy trì mức giá cao nhờ nhu cầu xuất khẩu tốt.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 70000,
+      "monthong_b": 65000,
+      "musang_king": 65000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

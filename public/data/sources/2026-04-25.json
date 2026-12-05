@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "0r-2M6FZeko",
+    "title": "giá sầu riêng trưa nay ngày 25/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=0r-2M6FZeko",
+    "published_at": "2026-04-25T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại vườn khu vực Miền Tây ngày 25/4/2026: Sầu riêng Ri6 xô từ 30.000 - 35.000 đ/kg, sầu riêng Thái (Monthong) xô từ 80.000 - 85.000 đ/kg.",
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 30000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 85000,
+      "black_thorn": 125000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
