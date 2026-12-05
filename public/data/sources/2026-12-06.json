@@ -1,0 +1,24 @@
+[
+  {
+    "video_id": "mlJ6Q59iUm8",
+    "title": "giá sầu riêng hôm nay ngày 6/12/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=mlJ6Q59iUm8",
+    "published_at": "2026-12-05T16:44:51+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng cắt xô tại vườn ngày 6/12/2026 ghi nhận mức tăng mạnh trên diện rộng. Ri6 miền Tây dao động từ 60.000 đến 63.000 đ/kg, Thái (Monthong) từ 110.000 đến 115.000 đ/kg theo tỷ lệ xô 8:2 và 7:3.",
+    "prices": {
+      "ri6_a": 63000,
+      "ri6_b": 60000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 55000,
+      "sau_huu": 65000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sầu riêng Việt Nam đứng đầu thế giới, nhu cầu xuất khẩu cao giúp giá tiếp tục duy trì đà tăng mạnh."
+  }
+]
