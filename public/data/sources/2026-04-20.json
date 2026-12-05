@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "coTFRAX7HGY",
+    "title": "giá sầu riêng trưa nay ngày 20/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=coTFRAX7HGY",
+    "published_at": "2026-04-20T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 20/4/2026 tại khu vực Miền Tây. Sầu riêng Ri6 và Thái có xu hướng giảm mạnh do ảnh hưởng tình hình xuất khẩu.",
+    "prices": {
+      "ri6_a": 45000,
+      "ri6_b": 40000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 120000,
+      "black_thorn": 125000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "XpWJ_6vogno",
+    "title": "giá sầu riêng hôm nay ngày 20/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=XpWJ_6vogno",
+    "published_at": "2026-04-20T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cap nhat gia sau rieng tai khu vuc Mien Tay ngay 20/4/2026 voi Ri6 xô từ 45k-48k, Thai từ 80k-100k va Musang King từ 100k-125k.",
+    "prices": {
+      "ri6_a": 50000,
+      "ri6_b": 45000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 120000,
+      "black_thorn": 144000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

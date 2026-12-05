@@ -58,5 +58,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "uhN7Mht3gL4",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA/ 04/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=uhN7Mht3gL4",
+    "published_at": "2026-08-04T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng hôm nay ghi nhận đà tăng mạnh tại các vùng trọng điểm như Đắk Lắk và Miền Tây, với sầu Thái loại A đạt 73.000 - 78.000 đ/kg và Ri6 từ 35.000 - 40.000 đ/kg.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 78000,
+      "monthong_b": 73000,
+      "musang_king": 65000,
+      "black_thorn": 70000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

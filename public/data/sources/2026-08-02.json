@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "mf-ZjfcvXgI",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY CHỦ NHẬT/ 02/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=mf-ZjfcvXgI",
+    "published_at": "2026-08-02T12:00:00+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Cập nhật giá sầu riêng chiều 02/08/2026 tại khu vực Đắk Lắk và Khánh Sơn. Sầu riêng Thái và Musang King tiếp tục duy trì mức giá cao nhờ sức mua xuất khẩu ổn định.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 76000,
+      "monthong_b": 72000,
+      "musang_king": 65000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "lxGn7z3trrk",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY CHỦ NHẬT/ 02/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=lxGn7z3trrk",
+    "published_at": "2026-08-02T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin giá sầu riêng ngày 02/08/2026 ghi nhận mức giá bật tăng ở nhiều khu vực như Tây Nguyên, Miền Đông và Miền Tây, đặc biệt sau tin sầu riêng Việt Nam chính thức được phép xuất khẩu sang Ấn Độ.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 59000,
+      "monthong_b": 54000,
+      "musang_king": 60000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

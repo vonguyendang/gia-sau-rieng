@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "UE04Na_k6OA",
+    "title": "giá sầu riêng trưa nay ngày 7/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=UE04Na_k6OA",
+    "published_at": "2026-04-07T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 7/4/2026 tại khu vực Miền Tây. Sầu riêng Ri6 ổn định, trong khi sầu riêng Thái tiếp đà tăng từ 3-5 giá so với hôm qua với nhiều kho vựa thu mua.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 105000,
+      "monthong_b": 100000,
+      "musang_king": 110000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "VpQ_Jxd71Q8",
+    "title": "giá sầu riêng hôm nay ngày 7/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=VpQ_Jxd71Q8",
+    "published_at": "2026-04-07T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại các kho khu vực miền Tây ngày 7/4/2026: Ri6 xô vườn ổn định mức 60.000 - 65.000 đ/kg, sầu riêng Thái tăng nhẹ đạt 90.000 - 95.000 đ/kg, Musang King dao động 130.000 - 135.000 đ/kg.",
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 95000,
+      "monthong_b": 90000,
+      "musang_king": 130000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]
