@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "zb-LTYKDGeY",
+    "title": "giá sầu riêng trưa nay ngày 29/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=zb-LTYKDGeY",
+    "published_at": "2026-04-29T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa 29/4/2026 tại Miền Tây và Tây Ninh: Ri6 xô vườn khoảng 27.000 - 30.000 đ/kg, Thái xô vườn 80.000 - 85.000 đ/kg, Musang King khoảng 65.000 - 71.000 đ/kg.",
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 27000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 71000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "kFGs8x5t754",
+    "title": "giá sầu riêng hôm nay ngày 29/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=kFGs8x5t754",
+    "published_at": "2026-04-29T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại Miền Tây ngày 29/4/2026: Ri6 loại A từ 43.000 - 45.000 đ/kg, loại B 30.000 đ/kg; Thái loại A 100.000 - 102.000 đ/kg, loại B 80.000 - 82.000 đ/kg.",
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 30000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 90000,
+      "black_thorn": 118000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

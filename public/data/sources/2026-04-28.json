@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "9SlKRw1TzoA",
+    "title": "giá sầu riêng trưa nay ngày 28/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=9SlKRw1TzoA",
+    "published_at": "2026-04-28T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại Miền Tây ngày 28/4/2026: Ri6 xô từ 30.000 - 31.000 đ/kg, Thái xô từ 80.000 - 85.000 đ/kg, ghi nhận mức giảm sâu do lượng xe thông quan ít.",
+    "prices": {
+      "ri6_a": 31000,
+      "ri6_b": 30000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 75000,
+      "black_thorn": 100000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

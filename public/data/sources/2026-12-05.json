@@ -40,5 +40,45 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Giá sầu riêng ổn định, các vựa thu mua tích cực hàng đẹp chất lượng."
+  },
+  {
+    "video_id": "JUX-AC9D4AI",
+    "title": "Giá Sầu Riêng Hôm Nay 05/12/2026: Sầu Riêng Thái BỨT PHÁ, Vượt Mốc 130.000Đ/KG Tại ĐBSCL",
+    "channel_name": "Giá Nông Sản 47",
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "video_url": "https://www.youtube.com/watch?v=JUX-AC9D4AI",
+    "published_at": "2026-12-05T04:20:09+07:00",
+    "region": "Chung",
+    "summary": "Bản tin ngày 05/12/2026 ghi nhận giá sầu riêng Thái và các giống khác tăng mạnh, nổi bật tại khu vực Đồng bằng Sông Cửu Long với sầu Thái loại A đạt tới 130.000 - 145.000 đ/kg.",
+    "prices": {
+      "ri6_a": 64000,
+      "ri6_b": 59000,
+      "monthong_a": 125000,
+      "monthong_b": 120000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "QLXmuqwTUgM",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BẢY NGÀY /05/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=QLXmuqwTUgM",
+    "published_at": "2026-12-05T08:35:22+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng sáng ngày 05/12/2026 ghi nhận mức tăng kỷ lục từ đầu năm, đặc biệt là sầu riêng Thái và các dòng cao cấp tại miền Tây.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    }
   }
 ]
