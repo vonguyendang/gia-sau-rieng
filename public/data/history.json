@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T10:02:39.521340+07:00",
+  "last_updated": "2026-12-05T15:02:04.391505+07:00",
   "days": {
     "2026-03-18": {
       "daily_average": {
@@ -19088,6 +19088,28 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Thị trường sầu riêng giữ mức giá cao và ổn định, kho tiếp tục gom hàng phân hóa theo chất lượng."
+        },
+        {
+          "video_id": "yDO1-Xf-dL4",
+          "title": "giá sầu riêng hôm nay 5/12/2026 sầu riêng tăng giá",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/shorts/yDO1-Xf-dL4",
+          "published_at": "2026-12-05T10:04:27+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng ngày 05/12 tại Miền Tây (Cai Lậy - Cái Bè): Thái mẫu đê loại B 110k-115k, Ri6 mẫu đê loại B 59k-63k.",
+          "prices": {
+            "ri6_a": 63000,
+            "ri6_b": 59000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": null,
+            "black_thorn": null,
+            "chuong_bo": null,
+            "sau_huu": null
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Sầu riêng tăng giá trong ngày 05/12 tại khu vực Cai Lậy - Cái Bè, miền Tây."
         }
       ],
       "by_region": {
