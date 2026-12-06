@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "sCVfHz2ZoNg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ SÁU/ 31/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=sCVfHz2ZoNg",
+    "published_at": "2026-07-31T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng chiều 31/07/2026: Sầu Thái và Ri6 tại các vùng trọng điểm đồng loạt tăng giá, lực mua từ kho vựa rất mạnh.",
+    "prices": {
+      "ri6_a": 38000,
+      "ri6_b": 35000,
+      "monthong_a": 61000,
+      "monthong_b": 56000,
+      "musang_king": 65000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "9XejUu60mio",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ SÁU/ 31/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=9XejUu60mio",
+    "published_at": "2026-07-31T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng sáng 31/07/2026: Sầu Thái và Ri6 tại các kho khu vực Tây Nguyên, Miền Đông và Miền Tây tiếp đà tăng mạnh do nhu cầu xuất khẩu cao.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 57000,
+      "monthong_b": 52000,
+      "musang_king": 69000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

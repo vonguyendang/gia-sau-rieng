@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "0kOwi3eSSsA",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BẢY/ 01/08/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=0kOwi3eSSsA",
+    "published_at": "2026-08-01T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin giá sầu riêng sáng 01/08/2026 ghi nhận mức giá ổn định và tăng ở nhiều khu vực Miền Tây, Tây Nguyên và Miền Đông với các giống Ri6, Thái, Musang King và Black Thorn.",
+    "prices": {
+      "ri6_a": 38000,
+      "ri6_b": 35000,
+      "monthong_a": 78000,
+      "monthong_b": 72000,
+      "musang_king": 65000,
+      "black_thorn": 70000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

@@ -42,5 +42,25 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Thị trường sầu riêng tại Miền Tây ổn định, hàng đạt chuẩn chất lượng giao dịch tốt."
+  },
+  {
+    "video_id": "VpLBnZvt3Ew",
+    "title": "Giá Sầu Riêng Hôm Nay 06/12/2026: Thái +16.000Đ/KG Chỉ Trong 1 Tuần, Giá Vườn NHÍCH LÊN Đáng Chú Ý",
+    "channel_name": "Giá Nông Sản 47",
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "video_url": "https://www.youtube.com/watch?v=VpLBnZvt3Ew",
+    "published_at": "2026-12-06T04:20:20+07:00",
+    "region": "Miền Tây",
+    "summary": "Bản tin cập nhật giá sầu riêng tại Miền Tây và các khu vực khác ngày 06/12/2026. Sầu riêng Thái loại A dao động từ 130.000 đến 144.000 đ/kg, loại B 110.000 đ/kg; Ri6 loại A giá 74.000 đ/kg, loại B giá 59.000 đ/kg.",
+    "prices": {
+      "ri6_a": 64000,
+      "ri6_b": 59000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 133000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
