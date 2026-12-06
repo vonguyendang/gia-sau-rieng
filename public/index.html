@@ -80,6 +80,24 @@
 
   <!-- Chart.js CDN -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" integrity="sha384-vsrfeLOOY6KuIYKDlmVH5UiBmgIdB1oEf7p01YgWHuqmOHfZr374+odEv96n9tNC" crossorigin="anonymous"></script>
+
+  <!-- Hạn chế Inspect / DevTools cơ bản -->
+  <script>
+    (function () {
+      document.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+      document.addEventListener('keydown', function (e) {
+        var key = (e.key || '').toUpperCase();
+        var mod = e.ctrlKey || e.metaKey;
+        if (
+          e.key === 'F12' ||
+          (mod && e.shiftKey && (key === 'I' || key === 'J' || key === 'C')) ||
+          (mod && key === 'U')
+        ) {
+          e.preventDefault();
+        }
+      });
+    })();
+  </script>
 </head>
 <body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 font-sans min-h-screen flex flex-col antialiased selection:bg-amber-200 transition-colors duration-200">
 

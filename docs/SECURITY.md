@@ -24,3 +24,7 @@ Cloudflare Pages tự động áp dụng các header trong `public/_headers`:
   - **Build output directory:** `public`
 - Script chỉ làm rối `public/js/` và `public/app.js` (tắt `source-map`, bật `disable-console-output`, không dùng `self-defending` để tương thích CSP), giữ nguyên `public/sw.js` để tránh lỗi Service Worker.
 - Chạy local để kiểm tra: `node scripts/build-dist.js` sẽ xuất bản build ra `dist/` (đã thêm vào `.gitignore`).
+
+## 5. Hạn chế Inspect phổ thông (`public/index.html`)
+- Chặn `contextmenu` (chuột phải) và các phím tắt mở DevTools/xem nguồn (`F12`, `Ctrl/Cmd+Shift+I/J/C`, `Ctrl/Cmd+U`) trong `<head>`.
+
