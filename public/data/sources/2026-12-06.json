@@ -106,5 +106,49 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Thị trường sầu riêng tiếp tục đà tăng mạnh do sức mua cao và nguồn cung hạn chế ở hàng nghịch vụ."
+  },
+  {
+    "video_id": "7wFcnvq-_RM",
+    "title": "giá sầu riêng trưa nay ngày 6/12/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=7wFcnvq-_RM",
+    "published_at": "2026-12-06T11:01:58+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng trưa nay ngày 6/12/2026 tiếp tục duy trì ở mức cao và tăng nhẹ. Ri6 Miền Tây dao động 60-65k, Thái 110-115k, Musang King 115k, Black Thorn 130-135k, Chuồng Bò 50-55k, Sáu Hữu 60-65k.",
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 55000,
+      "sau_huu": 65000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Nguồn cung sầu riêng hiện tại cực kỳ khan hiếm trong khi nhu cầu gom hàng rất cao, dự báo giá tiếp tục giữ vững hoặc tăng thêm trong thời gian tới."
+  },
+  {
+    "video_id": "ufxyIUDAuaY",
+    "title": "giá sầu riêng hôm nay 6/12 #shorts",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/shorts/ufxyIUDAuaY",
+    "published_at": "2026-12-06T13:00:26+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng ngày 6/12 tại miền Tây: Sầu Thái loại A 130k/kg, loại B 110k/kg; Ri6 loại A 76k/kg, loại B 61k/kg; Chuồng bò và Sáu hữu đồng giá 64k/kg.",
+    "prices": {
+      "ri6_a": 66000,
+      "ri6_b": 61000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": 64000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Thị trường thu mua sầu riêng ổn định theo các mức giá phân loại tại vựa."
   }
 ]
