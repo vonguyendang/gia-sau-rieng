@@ -31,7 +31,7 @@ export async function onRequestGet(context) {
       headers: {
         'Content-Type': 'audio/mpeg',
         'Cache-Control': 'public, max-age=86400',
-        'Access-Control-Allow-Origin': '*',
+        'Access-Control-Allow-Origin': 'https://giasr.dangvo.io.vn',
       },
     });
   } catch (err) {
