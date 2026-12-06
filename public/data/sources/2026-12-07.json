@@ -1,0 +1,46 @@
+[
+  {
+    "video_id": "xnGd-0ucvnI",
+    "title": "giá sầu riêng hôm nay ngày 7/12/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=xnGd-0ucvnI",
+    "published_at": "2026-12-06T16:00:48+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng hôm nay tại Miền Tây tiếp đà tăng mạnh, Ri6 và Thái đều ở mức giá rất cao do nguồn cung khan hiếm và nhu cầu thu mua lớn từ các kho.",
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 55000,
+      "sau_huu": 65000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Kho đang gom hàng đi Trung Quốc số lượng lớn, nguồn cung khan hiếm nên dự báo giá sầu riêng tiếp tục tăng."
+  },
+  {
+    "video_id": "wYd6ThB23F0",
+    "title": "Giá sầu riêng hôm nay 7/12/2026 sầu riêng thái miền tây",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=wYd6ThB23F0",
+    "published_at": "2026-12-06T16:40:10+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật giá sầu riêng tại các kho vựa ở miền Tây ngày 7/12/2026, trong đó Ri6 loại B dao động 73.000 - 76.000đ/kg và sầu riêng Thái xô khoảng 135.000đ/kg.",
+    "prices": {
+      "ri6_a": 76000,
+      "ri6_b": 73000,
+      "monthong_a": 135000,
+      "monthong_b": 135000,
+      "musang_king": 128000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Gia xô sầu riêng ổn định, dao động nhẹ tùy kho và khu vực miền Tây."
+  }
+]
