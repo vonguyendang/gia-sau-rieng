@@ -174,21 +174,21 @@ function renderComparisonTable() {
           </span>
           <span class="font-mono font-extrabold text-slate-900 dark:text-white text-xs whitespace-nowrap">${item.todayDisplay}</span>
         </div>
-        <div class="grid grid-cols-2 gap-2 text-[11px]">
-          <div class="bg-white dark:bg-slate-800 rounded-lg p-2 border border-slate-200/70 dark:border-slate-700/70 flex flex-col gap-1">
-            <span class="text-[10px] text-slate-400 font-semibold uppercase">Hôm qua (T-1)</span>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px]">
+          <div class="bg-white dark:bg-slate-800 rounded-lg p-2 border border-slate-200/70 dark:border-slate-700/70 flex sm:flex-col items-center sm:items-start justify-between gap-1">
+            <span class="text-[10px] text-slate-400 font-semibold uppercase whitespace-nowrap">Hôm qua (T-1)</span>
             <div>${formatDiffCell(item.val, item.t1Val)}</div>
           </div>
-          <div class="bg-white dark:bg-slate-800 rounded-lg p-2 border border-slate-200/70 dark:border-slate-700/70 flex flex-col gap-1">
-            <span class="text-[10px] text-slate-400 font-semibold uppercase">Tuần trước (T-7)</span>
+          <div class="bg-white dark:bg-slate-800 rounded-lg p-2 border border-slate-200/70 dark:border-slate-700/70 flex sm:flex-col items-center sm:items-start justify-between gap-1">
+            <span class="text-[10px] text-slate-400 font-semibold uppercase whitespace-nowrap">Tuần trước (T-7)</span>
             <div>${formatDiffCell(item.val, item.t7Val)}</div>
           </div>
-          <div class="bg-white dark:bg-slate-800 rounded-lg p-2 border border-slate-200/70 dark:border-slate-700/70 flex flex-col gap-1">
-            <span class="text-[10px] text-slate-400 font-semibold uppercase">Tháng trước (T-30)</span>
+          <div class="bg-white dark:bg-slate-800 rounded-lg p-2 border border-slate-200/70 dark:border-slate-700/70 flex sm:flex-col items-center sm:items-start justify-between gap-1">
+            <span class="text-[10px] text-slate-400 font-semibold uppercase whitespace-nowrap">Tháng trước (T-30)</span>
             <div>${formatDiffCell(item.val, item.t30Val)}</div>
           </div>
-          <div class="bg-white dark:bg-slate-800 rounded-lg p-2 border border-slate-200/70 dark:border-slate-700/70 flex flex-col gap-1">
-            <span class="text-[10px] text-slate-400 font-semibold uppercase">Năm trước (YoY)</span>
+          <div class="bg-white dark:bg-slate-800 rounded-lg p-2 border border-slate-200/70 dark:border-slate-700/70 flex sm:flex-col items-center sm:items-start justify-between gap-1">
+            <span class="text-[10px] text-slate-400 font-semibold uppercase whitespace-nowrap">Năm trước (YoY)</span>
             <div>${formatDiffCell(item.val, item.tYoYVal)}</div>
           </div>
         </div>

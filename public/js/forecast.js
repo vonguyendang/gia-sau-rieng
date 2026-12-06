@@ -280,7 +280,7 @@ function renderForecastCard() {
 
         <div class="grid grid-cols-1 gap-2 text-xs">
           <!-- Cột hiện tại -->
-          <div class="bg-white dark:bg-slate-800 p-2.5 rounded-lg border border-slate-200/80 dark:border-slate-700 flex items-center justify-between gap-2">
+          <div class="bg-white dark:bg-slate-800 p-2.5 rounded-lg border border-slate-200/80 dark:border-slate-700 flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5">
             <div class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider whitespace-nowrap">Hiện tại</div>
             <div class="font-mono font-bold text-slate-700 dark:text-slate-200 text-xs sm:text-sm whitespace-nowrap">
               ${currentPriceText}
@@ -288,7 +288,7 @@ function renderForecastCard() {
           </div>
 
           <!-- Cột dự báo 3-5 ngày -->
-          <div class="bg-white dark:bg-slate-800 p-2.5 rounded-lg border border-emerald-200/80 dark:border-emerald-800/60 shadow-2xs flex items-center justify-between gap-2">
+          <div class="bg-white dark:bg-slate-800 p-2.5 rounded-lg border border-emerald-200/80 dark:border-emerald-800/60 shadow-2xs flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5">
             <div class="text-[10px] text-emerald-600 dark:text-emerald-400 font-bold uppercase tracking-wider flex items-center gap-1.5 whitespace-nowrap">
               <span>Dự báo 3 ngày</span>
               <span class="text-[10px] font-normal font-mono">${deltaText}</span>
