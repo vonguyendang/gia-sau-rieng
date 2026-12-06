@@ -20044,5 +20044,131 @@
     "processed_at": "2026-12-06T20:54:34.139812+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "eRhlS9-nUT4": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng hôm nay ngày 23/3/2026",
+    "processed_at": "2026-12-07T00:07:48.365384+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 80000,
+      "ri6_b": 75000,
+      "monthong_a": 145000,
+      "monthong_b": 140000,
+      "musang_king": 140000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "i0eZr1G3Tms": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng hôm nay ngày 22/3/2026",
+    "processed_at": "2026-12-07T00:08:12.652931+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 82000,
+      "ri6_b": 77000,
+      "monthong_a": 130000,
+      "monthong_b": 125000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "92IiyauvoUM": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng trưa nay ngày 21/3/2026",
+    "processed_at": "2026-12-07T00:08:37.782321+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 82000,
+      "ri6_b": 77000,
+      "monthong_a": 130000,
+      "monthong_b": 125000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "J4LAYe5l0C0": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "em gái tách sầu riêng bằng tay không sao lạ lắm 💥",
+    "processed_at": "2026-12-07T00:09:33.828609+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "xW34QaGa7vA": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "cô nàng tách sầu riêng bằng dao 💥 cực nhanh",
+    "processed_at": "2026-12-07T00:09:48.838118+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "9WTMwEStr_w": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "sầu riêng nhiễm cadimi thứ trưởng đã chỉ ra nguyên cốt lổi",
+    "processed_at": "2026-12-07T00:10:03.979270+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "k-yO52XMdlA": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI/ 27/07/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-07T00:13:47.831443+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 36000,
+      "ri6_b": 35000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 69000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "t7AUo5aJ28o": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ HAI/ 27/07/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-07T00:14:12.449923+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 55000,
+      "monthong_b": 50000,
+      "musang_king": 65000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "EcU0NXitrmM": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY CHỦ NHẬT/ 26/07/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-07T00:14:33.176818+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 55000,
+      "monthong_b": 50000,
+      "musang_king": 69000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }

@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "k-yO52XMdlA",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI/ 27/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=k-yO52XMdlA",
+    "published_at": "2026-07-27T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng chiều 27/07/2026 ghi nhận đà tăng mạnh từ 3-5 giá đối với Musang King và Ri6 tại miền Đông, Tây Nguyên và miền Tây.",
+    "prices": {
+      "ri6_a": 36000,
+      "ri6_b": 35000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 69000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "t7AUo5aJ28o",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ HAI/ 27/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=t7AUo5aJ28o",
+    "published_at": "2026-07-27T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin giá sầu riêng ngày 27/07/2026 ghi nhận thị trường sôi động, các kho gom hàng mạnh phục vụ xuất khẩu, giá sầu riêng Thái và Ri6 duy trì xu hướng tăng tốt ở khu vực Đắk Lắk và các vùng trọng điểm.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 55000,
+      "monthong_b": 50000,
+      "musang_king": 65000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

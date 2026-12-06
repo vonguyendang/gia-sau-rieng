@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "92IiyauvoUM",
+    "title": "giá sầu riêng trưa nay ngày 21/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=92IiyauvoUM",
+    "published_at": "2026-03-21T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng trưa ngày 21/3/2026 tại khu vực Miền Tây ghi nhận Ri6 tăng mạnh (loại A khoảng 92k, loại B khoảng 77k), sầu Thái (Monthong/Dona) ổn định ở mức cao (loại A 140k - 165k tùy vựa).",
+    "prices": {
+      "ri6_a": 82000,
+      "ri6_b": 77000,
+      "monthong_a": 130000,
+      "monthong_b": 125000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  }
+]
