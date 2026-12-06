@@ -163,4 +163,36 @@ function renderComparisonTable() {
       <td class="py-3 px-3.5 whitespace-nowrap">${formatDiffCell(item.val, item.tYoYVal)}</td>
     </tr>
   `).join('');
+
+  const mobileCards = document.getElementById('comparison-cards-mobile');
+  if (mobileCards) {
+    mobileCards.innerHTML = items.map(item => `
+      <div class="bg-slate-50/80 dark:bg-slate-800/50 rounded-xl p-3 border border-slate-200/80 dark:border-slate-700/80 space-y-2.5">
+        <div class="flex items-center justify-between gap-2 pb-2 border-b border-slate-200/70 dark:border-slate-700/70">
+          <span class="font-bold text-slate-800 dark:text-slate-100 text-xs inline-flex items-center gap-1.5">
+            <i class="fa-solid ${item.icon}"></i> ${item.name}
+          </span>
+          <span class="font-mono font-extrabold text-slate-900 dark:text-white text-xs whitespace-nowrap">${item.todayDisplay}</span>
+        </div>
+        <div class="grid grid-cols-2 gap-2 text-[11px]">
+          <div class="bg-white dark:bg-slate-800 rounded-lg p-2 border border-slate-200/70 dark:border-slate-700/70 flex flex-col gap-1">
+            <span class="text-[10px] text-slate-400 font-semibold uppercase">Hôm qua (T-1)</span>
+            <div>${formatDiffCell(item.val, item.t1Val)}</div>
+          </div>
+          <div class="bg-white dark:bg-slate-800 rounded-lg p-2 border border-slate-200/70 dark:border-slate-700/70 flex flex-col gap-1">
+            <span class="text-[10px] text-slate-400 font-semibold uppercase">Tuần trước (T-7)</span>
+            <div>${formatDiffCell(item.val, item.t7Val)}</div>
+          </div>
+          <div class="bg-white dark:bg-slate-800 rounded-lg p-2 border border-slate-200/70 dark:border-slate-700/70 flex flex-col gap-1">
+            <span class="text-[10px] text-slate-400 font-semibold uppercase">Tháng trước (T-30)</span>
+            <div>${formatDiffCell(item.val, item.t30Val)}</div>
+          </div>
+          <div class="bg-white dark:bg-slate-800 rounded-lg p-2 border border-slate-200/70 dark:border-slate-700/70 flex flex-col gap-1">
+            <span class="text-[10px] text-slate-400 font-semibold uppercase">Năm trước (YoY)</span>
+            <div>${formatDiffCell(item.val, item.tYoYVal)}</div>
+          </div>
+        </div>
+      </div>
+    `).join('');
+  }
 }
