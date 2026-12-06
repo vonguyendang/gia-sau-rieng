@@ -278,20 +278,20 @@ function renderForecastCard() {
           </span>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-2 text-xs">
+        <div class="grid grid-cols-1 gap-2 text-xs">
           <!-- Cột hiện tại -->
-          <div class="bg-white dark:bg-slate-800 p-2.5 rounded-lg border border-slate-200/80 dark:border-slate-700 flex lg:block items-center justify-between gap-2">
-            <div class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider lg:mb-0.5 whitespace-nowrap">Hiện tại</div>
+          <div class="bg-white dark:bg-slate-800 p-2.5 rounded-lg border border-slate-200/80 dark:border-slate-700 flex items-center justify-between gap-2">
+            <div class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider whitespace-nowrap">Hiện tại</div>
             <div class="font-mono font-bold text-slate-700 dark:text-slate-200 text-xs sm:text-sm whitespace-nowrap">
               ${currentPriceText}
             </div>
           </div>
 
           <!-- Cột dự báo 3-5 ngày -->
-          <div class="bg-white dark:bg-slate-800 p-2.5 rounded-lg border border-emerald-200/80 dark:border-emerald-800/60 shadow-2xs">
-            <div class="text-[10px] text-emerald-600 dark:text-emerald-400 font-bold uppercase tracking-wider mb-0.5 flex items-center justify-between gap-2">
-              <span class="whitespace-nowrap">Dự báo 3 ngày</span>
-              <span class="text-[10px] font-normal font-mono whitespace-nowrap">${deltaText}</span>
+          <div class="bg-white dark:bg-slate-800 p-2.5 rounded-lg border border-emerald-200/80 dark:border-emerald-800/60 shadow-2xs flex items-center justify-between gap-2">
+            <div class="text-[10px] text-emerald-600 dark:text-emerald-400 font-bold uppercase tracking-wider flex items-center gap-1.5 whitespace-nowrap">
+              <span>Dự báo 3 ngày</span>
+              <span class="text-[10px] font-normal font-mono">${deltaText}</span>
             </div>
             <div class="font-mono font-bold text-emerald-800 dark:text-emerald-300 text-xs sm:text-sm whitespace-nowrap">
               ${projPriceText}
