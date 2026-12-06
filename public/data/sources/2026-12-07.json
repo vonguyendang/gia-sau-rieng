@@ -42,5 +42,27 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Gia xô sầu riêng ổn định, dao động nhẹ tùy kho và khu vực miền Tây."
+  },
+  {
+    "video_id": "9qa8T3Hzr1g",
+    "title": "Giá sầu riêng hôm nay ngày 7/12/2026 , sầu riêng miền tây, thị trường sầu, Thắm Trần vlog",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=9qa8T3Hzr1g",
+    "published_at": "2026-12-06T19:02:26+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng ngày 7/12/2026 tại khu vực Miền Tây (Cái Lậy, Tiền Giang) ghi nhận Thái loại A 130-135k, loại B 110-115k; Ri6 loại A 75-77k, loại B 60-62k; Musang King loại A 130k, loại B 110k; Black Thorn loại A 160k, loại B 140k; Chuồng bò loại A 63-65k, loại B 48-50k.",
+    "prices": {
+      "ri6_a": 62000,
+      "ri6_b": 60000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 110000,
+      "black_thorn": 140000,
+      "chuong_bo": 48000,
+      "sau_huu": null
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sầu riêng Thái và Black Thorn đang có mức giá nổi bật, nguồn cung ổn định theo tỷ lệ xô tại vườn."
   }
 ]
