@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "vdO_BQoPG9M",
+    "title": "giá sầu riêng hôm nay ngày 24/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=vdO_BQoPG9M",
+    "published_at": "2026-03-24T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng miền Tây ngày 24/3/2026: Sầu riêng Thái giảm khá mạnh, các loại khác duy trì ổn định.",
+    "prices": {
+      "ri6_a": 77000,
+      "ri6_b": 71000,
+      "monthong_a": 98000,
+      "monthong_b": 93000,
+      "musang_king": 115000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  }
+]

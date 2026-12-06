@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "jDOBBc5PTe0",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA/ 28/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=jDOBBc5PTe0",
+    "published_at": "2026-07-28T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng chiều ngày 28/07/2026 tiếp tục xu hướng tăng giá trên diện rộng ở các vùng trọng điểm nhờ nhu cầu gom hàng xuất khẩu cao.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 22000,
+      "monthong_a": 62000,
+      "monthong_b": 55000,
+      "musang_king": 56000,
+      "black_thorn": 70000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "ZeQBBZfdMD0",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA/ 28/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=ZeQBBZfdMD0",
+    "published_at": "2026-07-28T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng hôm nay 28/07/2026 ghi nhận mức tăng đồng loạt tại nhiều kho và vườn trên cả nước, đặc biệt dòng sầu Thái và Musang King.",
+    "prices": {
+      "ri6_a": 37000,
+      "ri6_b": 35000,
+      "monthong_a": 78000,
+      "monthong_b": 70000,
+      "musang_king": 69000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

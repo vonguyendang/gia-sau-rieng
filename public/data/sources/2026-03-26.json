@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "4nXu_6xFUss",
+    "title": "giá sầu riêng hôm nay ngày 26/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=4nXu_6xFUss",
+    "published_at": "2026-03-26T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng ngày 26/3/2026 tại Miền Tây biến động mạnh. Sầu riêng xuất khẩu (Ri6, Thái) giảm sốc do nghẽn biên giới, trong khi hàng tiêu thụ nội địa như Chuồng Bò và Musang King giữ mức ổn định.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 79000,
+      "monthong_b": 74000,
+      "musang_king": 140000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  }
+]

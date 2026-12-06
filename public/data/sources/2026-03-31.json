@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "gpMf8jAVHiI",
+    "title": "giá sầu riêng hôm nay ngày 31/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=gpMf8jAVHiI",
+    "published_at": "2026-03-31T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại Miền Tây ngày 31/3/2026: Ri6 loại A từ 70-72k, loại B từ 55-57k; Thái (Monthong) loại A từ 93-95k, loại B từ 73-75k; Musang King loại A từ 138-140k.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 140000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

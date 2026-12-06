@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "o37_2ecrFng",
+    "title": "giá sầu riêng trưa nay ngày 28/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=o37_2ecrFng",
+    "published_at": "2026-03-28T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại Miền Tây trưa 28/3/2026: Sầu riêng Ri6 và Thái giảm mạnh do vướng đầu ra xuất khẩu và hàng tồn đọng nhiều.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 70000,
+      "monthong_b": 68000,
+      "musang_king": 120000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]
