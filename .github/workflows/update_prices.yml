@@ -93,7 +93,7 @@ jobs:
 
       - name: Cài đặt requests
         if: always()
-        run: pip install --quiet requests
+        run: python3 -m pip install --quiet requests
 
       - name: Gửi báo cáo tổng kết & thông báo Telegram
         if: always() && steps.check_block.outputs.needs_local != 'true'
@@ -120,17 +120,13 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Cài đặt Python 3.11
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-          cache: pip
-          cache-dependency-path: '**/requirements.txt'
+      - name: Kiểm tra Python trên máy
+        run: python3 --version
 
       - name: Cài đặt các thư viện phụ trợ
         run: |
-          python -m pip install --upgrade pip
-          pip install -r scripts/requirements.txt
+          python3 -m pip install --upgrade pip
+          python3 -m pip install -r scripts/requirements.txt
 
       - name: Chạy script lấy và cập nhật giá
         env:
@@ -184,7 +180,7 @@ jobs:
 
       - name: Cài đặt requests
         if: always()
-        run: pip install --quiet requests
+        run: python3 -m pip install --quiet requests
 
       - name: Gửi báo cáo tổng kết & thông báo Telegram
         if: always()
