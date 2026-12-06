@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "YgNYBDcsOKE",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY / 25/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=YgNYBDcsOKE",
+    "published_at": "2026-07-25T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật bảng giá sầu riêng cắt xô tại vườn chiều ngày 25/07/2026. Thị trường sầu riêng tại các vùng trọng điểm như Tây Nguyên và Miền Đông ghi nhận mức tăng đồng loạt do nhu cầu xuất khẩu cao.",
+    "prices": {
+      "ri6_a": 37000,
+      "ri6_b": 35000,
+      "monthong_a": 75000,
+      "monthong_b": 72000,
+      "musang_king": 69000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "qzkf2G5v-js",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BẢY / 25/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=qzkf2G5v-js",
+    "published_at": "2026-07-25T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng hôm nay 25/07/2026 ghi nhận mức tăng mạnh tại nhiều khu vực như Tây Nguyên, Miền Tây và Miền Đông, với Thái Đắk Lắk loại đẹp lên tới 72k-75k và Ri6 xô từ 35k-40k.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 55000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

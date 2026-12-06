@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "GWkkIZOwmHA",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY CHỦ NHẬT/ 26/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=GWkkIZOwmHA",
+    "published_at": "2026-07-26T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng hôm nay ghi nhận sầu Thái và Ri6 tăng mạnh ở nhiều khu vực như Đắk Lắk, Bình Phước, Gia Lai nhờ sức mua lớn từ các kho phục vụ xuất khẩu.",
+    "prices": {
+      "ri6_a": 37000,
+      "ri6_b": 35000,
+      "monthong_a": 75000,
+      "monthong_b": 72000,
+      "musang_king": 69000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

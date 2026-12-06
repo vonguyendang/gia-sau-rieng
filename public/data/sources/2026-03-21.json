@@ -18,5 +18,25 @@
       "chuong_bo": 50000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "CfPz8fBFrSw",
+    "title": "giá sầu riêng hôm nay ngày 21/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=CfPz8fBFrSw",
+    "published_at": "2026-03-21T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng hôm nay tại Miền Tây: Ri6 xô từ 70.000 - 80.000 đ/kg, Thái (Monthong) xô từ 120.000 - 125.000 đ/kg, các kho gom hàng mạnh và giá có xu hướng tăng.",
+    "prices": {
+      "ri6_a": 80000,
+      "ri6_b": 70000,
+      "monthong_a": 125000,
+      "monthong_b": 120000,
+      "musang_king": 120000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
   }
 ]

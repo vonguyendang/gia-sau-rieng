@@ -18,5 +18,25 @@
       "chuong_bo": 50000,
       "sau_huu": 55000
     }
+  },
+  {
+    "video_id": "nYkLk7kTrlw",
+    "title": "giá sầu riêng trưa nay ngày 18/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=nYkLk7kTrlw",
+    "published_at": "2026-03-18T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 18/3/2026 tại Miền Tây. Ri6 xô loại B giá từ 68-69k, loại A 82-84k; Sầu Thái xô loại B từ 115-120k, loại A từ 135-140k. Thị trường tăng nhẹ.",
+    "prices": {
+      "ri6_a": 74000,
+      "ri6_b": 69000,
+      "monthong_a": 120000,
+      "monthong_b": 115000,
+      "musang_king": 130000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
   }
 ]
