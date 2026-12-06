@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T08:13:37.890918+07:00",
+  "last_updated": "2026-12-06T10:02:20.978554+07:00",
   "latest_day": "2026-12-06",
   "available_days": [
     "2026-12-06",
@@ -256,7 +256,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 3,
+      "source_count": 5,
       "sources": [
         {
           "video_id": "mlJ6Q59iUm8",
@@ -321,6 +321,50 @@
             "chuong_bo": null,
             "sau_huu": null
           }
+        },
+        {
+          "video_id": "JRYSuoicflY",
+          "title": "giá sầu riêng tại vườn.. cần biết",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/shorts/JRYSuoicflY",
+          "published_at": "2026-12-06T09:00:32+07:00",
+          "region": "Miền Tây",
+          "summary": "Video cập nhật giá sầu riêng Thái tại vườn dao động từ 95.000 đến 108.000 đồng/kg.",
+          "prices": {
+            "ri6_a": null,
+            "ri6_b": null,
+            "monthong_a": 100000,
+            "monthong_b": 95000,
+            "musang_king": null,
+            "black_thorn": null,
+            "chuong_bo": null,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng Thái (Monthong) đang dao động từ 95.000 đến 108.000 đ/kg tại vườn."
+        },
+        {
+          "video_id": "wNeJRPdiyiA",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY CHỦ NHẬT NGÀY /06/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=wNeJRPdiyiA",
+          "published_at": "2026-12-06T08:44:15+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng hôm nay tiếp tục tăng trên diện rộng ở các tỉnh miền Tây, miền Đông và Tây Nguyên. Ri6 dao động từ 61.000 - 77.000 đ/kg, Thái (Monthong) từ 115.000 - 138.000 đ/kg.",
+          "prices": {
+            "ri6_a": 66000,
+            "ri6_b": 61000,
+            "monthong_a": 120000,
+            "monthong_b": 115000,
+            "musang_king": 133000,
+            "black_thorn": 160000,
+            "chuong_bo": 50000,
+            "sau_huu": 55000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Thị trường sầu riêng tiếp tục đà tăng mạnh do sức mua cao và nguồn cung hạn chế ở hàng nghịch vụ."
         }
       ]
     },
