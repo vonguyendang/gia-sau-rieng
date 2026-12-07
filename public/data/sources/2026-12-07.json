@@ -172,5 +172,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Sầu riêng đang có xu hướng tăng mạnh, đặc biệt là sầu riêng Thái và các giống đặc sản do nguồn cung khan hiếm."
+  },
+  {
+    "video_id": "Gtn1-Dty_1Q",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI NGÀY /07/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=Gtn1-Dty_1Q",
+    "published_at": "2026-12-07T16:04:20+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều ngày 07/12/2026 tiếp tục tăng mạnh và thiết lập kỷ lục mới. Ri6 dao động 60.000 - 65.000 đ/kg, Thái (Monthong) đạt 85.000 - 90.000 đ/kg tại vườn.",
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 90000,
+      "monthong_b": 85000,
+      "musang_king": 135000,
+      "black_thorn": 160000,
+      "chuong_bo": 60000,
+      "sau_huu": 55000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sức mua tăng mạnh phục vụ đơn hàng cuối năm, nguồn cung khan hiếm giúp giá sầu riêng thiết lập đỉnh cao mới."
   }
 ]
