@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "tX_0zii1Mb8",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI / 20/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=tX_0zii1Mb8",
+    "published_at": "2026-07-20T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật bảng giá sầu riêng chiều ngày 20/07/2026 tại Miền Tây, Miền Đông và Tây Nguyên. Ri6 và Thái ghi nhận đà tăng giá nhẹ nhờ sức mua phục hồi.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 45000,
+      "monthong_b": 40000,
+      "musang_king": 69000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "SDHGkJZn1g4",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ HAI / 20/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=SDHGkJZn1g4",
+    "published_at": "2026-07-20T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 20/07/2026 tại các kho Thành Đạt, Trường và Nam cho các khu vực Miền Tây, Đông Nam Bộ và Tây Nguyên với xu hướng tăng mạnh ở hàng Thái và các giống đặc sản.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 57000,
+      "monthong_b": 52000,
+      "musang_king": 60000,
+      "black_thorn": 70000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

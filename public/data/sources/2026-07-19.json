@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "Q0s7oJ-mggc",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY CHỦ NHẬT / 19/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=Q0s7oJ-mggc",
+    "published_at": "2026-07-19T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều 19/07/2026 tại các kho và vườn ở Miền Tây, Miền Đông và Tây Nguyên; sầu riêng Thái và các dòng khác giữ vững mức giá cao.",
+    "prices": {
+      "ri6_a": 52000,
+      "ri6_b": 48000,
+      "monthong_a": 65000,
+      "monthong_b": 62000,
+      "musang_king": 55000,
+      "black_thorn": 70000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "dpxKmnToFUY",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY CHỦ NHẬT / 19/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=dpxKmnToFUY",
+    "published_at": "2026-07-19T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng sáng ngày 19/07/2026 ghi nhận mức tăng mạnh tại các vùng do hoạt động xuất khẩu và thông quan diễn ra thuận lợi. Sầu riêng Thái loại A dao động từ 66.000 đến 72.000 đ/kg, Ri6 xô từ 22.000 đến 38.000 đ/kg tùy khu vực.",
+    "prices": {
+      "ri6_a": 27000,
+      "ri6_b": 22000,
+      "monthong_a": 51000,
+      "monthong_b": 46000,
+      "musang_king": 69000,
+      "black_thorn": 70000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

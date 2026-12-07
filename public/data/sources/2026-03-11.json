@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "2uOgZ1cTJwI",
+    "title": "giá sầu riêng trưa nay ngày 11/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=2uOgZ1cTJwI",
+    "published_at": "2026-03-11T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 11/3/2026 tại khu vực Miền Tây ghi nhận mức tăng từ 3 đến 5 ngàn đồng/kg tùy loại so với ngày hôm qua. Ri6 xô vườn dao động từ 85.000 - 90.000 đ/kg, Thái xô vườn từ 120.000 - 130.000 đ/kg.",
+    "prices": {
+      "ri6_a": 90000,
+      "ri6_b": 85000,
+      "monthong_a": 130000,
+      "monthong_b": 120000,
+      "musang_king": 110000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  }
+]

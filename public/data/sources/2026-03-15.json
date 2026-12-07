@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "TwqdsFfQYdk",
+    "title": "giá sầu riêng trưa nay ngày 15/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=TwqdsFfQYdk",
+    "published_at": "2026-03-15T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 15/3/2026 tại Miền Tây: Ri6 xô từ 70.000 - 75.000 đ/kg, Thái xô từ 115.000 - 120.000 đ/kg.",
+    "prices": {
+      "ri6_a": 75000,
+      "ri6_b": 70000,
+      "monthong_a": 120000,
+      "monthong_b": 115000,
+      "musang_king": 115000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "T1QCJBCa_rQ",
+    "title": "giá sầu riêng hôm nay ngày 15/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=T1QCJBCa_rQ",
+    "published_at": "2026-03-15T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại Miền Tây ngày 15/3/2026: Ri6 hàng dễ loại B dao động 69k, loại A 84k; Thái (Monthong) loại B khoảng 118k, loại A khoảng 138k; Chuồng bò loại B 67k.",
+    "prices": {
+      "ri6_a": 74000,
+      "ri6_b": 69000,
+      "monthong_a": 123000,
+      "monthong_b": 118000,
+      "musang_king": 113000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  }
+]

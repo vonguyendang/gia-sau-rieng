@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "qfW6QXHwcy4",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA / 21/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=qfW6QXHwcy4",
+    "published_at": "2026-07-21T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Bản tin chiều ngày 21/07/2026 ghi nhận giá sầu riêng tại các kho và vườn tiếp tục tăng mạnh do việc thông quan nông sản thuận lợi, đặc biệt là dòng sầu Thái và hàng tuyển xuất khẩu.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 75000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "XLw8reTWxkU",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA / 21/07/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=XLw8reTWxkU",
+    "published_at": "2026-07-21T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng miền Tây sáng ngày 21/07/2026 tiếp tục xu hướng tăng khi nguồn hàng cuối vụ khan hiếm và nhu cầu xuất khẩu duy trì ở mức cao. Ri6 dao động 22.000 - 24.000 đ/kg, sầu Thái xô vườn 48.000 - 52.000 đ/kg.",
+    "prices": {
+      "ri6_a": 24000,
+      "ri6_b": 22000,
+      "monthong_a": 52000,
+      "monthong_b": 48000,
+      "musang_king": null,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

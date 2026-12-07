@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "bXpZozPyBi8",
+    "title": "giá sầu riêng hôm nay ngày 14/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=bXpZozPyBi8",
+    "published_at": "2026-03-14T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng ngày 14/3/2026 tại Miền Tây: Ri6 xô vườn dao động 65.000 - 70.000 đ/kg, Thái xô vườn 115.000 - 120.000 đ/kg, Musang King ổn định ở mức 110.000 - 115.000 đ/kg.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 120000,
+      "monthong_b": 115000,
+      "musang_king": 110000,
+      "black_thorn": null,
+      "chuong_bo": 55000,
+      "sau_huu": null
+    }
+  }
+]

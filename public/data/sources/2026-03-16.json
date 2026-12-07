@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "IFw_yxwYy-U",
+    "title": "giá sầu riêng hôm nay ngày 16/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=IFw_yxwYy-U",
+    "published_at": "2026-03-16T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng ngày 16/3/2026 tại Miền Tây: Ri6 xô vườn loại B dao động 68.000 - 70.000 đ/kg, hàng đẹp 70.000 - 75.000 đ/kg; Thái (Monthong) loại B dao động 118.000 - 120.000 đ/kg, loại A từ 137.000 - 140.000 đ/kg.",
+    "prices": {
+      "ri6_a": 75000,
+      "ri6_b": 68000,
+      "monthong_a": 123000,
+      "monthong_b": 118000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  }
+]
