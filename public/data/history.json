@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T10:02:23.082449+07:00",
+  "last_updated": "2026-12-07T15:02:05.775081+07:00",
   "days": {
     "2026-03-17": {
       "daily_average": {
@@ -22491,6 +22491,28 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Kho vựa đẩy mạnh gom hàng xuất khẩu trong bối cảnh nguồn cung khan hiếm, dự báo giá tiếp tục giữ vững ở mức cao."
+        },
+        {
+          "video_id": "C7DbE1f3sKE",
+          "title": "giá sầu riêng trưa nay ngày 7/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=C7DbE1f3sKE",
+          "published_at": "2026-12-07T10:05:31+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng trưa ngày 7/12/2026 tại Miền Tây, Tây Nguyên và Miền Đông. Giá sầu riêng Ri6 và Thái tiếp tục tăng mạnh ở mức cao kỷ lục.",
+          "prices": {
+            "ri6_a": 65000,
+            "ri6_b": 60000,
+            "monthong_a": 120000,
+            "monthong_b": 110000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 55000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Sầu riêng đang có xu hướng tăng mạnh, đặc biệt là sầu riêng Thái và các giống đặc sản do nguồn cung khan hiếm."
         }
       ],
       "by_region": {
