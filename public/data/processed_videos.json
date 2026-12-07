@@ -21388,5 +21388,87 @@
     "processed_at": "2026-12-07T23:07:28.732620+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "G7lzFgTb6hQ": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng hôm nay ngày 9/3/2026",
+    "processed_at": "2026-12-08T04:52:53.729826+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "4xUi_9wGEw4": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng trưa nay ngày 7/3/2026",
+    "processed_at": "2026-12-08T04:53:08.796418+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "kXiRQ3HxZtQ": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng hôm nay ngày 7/3/2026",
+    "processed_at": "2026-12-08T04:53:18.723283+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "Svo12HVnt3k": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay  cập nhật giá sầu riêng mới nhất, thị trường sầu riêng",
+    "processed_at": "2026-12-08T04:54:24.785908+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 48000,
+      "ri6_b": 44000,
+      "monthong_a": 107000,
+      "monthong_b": 102000,
+      "musang_king": 92000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "OtEZ0xVAnjA": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "em gái có kỹ năng bắt sầu riêng sao lạ lắm 💥 p1",
+    "processed_at": "2026-12-08T04:54:34.492925+07:00",
+    "has_transcript": true,
+    "is_price_video": false
+  },
+  "BUG9CXGPBnQ": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng đang bắt đầu ổn, nhiều thông tin tốt",
+    "processed_at": "2026-12-08T04:54:55.985893+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 30000,
+      "monthong_a": 90000,
+      "monthong_b": 85000,
+      "musang_king": 90000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "HqfOPomH9WA": {
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "title": "Giá Sầu Riêng Hôm Nay 08/12/2026: Ri6 Loại A VƯỢT MỐC 75.000Đ/KG, Dù Điều Chỉnh Nhẹ Trong Ngày",
+    "processed_at": "2026-12-08T04:55:46.969147+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 75000,
+      "ri6_b": null,
+      "monthong_a": null,
+      "monthong_b": null,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }

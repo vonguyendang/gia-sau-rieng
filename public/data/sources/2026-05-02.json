@@ -58,5 +58,25 @@
       "chuong_bo": 60000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "BUG9CXGPBnQ",
+    "title": "giá sầu riêng đang bắt đầu ổn, nhiều thông tin tốt",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=BUG9CXGPBnQ",
+    "published_at": "2026-05-02T16:40:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật giá thu mua sầu riêng tại các kho vựa ở Miền Tây, Tây Ninh và Bình Phước với xu hướng thị trường bắt đầu có tín hiệu ổn định và tốt dần.",
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 30000,
+      "monthong_a": 90000,
+      "monthong_b": 85000,
+      "musang_king": 90000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

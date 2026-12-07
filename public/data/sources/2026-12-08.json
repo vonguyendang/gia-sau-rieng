@@ -64,5 +64,25 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Giá sầu riêng ổn định và ở mức khá tốt tại khu vực Cái Lậy, Tiền Giang."
+  },
+  {
+    "video_id": "HqfOPomH9WA",
+    "title": "Giá Sầu Riêng Hôm Nay 08/12/2026: Ri6 Loại A VƯỢT MỐC 75.000Đ/KG, Dù Điều Chỉnh Nhẹ Trong Ngày",
+    "channel_name": "Giá Nông Sản 47",
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "video_url": "https://www.youtube.com/watch?v=HqfOPomH9WA",
+    "published_at": "2026-12-08T04:22:41+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Bản tin giá sầu riêng ngày 08/12/2026 tại Tây Nguyên ghi nhận Ri6 loại A vượt mốc 75.000 đồng/kg dù có điều chỉnh nhẹ trong ngày.",
+    "prices": {
+      "ri6_a": 75000,
+      "ri6_b": null,
+      "monthong_a": null,
+      "monthong_b": null,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
