@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T19:05:45.272551+07:00",
+  "last_updated": "2026-12-07T23:07:52.094273+07:00",
   "days": {
     "2026-03-10": {
       "daily_average": {
@@ -23260,6 +23260,28 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Giá sầu riêng Ri6 và Thái đang có xu hướng tăng mạnh tại khu vực Miền Tây, nguồn tiêu thụ ổn định."
+        },
+        {
+          "video_id": "l6THvQ0YQWA",
+          "title": "Giá sầu riêng hôm nay ngày 8/12/2026 , thị trường sầu riêng, sầu riêng miền tây, Thắm Trần vlog",
+          "channel_name": "Thắm Trần Vlog",
+          "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+          "video_url": "https://www.youtube.com/watch?v=l6THvQ0YQWA",
+          "published_at": "2026-12-07T19:14:37+07:00",
+          "region": "Miền Tây",
+          "summary": "Video cập nhật giá sầu riêng ngày 8/12/2026 tại Cái Lậy, Tiền Giang cho các loại Ri6, Thái, Musang King, Black Thorn và Chuồng Bò.",
+          "prices": {
+            "ri6_a": 65000,
+            "ri6_b": 62000,
+            "monthong_a": 120000,
+            "monthong_b": 110000,
+            "musang_king": 113000,
+            "black_thorn": 133000,
+            "chuong_bo": 47000,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng ổn định và ở mức khá tốt tại khu vực Cái Lậy, Tiền Giang."
         }
       ],
       "by_region": {
