@@ -64,5 +64,25 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Sầu riêng Thái và Black Thorn đang có mức giá nổi bật, nguồn cung ổn định theo tỷ lệ xô tại vườn."
+  },
+  {
+    "video_id": "dPT8H7oVvGk",
+    "title": "Giá Sầu Riêng Hôm Nay 07/12/2026: Nhà Vườn Mừng, Ri6 BỨT PHÁ +14.000Đ/KG Từ Đáy Tháng 11",
+    "channel_name": "Giá Nông Sản 47",
+    "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
+    "video_url": "https://www.youtube.com/watch?v=dPT8H7oVvGk",
+    "published_at": "2026-12-07T04:20:15+07:00",
+    "region": "Miền Tây",
+    "summary": "Bản tin ngày 07/12/2026 ghi nhận giá sầu riêng tại Miền Tây tăng mạnh, nổi bật là Ri6 và Thái loại B, trong khi Thái loại A giảm nhẹ.",
+    "prices": {
+      "ri6_a": 62000,
+      "ri6_b": 57000,
+      "monthong_a": 113000,
+      "monthong_b": 108000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
