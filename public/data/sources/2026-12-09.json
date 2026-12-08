@@ -42,5 +42,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Giá sầu riêng các loại tại các kho có xu hướng tăng nhẹ, Ri6 dao động quanh mức 65k và Thái khoảng 110k tại vườn."
+  },
+  {
+    "video_id": "Odj97xTX4vQ",
+    "title": "Giá sầu riêng hôm nay ngày 9/12/2026, thị trường sầu riêng, sầu riêng miền tây, Thắm Trần vlog",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=Odj97xTX4vQ",
+    "published_at": "2026-12-08T19:57:29+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại Cai Lậy và Cái Bè, Tiền Giang ngày 9/12/2026. Sầu riêng Thái loại A dao động từ 130k-135k, loại B từ 110k-115k; Ri6 loại A từ 74k-80k, loại B từ 59k-65k.",
+    "prices": {
+      "ri6_a": 64000,
+      "ri6_b": 59000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 113000,
+      "black_thorn": null,
+      "chuong_bo": 47000,
+      "sau_huu": null
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Thị trường sầu riêng tại Miền Tây tiếp tục duy trì mức giá khá cao, hàng đẹp được thu mua ổn định."
   }
 ]
