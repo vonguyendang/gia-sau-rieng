@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T10:03:06.410649+07:00",
+  "last_updated": "2026-12-08T15:02:34.284848+07:00",
   "latest_day": "2026-12-08",
   "available_days": [
     "2026-12-08",
@@ -285,7 +285,7 @@
           "sau_huu": 60000
         }
       },
-      "source_count": 7,
+      "source_count": 8,
       "sources": [
         {
           "video_id": "6KyIAkZi4PU",
@@ -438,6 +438,28 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Sức tiêu thụ mạnh từ thị trường Trung Quốc và nguồn cung khan hiếm giúp giá sầu riêng tiếp tục giữ vững mức cao."
+        },
+        {
+          "video_id": "AzRikqHXXA8",
+          "title": "giá sầu riêng trưa nay ngày 8/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=AzRikqHXXA8",
+          "published_at": "2026-12-08T10:12:53+07:00",
+          "region": "Chung",
+          "summary": "Giá sầu riêng trưa ngày 08/12/2026 tiếp tục tăng mạnh ở cả miền Tây, miền Đông và Tây Nguyên. Ri6 miền Tây dao động 65.000 - 68.000 đ/kg, Thái dao động 115.000 - 120.000 đ/kg.",
+          "prices": {
+            "ri6_a": 68000,
+            "ri6_b": 65000,
+            "monthong_a": 120000,
+            "monthong_b": 115000,
+            "musang_king": 115000,
+            "black_thorn": 140000,
+            "chuong_bo": 55000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Nguồn cung sầu riêng hiện đang khan hiếm trên toàn thế giới, dự báo giá sầu riêng sẽ tiếp tục tăng mạnh trong thời gian tới."
         }
       ]
     },
