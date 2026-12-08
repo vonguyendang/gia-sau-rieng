@@ -22290,5 +22290,47 @@
       "chuong_bo": 50000,
       "sau_huu": null
     }
+  },
+  "cxhghb9jT4c": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "lái sầu riêng mua giá tại vườn💥",
+    "processed_at": "2026-12-09T03:26:26.143635+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 33000,
+      "ri6_b": 28000,
+      "monthong_a": null,
+      "monthong_b": null,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "uUVDtXq47BY": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "em gái tách sầu riêng nhưng sao lạ lắm 💥 p1",
+    "processed_at": "2026-12-09T03:26:50.337253+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "GAhAb_bf4V4": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "căng đét musangking đang giảm, thị trường sầu riêng biến động",
+    "processed_at": "2026-12-09T03:27:11.439100+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 50000,
+      "ri6_b": 45000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 88000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }
