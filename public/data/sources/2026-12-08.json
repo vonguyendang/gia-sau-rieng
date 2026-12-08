@@ -172,5 +172,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Nguồn cung sầu riêng hiện đang khan hiếm trên toàn thế giới, dự báo giá sầu riêng sẽ tiếp tục tăng mạnh trong thời gian tới."
+  },
+  {
+    "video_id": "d3zRztVl0YY",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA NGÀY /08/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=d3zRztVl0YY",
+    "published_at": "2026-12-08T16:22:19+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 08/12/2026: Giá sầu riêng các loại tại Miền Tây tiếp tục xu hướng tăng mạnh, đặc biệt là dòng Thái và Black Thorn do nhu cầu xuất khẩu cao và nguồn cung khan hiếm.",
+    "prices": {
+      "ri6_a": 67000,
+      "ri6_b": 60000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 120000,
+      "chuong_bo": 47000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sức tiêu thụ lớn từ thị trường Trung Quốc và nguồn cung toàn cầu khan hiếm giúp giá sầu riêng tiếp tục tăng mạnh và duy trì mức cao."
   }
 ]
