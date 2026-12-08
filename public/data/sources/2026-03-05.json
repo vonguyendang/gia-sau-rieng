@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "IGhBe-KzlvA",
+    "title": "giá sầu riêng trưa nay ngày 5/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=IGhBe-KzlvA",
+    "published_at": "2026-03-05T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 5/3/2026 tại khu vực Miền Tây với Ri6 dao động từ 85.000 - 92.000 đ/kg và sầu riêng Thái từ 130.000 - 135.000 đ/kg tùy vườn.",
+    "prices": {
+      "ri6_a": 90000,
+      "ri6_b": 85000,
+      "monthong_a": 130000,
+      "monthong_b": 130000,
+      "musang_king": 110000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  }
+]

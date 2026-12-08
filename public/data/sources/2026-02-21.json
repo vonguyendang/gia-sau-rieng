@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "L2o5a8HLWt4",
+    "title": "giá sầu riêng trưa nay ngày 21/2/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=L2o5a8HLWt4",
+    "published_at": "2026-02-21T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 21/2/2026 tại Miền Tây: Ri6 xô vườn dao động từ 62.000 đến 67.000 đ/kg, Thái xô vườn từ 105.000 đến 110.000 đ/kg, Chuồng bò 55.000 - 60.000 đ/kg, Musang King ổn định quanh mức 100.000 đ/kg. Thị trường đang tăng giá do các kho hoạt động mạnh trở lại.",
+    "prices": {
+      "ri6_a": 67000,
+      "ri6_b": 62000,
+      "monthong_a": 110000,
+      "monthong_b": 105000,
+      "musang_king": 100000,
+      "black_thorn": null,
+      "chuong_bo": 55000,
+      "sau_huu": null
+    }
+  }
+]

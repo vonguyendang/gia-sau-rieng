@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "_10dWQ20SBM",
+    "title": "giá sầu riêng trưa nay ngày 27/2/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=_10dWQ20SBM",
+    "published_at": "2026-02-27T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại vườn ngày 27/2/2026: Ri6 xô từ 85.000 - 90.000 đ/kg, Thái (Monthong) xô từ 120.000 - 130.000 đ/kg, Musang King 100.000 - 105.000 đ/kg, Chuồng Bò 60.000 - 65.000 đ/kg. Thị trường đang có xu hướng tăng mạnh.",
+    "prices": {
+      "ri6_a": 90000,
+      "ri6_b": 85000,
+      "monthong_a": 130000,
+      "monthong_b": 120000,
+      "musang_king": 105000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  }
+]

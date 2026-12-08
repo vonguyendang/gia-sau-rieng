@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "3p1r7ro0Mos",
+    "title": "giá sầu riêng trưa nay ngày 24/2/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=3p1r7ro0Mos",
+    "published_at": "2026-02-24T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng ngày 24/2/2026 tại Miền Tây tăng rất mạnh và sốc. Ri6 loại B dao động từ 70.000 - 85.000 đ/kg, Thái loại B khoảng 145.000 đ/kg.",
+    "prices": {
+      "ri6_a": 75000,
+      "ri6_b": 70000,
+      "monthong_a": 145000,
+      "monthong_b": 145000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  }
+]

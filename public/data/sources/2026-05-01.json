@@ -78,5 +78,45 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "4I3HmifwdeQ",
+    "title": "Giá sầu riêng xô lùa và tại kho 1/5",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=4I3HmifwdeQ",
+    "published_at": "2026-05-01T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng Thái tại kho 110.000 đ/kg, xô lùa tại vườn khoảng 80.000 đ/kg, Ri6 giữ giá ổn định ở mức 50.000 đ/kg tại khu vực Miền Đông.",
+    "prices": {
+      "ri6_a": 50000,
+      "ri6_b": 50000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "5aUz0bwz1CQ",
+    "title": "Tình hình giá sầu riêng đợt lễ 1/5",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=5aUz0bwz1CQ",
+    "published_at": "2026-05-01T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật giá sầu riêng cắt xô tại vườn dịp lễ 1/5 ở nhiều kho và khu vực khác nhau. Sầu riêng Ri6 và Thái (Monthong) ổn định, trong đó Ri6 xô từ 41.000 - 48.000 đ/kg và Thái từ 80.000 - 120.000 đ/kg.",
+    "prices": {
+      "ri6_a": 48000,
+      "ri6_b": 41000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 90000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
