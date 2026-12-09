@@ -174,5 +174,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Nguồn cung sầu riêng khan hiếm trong khi sức mua cao, dự báo giá tiếp tục duy trì ổn định hoặc tăng thêm."
+  },
+  {
+    "video_id": "9Br8VhQFQ2o",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ TƯ NGÀY /09/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=9Br8VhQFQ2o",
+    "published_at": "2026-12-09T16:22:19+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều ngày 09/12/2026 tại Miền Tây tiếp tục duy trì ở mức cao và ổn định, trong đó Ri6 xô vườn đạt 65.000 - 68.000 đồng/kg, Thái xô đạt 115.000 - 120.000 đồng/kg.",
+    "prices": {
+      "ri6_a": 68000,
+      "ri6_b": 65000,
+      "monthong_a": 120000,
+      "monthong_b": 115000,
+      "musang_king": 135000,
+      "black_thorn": 160000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Kho gom hàng cuối năm mạnh, nguồn cung khan hiếm giúp giá sầu riêng neo ở mức đỉnh."
   }
 ]
