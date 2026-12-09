@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T19:03:14.735983+07:00",
+  "last_updated": "2026-12-10T01:26:59.389846+07:00",
   "latest_day": "2026-12-10",
   "available_days": [
     "2026-12-10",
@@ -294,7 +294,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         {
           "video_id": "t9vqbyYOuk8",
@@ -339,6 +339,28 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Giá sầu riêng Thái và một số giống khác đang có xu hướng tăng tại các kho vựa miền Tây."
+        },
+        {
+          "video_id": "LFZ_Z6F9rVo",
+          "title": "Giá sầu riêng hôm nay ngày 10/12/2026 , thị trường sầu riêng, sầu riêng miền tây, Thắm Trần vlog",
+          "channel_name": "Thắm Trần Vlog",
+          "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+          "video_url": "https://www.youtube.com/watch?v=LFZ_Z6F9rVo",
+          "published_at": "2026-12-09T20:01:58+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại Cai Lậy, Cái Bè, Tiền Giang ngày 10/12/2026. Sầu riêng Thái loại A dao động 127k-130k, Ri6 loại A từ 78k-82k.",
+          "prices": {
+            "ri6_a": 68000,
+            "ri6_b": 63000,
+            "monthong_a": 112000,
+            "monthong_b": 107000,
+            "musang_king": 115000,
+            "black_thorn": null,
+            "chuong_bo": 47000,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng miền Tây ổn định, hàng mẫu đẹp được thu mua tốt."
         }
       ]
     },
