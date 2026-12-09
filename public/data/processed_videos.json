@@ -23066,5 +23066,37 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  "kz6KbWrfNwo": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng musangking cũng đang giảm #shorts",
+    "processed_at": "2026-12-10T06:29:13.594230+07:00",
+    "has_transcript": true,
+    "is_price_video": false
+  },
+  "6YwJW8xldtQ": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "cô nàng bắt sầu riêng khiến ai cũng trầm trồ",
+    "processed_at": "2026-12-10T06:29:28.588414+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "Tq-CyIeICcU": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay tình hình sầu riêng thái vẩn ổn, ri6 hơi căng",
+    "processed_at": "2026-12-10T06:29:47.124196+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 45000,
+      "ri6_b": 40000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 116000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }
