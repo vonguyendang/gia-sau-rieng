@@ -22639,5 +22639,78 @@
     "processed_at": "2026-12-09T15:01:43.323085+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "SGhtom9JhHw": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "nhúng thuốc sầu riêng kiểu này không nhiễm cademi cũng lạ 💥",
+    "processed_at": "2026-12-09T15:18:15.290071+07:00",
+    "has_transcript": true,
+    "is_price_video": false
+  },
+  "owMfxsXBwyA": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng musangking đang rớt mạnh 💥",
+    "processed_at": "2026-12-09T15:18:24.025018+07:00",
+    "has_transcript": true,
+    "is_price_video": false
+  },
+  "J3R2oqznZ_8": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "sầu riêng ri6  vỡ trận,musangking cũng đang giảm",
+    "processed_at": "2026-12-09T15:18:41.070005+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 33000,
+      "ri6_b": 28000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 91000,
+      "black_thorn": 143000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "8x1Dw17lgGo": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "tình hình bất ổn: sầu riêng ri6 tại kho",
+    "processed_at": "2026-12-09T15:18:50.512785+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 47000,
+      "ri6_b": 45000,
+      "monthong_a": null,
+      "monthong_b": null,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "dcVOEjPGqNs": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "sầu riêng đang rẻ 💥 mà lạ lắm",
+    "processed_at": "2026-12-09T15:18:58.687682+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "anLVi9d9Tk4": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "tình hình sầu riêng miền đông giá ổn, miền tây thì căng",
+    "processed_at": "2026-12-09T15:19:19.358689+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 57000,
+      "ri6_b": 50000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 106000,
+      "black_thorn": 142000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
   }
 }
