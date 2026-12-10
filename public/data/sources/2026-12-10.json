@@ -152,5 +152,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Sầu riêng nguồn cung khan hiếm cuối vụ, kho gom hàng đều dự báo giá duy trì ổn định và có thể tiếp tục tăng."
+  },
+  {
+    "video_id": "KwHw_Nd1qwQ",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ NĂM NGÀY /10/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=KwHw_Nd1qwQ",
+    "published_at": "2026-12-10T16:20:14+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng tại miền Tây tiếp tục duy trì ổn định ở mức cao, Ri6 xô vườn từ 65.000 - 68.000 đ/kg, Thái xô từ 110.000 - 115.000 đ/kg trong bối cảnh nguồn cung cuối năm còn hạn chế.",
+    "prices": {
+      "ri6_a": 68000,
+      "ri6_b": 65000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Cán cân cung cầu chênh lệch tạo bệ đỡ vững chắc, mặt bằng giá chung duy trì ổn định ở vùng đỉnh cao."
   }
 ]
