@@ -23452,5 +23452,89 @@
     "processed_at": "2026-12-10T15:01:53.312831+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "oimc1eJhnn8": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng ri6 tại kho tiếp tục #shorts",
+    "processed_at": "2026-12-10T15:18:39.326307+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 57000,
+      "ri6_b": 55000,
+      "monthong_a": null,
+      "monthong_b": null,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "oiwkn-Zz9UM": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay nên neo vườn hay bán nhanh",
+    "processed_at": "2026-12-10T15:19:09.468768+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 47000,
+      "ri6_b": 45000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 125000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": 67000
+    }
+  },
+  "cC30jE6I_7s": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay sầu riêng miền tây, sầu riêng miền đông",
+    "processed_at": "2026-12-10T15:21:21.238452+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 52000,
+      "ri6_b": 50000,
+      "monthong_a": 82000,
+      "monthong_b": 80000,
+      "musang_king": 98000,
+      "black_thorn": 125000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "BqDBfjE2Xu4": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "cách tách sầu riêng bằng dao cực nhanh #garden #videoviral",
+    "processed_at": "2026-12-10T15:21:30.320922+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "-UVoHWFsseU": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "sầu riêng tại kho và tại vườn #garden #fypシ",
+    "processed_at": "2026-12-10T15:21:45.770505+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "Uzgmk4ueDKo": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "lái mua sầu riêng miền đông tải về miền tây, thị trường sầu riêng",
+    "processed_at": "2026-12-10T15:22:04.054571+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 75000,
+      "monthong_a": 89000,
+      "monthong_b": 109000,
+      "musang_king": 140000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
   }
 }
