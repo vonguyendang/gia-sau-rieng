@@ -23683,5 +23683,80 @@
     "processed_at": "2026-12-10T19:03:08.715942+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "Mm7oNZzGja0": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay  cập nhật thông tin mới nhất, thị trường sầu riêng",
+    "processed_at": "2026-12-11T02:19:03.151331+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 95000,
+      "monthong_b": 90000,
+      "musang_king": 140000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "d6J33-IamIE": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay giá sầu riêng tăng trở lại, thị trường sầu riêng",
+    "processed_at": "2026-12-11T02:19:51.649430+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 63000,
+      "ri6_b": 58000,
+      "monthong_a": 90000,
+      "monthong_b": 85000,
+      "musang_king": 140000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "J1UDQsmH8_w": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "coi mà nể : em gái tách sầu riêng bằng dao #videoviral #fypシ",
+    "processed_at": "2026-12-11T02:20:02.417288+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "FDFlAqpJ98U": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "tách sầu riêng bằng dao nhìn là mê #shorts #videoviral",
+    "processed_at": "2026-12-11T02:20:20.487400+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "WBFhFS3_I-A": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay cập nhật giá mới nhất, giá tại kho",
+    "processed_at": "2026-12-11T02:20:44.606816+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 140000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "LEsUJqaYYd0": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "mẫu sầu riêng mới #garden #videoviral",
+    "processed_at": "2026-12-11T02:20:52.940907+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
   }
 }
