@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T10:02:51.769011+07:00",
+  "last_updated": "2026-12-10T15:02:16.890307+07:00",
   "days": {
     "2026-02-12": {
       "daily_average": {
@@ -24452,6 +24452,28 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Kho đang gom hàng cuối năm trong bối cảnh nguồn cung thiếu hụt, dự báo giá tiếp tục neo ở mức cao."
+        },
+        {
+          "video_id": "DF3pERHaaBM",
+          "title": "giá sầu riêng trưa nay ngày 10/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=DF3pERHaaBM",
+          "published_at": "2026-12-10T10:01:49+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng cắt xô tại vườn miền Tây: Ri6 từ 65.000 - 67.000 đ/kg, Thái (Monthong) từ 110.000 - 115.000 đ/kg, Chuồng Bò 50.000 - 53.000 đ/kg, Musang King 115.000 đ/kg, Sáu Hữu 60.000 - 65.000 đ/kg và Black Thorn 135.000 đ/kg.",
+          "prices": {
+            "ri6_a": 67000,
+            "ri6_b": 65000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Sầu riêng nguồn cung khan hiếm cuối vụ, kho gom hàng đều dự báo giá duy trì ổn định và có thể tiếp tục tăng."
         }
       ],
       "by_region": {
