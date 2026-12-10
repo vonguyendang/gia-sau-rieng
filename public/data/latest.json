@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T19:03:29.309749+07:00",
+  "last_updated": "2026-12-11T03:07:05.556297+07:00",
   "latest_day": "2026-12-11",
   "available_days": [
     "2026-12-11",
@@ -295,7 +295,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         {
           "video_id": "Mr859_isxeQ",
@@ -340,6 +340,28 @@
           },
           "market_sentiment": "giam",
           "forecast_notes": "Giá sầu riêng có xu hướng giảm nhẹ vài giá tại kho nhưng giá tại vườn miền Tây vẫn giữ ở mức cao."
+        },
+        {
+          "video_id": "8P9rR94P-Ds",
+          "title": "Giá sầu riêng hôm nay ngày 11/12/2026, thị trường sầu riêng, sầu riêng miền tây, Thắm Trần vlog",
+          "channel_name": "Thắm Trần Vlog",
+          "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+          "video_url": "https://www.youtube.com/watch?v=8P9rR94P-Ds",
+          "published_at": "2026-12-10T21:19:14+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại Cai Lậy và Cái Bè (Tiền Giang) ngày 11/12/2026. Sầu riêng Thái loại A dao động từ 125k-130k, Ri6 loại A từ 80k-82k, cùng các giống đặc sản như Musang King và Black Thorn.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 110000,
+            "monthong_b": 105000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 48000,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Thị trường sầu riêng tại Miền Tây tiếp tục có sự phân hóa rõ rệt giữa các dòng sản phẩm, trong đó Black Thorn và Musang King duy trì mức giá cao."
         }
       ]
     },
