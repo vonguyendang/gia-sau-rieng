@@ -152,5 +152,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Giá sầu riêng đang duy trì ở mức cao kỷ lục, kho gom hàng liên tục và dự báo tiếp tục giữ vững."
+  },
+  {
+    "video_id": "Uvoaz6QHznU",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ SÁU NGÀY /11/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=Uvoaz6QHznU",
+    "published_at": "2026-12-11T16:14:17+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều nay tiếp tục duy trì ổn định ở mức cao trên diện rộng, các kho vựa đẩy mạnh thu mua các loại.",
+    "prices": {
+      "ri6_a": 68000,
+      "ri6_b": 65000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 130000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Kho vựa tích cực gom hàng cuối năm trong khi nguồn cung khan hiếm, dự báo giá tiếp tục neo cao."
   }
 ]
