@@ -318,18 +318,14 @@ def build_telegram_html(
         if len(log_info["failed_videos"]) > 6:
             lines.append(f"  • <i>...và {len(log_info['failed_videos']) - 6} video lỗi khác</i>")
 
-        # Lấy danh sách để hiển thị: liệt kê lỗi/cảnh báo kèm số lần (nếu >1)
-        issues = []
-        for msg, count in (list(log_info["errors"].items()) + list(log_info["warnings"].items()))[:5]:
-            label = f"{msg} (x{count})" if count > 1 else msg
-            issues.append(label)
-        
-        for issue in issues:
-            lines.append(f"  └ <code>{html.escape(issue)}</code>")
-        
-        total_issues = sum(log_info["errors"].values()) + sum(log_info["warnings"].values())
-        if total_issues > 5:
-            lines.append(f"  └ <i>...và {total_issues - 5} cảnh báo khác</i>")
+        # Hiển thị toàn bộ lỗi/cảnh báo kèm số lần trong khối <pre> để có nút Copy trên Telegram
+        all_issues = list(log_info["errors"].items()) + list(log_info["warnings"].items())
+        if all_issues:
+            issue_lines = [
+                f"{msg} (x{count})" if count > 1 else msg
+                for msg, count in all_issues
+            ]
+            lines.append(f"<pre>{html.escape(chr(10).join(issue_lines))}</pre>")
 
     if run_url:
         lines.extend(["", f'🔗 <a href="{html.escape(run_url)}">Xem log chi tiết trên GitHub Actions</a>'])
