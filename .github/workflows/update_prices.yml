@@ -127,6 +127,7 @@ jobs:
         run: |
           python3 -m pip install --upgrade pip
           python3 -m pip install -r scripts/requirements.txt
+          python3 -m pip install --quiet --upgrade yt-dlp
 
       - name: Chạy script lấy và cập nhật giá
         env:
