@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "PLRTA6TDYUc",
+    "title": "Giá sầu riêng hôm nay ngày 1 tháng 8 năm 2026 thị trường sầu riêng",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=PLRTA6TDYUc",
+    "published_at": "2026-08-01T12:00:00+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Cập nhật giá sầu riêng tại Đắk Lắk ngày 1/8/2026 với Ri6 từ 20.000 - 38.000 đ/kg và Thái từ 53.000 - 76.000 đ/kg tùy loại.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 58000,
+      "monthong_b": 53000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

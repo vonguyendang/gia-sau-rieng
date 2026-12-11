@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "QfGs7uICWrE",
+    "title": "giá sầu riêng hôm nay ngày 30 tháng 7 năm 2026, thị trường sầu riêng",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=QfGs7uICWrE",
+    "published_at": "2026-07-30T12:00:00+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Cập nhật giá sầu riêng ngày 30/7/2026 tại Đắk Lắk: Thái VIP 85k, Thái A 70-72k, Thái B 50-52k, Ri6 A 35-40k, Ri6 B 35k, Musang King A 55k, B 35k.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 57000,
+      "monthong_b": 52000,
+      "musang_king": 35000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

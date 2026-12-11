@@ -60,5 +60,45 @@
       "chuong_bo": 50000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "pgggUCP31sI",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ TƯ NGÀY /04/11/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=pgggUCP31sI",
+    "published_at": "2026-11-04T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin chiều ngày 04/11/2026 ghi nhận sầu riêng Ri6 miền Tây và miền Nam có điều chỉnh giảm nhẹ, trong khi sầu Thái và sầu cao cấp như Musang King, Black Thorn vẫn giữ mức giá cao, ổn định.",
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 120000,
+      "black_thorn": 128000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "r4tEDQBqY68",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /04/11/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=r4tEDQBqY68",
+    "published_at": "2026-11-04T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng sáng 04/11/2026 tại Miền Tây. Ri6 xô từ 63k-78k, Thái xô từ 75k-95k, Musang King 115k-120k, Chuồng Bò 55k-60k.",
+    "prices": {
+      "ri6_a": 68000,
+      "ri6_b": 63000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 120000,
+      "black_thorn": 115000,
+      "chuong_bo": 60000,
+      "sau_huu": null
+    }
   }
 ]

@@ -58,5 +58,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "CvcMifdfF9E",
+    "title": "Cập nhật giá sầu riêng hôm nay ngày 3 tháng 8 năm 2026, giá thị trường sầu riêng",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=CvcMifdfF9E",
+    "published_at": "2026-08-03T12:00:00+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Cập nhật giá sầu riêng ngày 3/8/2026 tại kho Huynh Đại: Sáu Hữu Thái VIP 85k, Thái mã đẹp loại A 78k, loại B 58k, Ri6 mã đẹp loại A 40k, loại B 25k, Musang King 77k.",
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 63000,
+      "monthong_b": 58000,
+      "musang_king": 77000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": 55000
+    }
   }
 ]
