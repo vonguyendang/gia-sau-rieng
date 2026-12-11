@@ -109,7 +109,7 @@ def parse_run_log(log_path: str) -> dict:
             pattern = re.sub(r"lần \d+/\d+", "lần ...", pattern)
             pattern = re.sub(r"ERROR: \[youtube\] [^:]+:", "ERROR: [youtube] ID:", pattern)
             
-            key = pattern[:150]
+            key = pattern
             target = info["errors"] if is_err else info["warnings"]
             target[key] = target.get(key, 0) + 1
 
