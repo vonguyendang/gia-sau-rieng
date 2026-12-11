@@ -493,6 +493,8 @@ def get_transcript_via_ytdlp(video_id: str) -> str:
             pass
     except Exception as e:
         print(f"        [DEBUG yt-dlp fallback] {type(e).__name__}: {e}")
+        if isinstance(e, UnboundLocalError) or "new_player_ytcfg" in str(e):
+            _auto_upgrade_yt_dlp_once()
     finally:
         shutil.rmtree(tmpdir, ignore_errors=True)
 
@@ -502,6 +504,37 @@ def get_transcript_via_ytdlp(video_id: str) -> str:
         print(f"        -> [watch HTML fallback] Trích xuất {len(watch_desc)} ký tự từ mô tả video!")
         return watch_desc
     return ""
+
+
+_YTDLP_UPGRADED = False
+
+
+def _auto_upgrade_yt_dlp_once():
+    """Tự động nâng cấp yt-dlp tối đa 1 lần/phiên khi gặp lỗi nội bộ (vd: new_player_ytcfg)."""
+    global _YTDLP_UPGRADED
+    if _YTDLP_UPGRADED:
+        return
+    _YTDLP_UPGRADED = True
+    try:
+        import importlib
+        import subprocess
+        import sys
+        import yt_dlp
+
+        print("        [WARN] Phát hiện lỗi nội bộ yt-dlp, đang tự động nâng cấp yt-dlp...")
+        res = subprocess.run(
+            [sys.executable, "-m", "pip", "install", "--quiet", "--upgrade", "yt-dlp"],
+            capture_output=True,
+            text=True,
+            timeout=120,
+        )
+        if res.returncode == 0:
+            importlib.reload(yt_dlp)
+            print("        -> Đã nâng cấp yt-dlp thành công!")
+        else:
+            print(f"        [WARN] Nâng cấp yt-dlp thất bại (code {res.returncode})")
+    except Exception as ex:
+        print(f"        [WARN] Lỗi khi tự động nâng cấp yt-dlp: {ex}")
 
 
 def download_video_audio(video_id: str) -> str:
