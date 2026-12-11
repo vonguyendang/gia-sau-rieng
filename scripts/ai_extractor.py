@@ -455,7 +455,8 @@ def call_gemini_api(prompt_text: str, video_url: str = None, audio_path: str = N
                         print(f"[WARN] REST API Key #{key_idx + 1} hết quota (HTTP 429). Đổi key...")
                         break
                     elif resp.status_code != 200:
-                        print(f"[ERR] Gemini REST API model {model} HTTP {resp.status_code}. Thử model tiếp theo...")
+                        key_hint = f"Key #{key_idx + 1} (...{api_key[-4:]})" if len(api_key) >= 4 else f"Key #{key_idx + 1}"
+                        print(f"[ERR] Gemini REST API {key_hint} model {model} HTTP {resp.status_code}. Thử model tiếp theo...")
                         break
 
                     result = resp.json()
