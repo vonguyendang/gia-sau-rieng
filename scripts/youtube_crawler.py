@@ -493,8 +493,6 @@ def get_transcript_via_ytdlp(video_id: str) -> str:
             pass
     except Exception as e:
         print(f"        [DEBUG yt-dlp fallback] {type(e).__name__}: {e}")
-        if isinstance(e, UnboundLocalError) or "new_player_ytcfg" in str(e):
-            _auto_upgrade_yt_dlp_once()
     finally:
         shutil.rmtree(tmpdir, ignore_errors=True)
 
