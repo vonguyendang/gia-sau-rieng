@@ -330,30 +330,73 @@ def build_telegram_html(
     if run_url:
         lines.extend(["", f'🔗 <a href="{html.escape(run_url)}">Xem log chi tiết trên GitHub Actions</a>'])
 
-    msg = "\n".join(lines)
-    return msg[:3950] + "\n..." if len(msg) > 4000 else msg
+    return "\n".join(lines)
+
+
+def _split_telegram_html(html_text: str, limit: int = 3900) -> list[str]:
+    """Chia tin nhắn HTML dài thành nhiều phần <= limit ký tự, giữ nguyên thẻ <pre> hợp lệ."""
+    if len(html_text) <= limit:
+        return [html_text]
+
+    chunks: list[str] = []
+    current: list[str] = []
+    cur_len = 0
+    in_pre = False
+
+    for line in html_text.split("\n"):
+        # Nếu 1 dòng đơn lẻ quá dài, cắt nhỏ theo limit
+        if len(line) > limit - 20:
+            line = line[: limit - 20]
+        add_len = len(line) + (1 if current else 0)
+        if cur_len + add_len > limit and current:
+            chunk = "\n".join(current)
+            if in_pre:
+                chunk += "</pre>"
+            chunks.append(chunk)
+            current = ["<pre>" + line] if in_pre else [line]
+            cur_len = len(current[0])
+        else:
+            current.append(line)
+            cur_len += add_len
+
+        # Cập nhật trạng thái thẻ <pre>
+        opens = line.count("<pre>")
+        closes = line.count("</pre>")
+        if opens > closes:
+            in_pre = True
+        elif closes > opens:
+            in_pre = False
+
+    if current:
+        chunk = "\n".join(current)
+        if in_pre and not chunk.endswith("</pre>"):
+            chunk += "</pre>"
+        chunks.append(chunk)
+    return chunks
 
 
 def send_telegram_message(token: str, chat_id: str, thread_id: str, html_text: str) -> None:
-    """Gửi tin nhắn tới Telegram Bot API (hỗ trợ message_thread_id cho Topic)."""
+    """Gửi tin nhắn tới Telegram Bot API (hỗ trợ message_thread_id cho Topic và tự chia nhỏ nếu > 4000 ký tự)."""
     endpoint = f"https://api.telegram.org/bot{token}/sendMessage"
-    payload = {
-        "chat_id": chat_id,
-        "text": html_text,
-        "parse_mode": "HTML",
-        "disable_web_page_preview": True,
-    }
-    if thread_id:
-        payload["message_thread_id"] = int(thread_id) if thread_id.isdigit() else thread_id
+    chunks = _split_telegram_html(html_text)
+    for idx, chunk in enumerate(chunks, 1):
+        payload = {
+            "chat_id": chat_id,
+            "text": chunk,
+            "parse_mode": "HTML",
+            "disable_web_page_preview": True,
+        }
+        if thread_id:
+            payload["message_thread_id"] = int(thread_id) if thread_id.isdigit() else thread_id
 
-    try:
-        resp = requests.post(endpoint, json=payload, timeout=15)
-        if resp.status_code == 200 and resp.json().get("ok"):
-            print("[OK] Đã gửi thông báo kết quả về Telegram.")
-        else:
-            print(f"[WARN] Telegram API trả về HTTP {resp.status_code}: {resp.text[:200]}")
-    except Exception as e:
-        print(f"[WARN] Không thể gửi thông báo Telegram: {e}")
+        try:
+            resp = requests.post(endpoint, json=payload, timeout=15)
+            if resp.status_code == 200 and resp.json().get("ok"):
+                print(f"[OK] Đã gửi thông báo kết quả về Telegram ({idx}/{len(chunks)}).")
+            else:
+                print(f"[WARN] Telegram API trả về HTTP {resp.status_code}: {resp.text[:200]}")
+        except Exception as e:
+            print(f"[WARN] Không thể gửi thông báo Telegram: {e}")
 
 
 def main() -> None:
