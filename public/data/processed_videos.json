@@ -24742,5 +24742,98 @@
     "processed_at": "2026-12-11T19:03:45.435518+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "1da14qIpxSs": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "cập nhật giá xô lùa, thị trường sầu riêng",
+    "processed_at": "2026-12-12T02:19:04.548413+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 69000,
+      "monthong_a": 125000,
+      "monthong_b": 122000,
+      "musang_king": 115000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "Am5xmNOcBcM": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "lái mua xô sầu riêng thái giá #shorts #trend",
+    "processed_at": "2026-12-12T02:19:13.406543+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": 120000,
+      "monthong_b": 120000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "ToRpsf6moXY": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "sầu riêng ri6 xô lùa tại vườn #trend #shorts",
+    "processed_at": "2026-12-12T02:19:22.377170+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 60000,
+      "monthong_a": null,
+      "monthong_b": null,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "ZGEUQVKOmRA": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "kỹ thuật bắt sầu riêng siêu đỉnh #shorts #videoviral",
+    "processed_at": "2026-12-12T02:19:36.817581+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "3_9unXrOL7s": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay tình hình sầu riêng tại kho, giá đang sôi động",
+    "processed_at": "2026-12-12T02:19:59.550388+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 69000,
+      "ri6_b": 84000,
+      "monthong_a": 120000,
+      "monthong_b": 140000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "XN8o7FMyO7Q": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "sầu riêng tại kho gia việt mới nhất #shorts",
+    "processed_at": "2026-12-12T02:20:09.903573+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 84000,
+      "ri6_b": 84000,
+      "monthong_a": 145000,
+      "monthong_b": 140000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }
