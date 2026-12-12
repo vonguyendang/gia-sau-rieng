@@ -25245,5 +25245,98 @@
     "processed_at": "2026-12-12T15:02:18.450884+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "HudvCaAfxHk": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "#shorts ngạc nhiên: em gái bắt sầu riêng quá trình độ",
+    "processed_at": "2026-12-12T15:18:42.918826+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "KAEerLxerOQ": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay  nhiều kho phát giá, xuất khẩu sầu riêng",
+    "processed_at": "2026-12-12T15:19:22.423716+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 120000,
+      "monthong_b": 140000,
+      "musang_king": 115000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "EF8i7jhaNm0": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "tình hình lái xin giảm giá tại vườn, thị trường sầu riêng",
+    "processed_at": "2026-12-12T15:20:26.063946+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 85000,
+      "monthong_a": 125000,
+      "monthong_b": 145000,
+      "musang_king": 115000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "REdN4uKGGQI": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "nhiều thông tin làm sầu riêng ri6 , thị trường sầu riêng",
+    "processed_at": "2026-12-12T15:21:23.030260+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 105000,
+      "ri6_b": 95000,
+      "monthong_a": 165000,
+      "monthong_b": 160000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
+  },
+  "eO3na0U6yeI": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay bất ngờ vài kho lại tăng thêm giá",
+    "processed_at": "2026-12-12T15:22:21.941200+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 90000,
+      "ri6_b": 85000,
+      "monthong_a": 135000,
+      "monthong_b": 130000,
+      "musang_king": 113000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "pnE0BSQhnl8": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay cập nhật mới, thị trường sầu riêng",
+    "processed_at": "2026-12-12T15:22:53.024089+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 88000,
+      "ri6_b": 85000,
+      "monthong_a": 155000,
+      "monthong_b": 145000,
+      "musang_king": 112000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
   }
 }
