@@ -152,5 +152,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Sầu riêng đang cực kỳ khan hiếm, giá xô tại vườn tiếp tục xu hướng tăng cao."
+  },
+  {
+    "video_id": "oQElda11XVM",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY NGÀY /12/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=oQElda11XVM",
+    "published_at": "2026-12-12T16:31:20+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 12/12/2026 ghi nhận đà tăng mạnh đối với dòng Ri6 và giữ mức cao ổn định đối với Thái, Musang King và Black Thorn.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 47000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Kho đang gom hàng đi Trung Quốc và tiêu thụ cuối năm trong bối cảnh nguồn cung khan hiếm, dự báo giá tiếp tục giữ vững và tăng."
   }
 ]

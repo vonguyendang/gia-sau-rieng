@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T15:02:45.381653+07:00",
+  "last_updated": "2026-12-12T19:02:57.240404+07:00",
   "days": {
     "2026-02-12": {
       "daily_average": {
@@ -25311,6 +25311,121 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Sầu riêng đang cực kỳ khan hiếm, giá xô tại vườn tiếp tục xu hướng tăng cao."
+        },
+        {
+          "video_id": "oQElda11XVM",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY NGÀY /12/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=oQElda11XVM",
+          "published_at": "2026-12-12T16:31:20+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng chiều ngày 12/12/2026 ghi nhận đà tăng mạnh đối với dòng Ri6 và giữ mức cao ổn định đối với Thái, Musang King và Black Thorn.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 47000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Kho đang gom hàng đi Trung Quốc và tiêu thụ cuối năm trong bối cảnh nguồn cung khan hiếm, dự báo giá tiếp tục giữ vững và tăng."
+        }
+      ],
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 68000,
+          "ri6_b": 65000,
+          "monthong_a": 115000,
+          "monthong_b": 110000,
+          "musang_king": 115000,
+          "black_thorn": 135000,
+          "chuong_bo": 53000,
+          "sau_huu": 65000
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 65000,
+          "ri6_b": 62000,
+          "monthong_a": 109000,
+          "monthong_b": 104000,
+          "musang_king": 109000,
+          "black_thorn": 128000,
+          "chuong_bo": 50000,
+          "sau_huu": 62000
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 58000,
+          "ri6_b": 55000,
+          "monthong_a": 127000,
+          "monthong_b": 121000,
+          "musang_king": 127000,
+          "black_thorn": 135000,
+          "chuong_bo": 53000,
+          "sau_huu": 65000
+        }
+      }
+    },
+    "2026-12-13": {
+      "daily_average": {
+        "ri6_a": 68000,
+        "ri6_b": 65000,
+        "monthong_a": 115000,
+        "monthong_b": 110000,
+        "musang_king": 115000,
+        "black_thorn": 135000,
+        "chuong_bo": 53000,
+        "sau_huu": 65000
+      },
+      "sources": [
+        {
+          "video_id": "k4o_-wwJfl0",
+          "title": "giá sầu riêng hôm nay ngày 13/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=k4o_-wwJfl0",
+          "published_at": "2026-12-12T15:55:23+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng hôm nay tiếp tục duy trì đà tăng rất tốt ở các tỉnh miền Tây và các khu vực khác, mang lại niềm vui lớn cho nhà vườn.",
+          "prices": {
+            "ri6_a": 68000,
+            "ri6_b": 65000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Giá sầu riêng tiếp tục đà tăng tốt, kho đang gom hàng mạnh, dự báo giá giữ vững hoặc tăng nhẹ."
+        },
+        {
+          "video_id": "vgwVRrO1T1Y",
+          "title": "giá sầu riêng hôm nay 13/12/2026 giá sầu riêng miền tây, giá sầu riêng ri6",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/watch?v=vgwVRrO1T1Y",
+          "published_at": "2026-12-12T16:40:14+07:00",
+          "region": "Miền Tây",
+          "summary": "Video cập nhật giá sầu riêng tại các kho vựa với Ri6 loại A dao động quanh 80k-85k, Thái đẹp khoảng 140k/kg.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 110000,
+            "monthong_b": 105000,
+            "musang_king": 135000,
+            "black_thorn": null,
+            "chuong_bo": 50000,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng ổn định, các kho tiếp tục thu mua đều đặn."
         }
       ],
       "by_region": {
