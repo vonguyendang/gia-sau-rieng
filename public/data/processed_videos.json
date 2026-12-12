@@ -24940,5 +24940,47 @@
     "processed_at": "2026-12-12T04:20:51.343443+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "s64JzbjD72M": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay 18/3/2026 cập nhật giá miền tây mới nhất",
+    "processed_at": "2026-12-12T08:32:50.142744+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 75000,
+      "ri6_b": 70000,
+      "monthong_a": 124000,
+      "monthong_b": 119000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "r-_5gcXcajE": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "TÁCH SẦU RIÊNG... phải như này #shorts",
+    "processed_at": "2026-12-12T08:33:04.521205+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "JOQrYSB44jU": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay phòng test đã hoạt động, giá tăng nhẹ",
+    "processed_at": "2026-12-12T08:33:21.976407+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 75000,
+      "ri6_b": 70000,
+      "monthong_a": 145000,
+      "monthong_b": 140000,
+      "musang_king": 142000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
   }
 }

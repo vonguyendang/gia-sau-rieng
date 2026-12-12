@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T04:21:18.456137+07:00",
+  "last_updated": "2026-12-12T08:32:50.160364+07:00",
   "days": {
     "2026-02-12": {
       "daily_average": {
@@ -1005,6 +1005,26 @@
             "monthong_a": 120000,
             "monthong_b": 120000,
             "musang_king": 115000,
+            "black_thorn": null,
+            "chuong_bo": 50000,
+            "sau_huu": null
+          }
+        },
+        {
+          "video_id": "s64JzbjD72M",
+          "title": "giá sầu riêng hôm nay 18/3/2026 cập nhật giá miền tây mới nhất",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/watch?v=s64JzbjD72M",
+          "published_at": "2026-03-18T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Video cập nhật giá sầu riêng tại các kho ở khu vực Miền Tây ngày 18/3/2026. Giá sầu riêng Thái và Ri6 ổn định, hàng Musang King được nhiều kho hút mua.",
+          "prices": {
+            "ri6_a": 75000,
+            "ri6_b": 70000,
+            "monthong_a": 124000,
+            "monthong_b": 119000,
+            "musang_king": 135000,
             "black_thorn": null,
             "chuong_bo": 50000,
             "sau_huu": null
