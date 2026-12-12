@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "Q00gqZF-yJc",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /21/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=Q00gqZF-yJc",
+    "published_at": "2026-10-21T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Thị trường sầu riêng sáng nay ghi nhận đà tăng giá mạnh mẽ trên diện rộng ở cả Miền Tây, Miền Đông và Tây Nguyên do nhu cầu xuất khẩu lớn trong khi nguồn cung cuối vụ khan hiếm.",
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 150000,
+      "black_thorn": 139000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
   }
 ]

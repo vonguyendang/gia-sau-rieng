@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "7Namwce_GWo",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY CHỦ NHẬT NGÀY /18/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=7Namwce_GWo",
+    "published_at": "2026-10-18T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng chiều ngày 18/10/2026 ghi nhận đà tăng bùng nổ trên diện rộng. Ri6 miền Tây dao động 60.000 - 63.000đ/kg, sầu Thái từ 70.000 - 77.000đ/kg và chuồng bò từ 35.000 - 37.000đ/kg.",
+    "prices": {
+      "ri6_a": 63000,
+      "ri6_b": 60000,
+      "monthong_a": 77000,
+      "monthong_b": 70000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
   }
 ]

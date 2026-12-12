@@ -38,5 +38,45 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "Fv3Q0TNLFl4",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI NGÀY /19/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=Fv3Q0TNLFl4",
+    "published_at": "2026-10-19T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 19/10/2026 tại kho và vườn, thị trường ghi nhận đà bật tăng và phục hồi tốt nhờ nhu cầu xuất khẩu khả quan.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 50000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 149000,
+      "black_thorn": 154000,
+      "chuong_bo": 35000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "ymbKmQigFGE",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ HAI NGÀY /19/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=ymbKmQigFGE",
+    "published_at": "2026-10-19T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin sáng ngày 19/10/2026 ghi nhận giá sầu riêng tại các vùng trồng lớn tiếp tục giữ vững ở mức cao nhờ sức mua xuất khẩu và nhu cầu từ các kho bãi rất lớn.",
+    "prices": {
+      "ri6_a": 63000,
+      "ri6_b": 60000,
+      "monthong_a": 77000,
+      "monthong_b": 70000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
   }
 ]

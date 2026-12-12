@@ -40,5 +40,45 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Lực mua còn duy trì, giá hàng Thái nhiều khả năng giữ nhịp vài ngày tới."
+  },
+  {
+    "video_id": "XK9pYpJ88YQ",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA NGÀY /20/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=XK9pYpJ88YQ",
+    "published_at": "2026-10-20T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin chiều ngày 20/10/2026 ghi nhận giá sầu riêng tại Miền Tây, Tây Nguyên và Đông Nam Bộ tăng mạnh. Ri6 xô từ 60-65k/kg, Thái xô từ 70-75k/kg, cùng với các giống đặc sản như Musang King và Black Thorn duy trì mức giá cao.",
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 150000,
+      "black_thorn": 154000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "cnbWP7NbitY",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA NGÀY /20/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=cnbWP7NbitY",
+    "published_at": "2026-10-20T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 20/10/2026 ghi nhận mức giá sầu riêng Thái và Ri6 tăng khởi sắc tại các tỉnh miền Tây, Tây Nguyên và Đông Nam Bộ do nguồn cung khan hiếm.",
+    "prices": {
+      "ri6_a": 63000,
+      "ri6_b": 58000,
+      "monthong_a": 70000,
+      "monthong_b": 65000,
+      "musang_king": 149000,
+      "black_thorn": 154000,
+      "chuong_bo": 35000,
+      "sau_huu": null
+    }
   }
 ]
