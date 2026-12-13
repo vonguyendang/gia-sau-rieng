@@ -130,5 +130,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Nguồn cung sầu riêng khan hiếm trong khi kho tích cực gom hàng, dự báo giá tiếp tục xu hướng tăng nhẹ."
+  },
+  {
+    "video_id": "ITKdlH8Flao",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY CHỦ NHẬT NGÀY /13/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=ITKdlH8Flao",
+    "published_at": "2026-12-13T16:28:11+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều 13/12/2026 tiếp đà tăng mạnh, Ri6 và Thái neo ở mức đỉnh cao kỷ lục do cung cầu chênh lệch lớn.",
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 68000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 120000,
+      "chuong_bo": 49000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Nguồn cung khan hiếm trong khi kho và chợ đầu mối biên giới đẩy mạnh thu mua cuối năm, dự báo giá tiếp tục neo cao hoặc tăng."
   }
 ]
