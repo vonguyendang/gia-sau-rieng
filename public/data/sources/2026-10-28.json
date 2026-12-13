@@ -40,5 +40,45 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Lực mua hàng Thái đang lan rộng, giá sầu riêng có thể còn biến động mạnh trong vài ngày tới."
+  },
+  {
+    "video_id": "-0ycYmLz5N0",
+    "title": "kho sầu riêng tú Nguyễn phát giá 28/10",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=-0ycYmLz5N0",
+    "published_at": "2026-10-28T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Kho Sầu Riêng Tú Nguyễn cập nhật giá ngày 28/10 tại miền Tây: Thái loại A 91k, loại B 71k; Ri6 loại A 81k, loại B 66k.",
+    "prices": {
+      "ri6_a": 71000,
+      "ri6_b": 66000,
+      "monthong_a": 76000,
+      "monthong_b": 71000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "YXxPVulF3Z4",
+    "title": "Giá sầu riêng hôm nay 28/10/2026 giá sầu riêng musangking giảm mạnh, thái đang ổn định",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=YXxPVulF3Z4",
+    "published_at": "2026-10-28T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Video cập nhật giá sầu riêng tại các kho thuộc khu vực Miền Tây và các vùng lân cận, trong đó sầu riêng Musang King ghi nhận giảm mạnh.",
+    "prices": {
+      "ri6_a": 66000,
+      "ri6_b": 60000,
+      "monthong_a": 72000,
+      "monthong_b": 70000,
+      "musang_king": 98000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

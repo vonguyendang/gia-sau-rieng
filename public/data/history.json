@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T15:01:56.337993+07:00",
+  "last_updated": "2026-12-13T15:19:37.730863+07:00",
   "days": {
     "2026-02-12": {
       "daily_average": {
@@ -16778,11 +16778,11 @@
     },
     "2026-10-28": {
       "daily_average": {
-        "ri6_a": 51500,
-        "ri6_b": 40000,
-        "monthong_a": 80500,
-        "monthong_b": 68000,
-        "musang_king": 130000,
+        "ri6_a": 60000,
+        "ri6_b": 51500,
+        "monthong_a": 77250,
+        "monthong_b": 69250,
+        "musang_king": 119333,
         "black_thorn": 135000,
         "chuong_bo": 50000,
         "sau_huu": null
@@ -16829,38 +16829,78 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Lực mua hàng Thái đang lan rộng, giá sầu riêng có thể còn biến động mạnh trong vài ngày tới."
+        },
+        {
+          "video_id": "-0ycYmLz5N0",
+          "title": "kho sầu riêng tú Nguyễn phát giá 28/10",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/watch?v=-0ycYmLz5N0",
+          "published_at": "2026-10-28T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Kho Sầu Riêng Tú Nguyễn cập nhật giá ngày 28/10 tại miền Tây: Thái loại A 91k, loại B 71k; Ri6 loại A 81k, loại B 66k.",
+          "prices": {
+            "ri6_a": 71000,
+            "ri6_b": 66000,
+            "monthong_a": 76000,
+            "monthong_b": 71000,
+            "musang_king": null,
+            "black_thorn": null,
+            "chuong_bo": null,
+            "sau_huu": null
+          }
+        },
+        {
+          "video_id": "YXxPVulF3Z4",
+          "title": "Giá sầu riêng hôm nay 28/10/2026 giá sầu riêng musangking giảm mạnh, thái đang ổn định",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/watch?v=YXxPVulF3Z4",
+          "published_at": "2026-10-28T12:00:00+07:00",
+          "region": "Chung",
+          "summary": "Video cập nhật giá sầu riêng tại các kho thuộc khu vực Miền Tây và các vùng lân cận, trong đó sầu riêng Musang King ghi nhận giảm mạnh.",
+          "prices": {
+            "ri6_a": 66000,
+            "ri6_b": 60000,
+            "monthong_a": 72000,
+            "monthong_b": 70000,
+            "musang_king": 98000,
+            "black_thorn": null,
+            "chuong_bo": null,
+            "sau_huu": null
+          }
         }
       ],
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 51500,
-          "ri6_b": 40000,
-          "monthong_a": 80500,
-          "monthong_b": 68000,
-          "musang_king": 130000,
+          "ri6_a": 60000,
+          "ri6_b": 51500,
+          "monthong_a": 77250,
+          "monthong_b": 69250,
+          "musang_king": 119333,
           "black_thorn": 135000,
           "chuong_bo": 50000,
           "sau_huu": null
         },
         "miendong": {
           "name": "Miền Đông",
-          "ri6_a": 49000,
-          "ri6_b": 38000,
-          "monthong_a": 76000,
-          "monthong_b": 65000,
-          "musang_king": 124000,
+          "ri6_a": 57000,
+          "ri6_b": 49000,
+          "monthong_a": 73000,
+          "monthong_b": 66000,
+          "musang_king": 113000,
           "black_thorn": 128000,
           "chuong_bo": 48000,
           "sau_huu": null
         },
         "taynguyen": {
           "name": "Tây Nguyên",
-          "ri6_a": 44000,
-          "ri6_b": 34000,
-          "monthong_a": 89000,
-          "monthong_b": 75000,
-          "musang_king": 143000,
+          "ri6_a": 51000,
+          "ri6_b": 44000,
+          "monthong_a": 85000,
+          "monthong_b": 76000,
+          "musang_king": 131000,
           "black_thorn": 135000,
           "chuong_bo": 50000,
           "sau_huu": null
