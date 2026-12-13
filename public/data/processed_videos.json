@@ -26379,5 +26379,47 @@
     "processed_at": "2026-12-14T02:28:33.431867+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "JtyCpyHHN1w": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "kho sầu riêng nghĩ tết giá cũng biến luôn",
+    "processed_at": "2026-12-14T06:48:52.758336+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": 135000,
+      "monthong_b": 130000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "NceQ4WAmdRE": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "Giá sầu riêng hôm nay  sầu riêng thái tăng 150k miền tây",
+    "processed_at": "2026-12-14T06:49:13.801963+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 68000,
+      "ri6_b": 63000,
+      "monthong_a": 135000,
+      "monthong_b": 130000,
+      "musang_king": 120000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
+  },
+  "ZJeaoNUCc2Y": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "bỏ trồng mít chuyển qua trồng sầu riêng #garden #fyp",
+    "processed_at": "2026-12-14T06:49:24.292721+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
   }
 }
