@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T10:02:27.020962+07:00",
+  "last_updated": "2026-12-13T15:01:56.337993+07:00",
   "latest_day": "2026-12-13",
   "available_days": [
     "2026-12-13",
@@ -300,7 +300,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         {
           "video_id": "k4o_-wwJfl0",
@@ -411,6 +411,28 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Thị trường khởi sắc đồng loạt, nguồn cung khan hiếm và nhu cầu thu mua xuất khẩu cao giúp giá sầu riêng neo ở mức đỉnh kỷ lục."
+        },
+        {
+          "video_id": "E5-BbIAQCxI",
+          "title": "giá sầu riêng trưa nay ngày 13/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=E5-BbIAQCxI",
+          "published_at": "2026-12-13T11:12:07+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng ngày 13/12/2026 tại khu vực Miền Tây và các vùng lân cận, ghi nhận mức giá tiếp tục tăng cao do nguồn cung khan hiếm.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 68000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Nguồn cung sầu riêng khan hiếm trong khi kho tích cực gom hàng, dự báo giá tiếp tục xu hướng tăng nhẹ."
         }
       ]
     },
