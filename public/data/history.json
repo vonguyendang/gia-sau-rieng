@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T07:05:42.773914+07:00",
+  "last_updated": "2026-12-13T10:02:27.020962+07:00",
   "days": {
     "2026-02-12": {
       "daily_average": {
@@ -25628,6 +25628,50 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Thị trường ghi nhận mức giá khá tốt cho các loại sầu riêng có mẫu mã đẹp và đạt chuẩn xuất khẩu."
+        },
+        {
+          "video_id": "i9X2SNarlvo",
+          "title": "kho sầu riêng hôm nay phát giá #tinnong #new",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/shorts/i9X2SNarlvo",
+          "published_at": "2026-12-13T09:48:02+07:00",
+          "region": "Miền Tây",
+          "summary": "Bảng giá sầu riêng tại Miền Tây ngày 13-12-2026: Thái mẫu đẹp 126k-128k, Ri6 mẫu đẹp 82k-85k, Musang King 135k, Chuồng Bò 62k-65k.",
+          "prices": {
+            "ri6_a": 85000,
+            "ri6_b": 82000,
+            "monthong_a": 128000,
+            "monthong_b": 126000,
+            "musang_king": 135000,
+            "black_thorn": null,
+            "chuong_bo": 50000,
+            "sau_huu": null
+          },
+          "market_sentiment": "giam",
+          "forecast_notes": "Giá sầu riêng Thái và các loại có giảm nhẹ nhưng vẫn nằm ở mức cao, kho tiếp tục thu mua."
+        },
+        {
+          "video_id": "vBvyUkilk3k",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY CHỦ NHẬT NGÀY /13/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=vBvyUkilk3k",
+          "published_at": "2026-12-13T08:49:11+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng sáng 13/12/2026 tại Miền Tây. Giá Ri6 loại B từ 68.000đ/kg, Ri6 loại A (8:2) 84.000đ/kg; Thái loại B từ 115.000đ/kg, loại A 135.000đ/kg; Black Thorn đạt 135.000đ/kg; Musang King 135.000đ/kg.",
+          "prices": {
+            "ri6_a": 73000,
+            "ri6_b": 68000,
+            "monthong_a": 120000,
+            "monthong_b": 115000,
+            "musang_king": 135000,
+            "black_thorn": 135000,
+            "chuong_bo": 59000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Thị trường khởi sắc đồng loạt, nguồn cung khan hiếm và nhu cầu thu mua xuất khẩu cao giúp giá sầu riêng neo ở mức đỉnh kỷ lục."
         }
       ],
       "by_region": {
