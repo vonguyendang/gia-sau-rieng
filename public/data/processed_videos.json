@@ -25719,5 +25719,98 @@
     "processed_at": "2026-12-13T03:01:46.617858+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "KYQjsom7KUY": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng hôm nay ngày 9/11/2026",
+    "processed_at": "2026-12-13T07:04:56.838769+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 55000,
+      "ri6_b": 50000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "dz-Vlcldtwg": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng trưa nay ngày 8/11/2026",
+    "processed_at": "2026-12-13T07:05:20.504498+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 55000,
+      "ri6_b": 50000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "pC5PlohX1Tg": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng hôm nay ngày 8/11/2026",
+    "processed_at": "2026-12-13T07:05:42.758198+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 58000,
+      "ri6_b": 55000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 55000,
+      "sau_huu": null
+    }
+  },
+  "BFI9L2fbMg8": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay ri6 tăng mạnh, thái cũng tạo đỉnh",
+    "processed_at": "2026-12-13T07:06:58.803221+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 90000,
+      "ri6_b": 85000,
+      "monthong_a": 145000,
+      "monthong_b": 140000,
+      "musang_king": 140000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
+  },
+  "sYhbwZZpyeQ": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay  ri6 bắt đầu tăng, thị trường sầu riêng",
+    "processed_at": "2026-12-13T07:07:15.941370+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 67000,
+      "monthong_a": 130000,
+      "monthong_b": 125000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "kqCRtP_KgEk": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "xem mà tò mò: bỏ lúa trồng sầu riêng có khả quan không? #shorts",
+    "processed_at": "2026-12-13T07:07:25.470911+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
   }
 }

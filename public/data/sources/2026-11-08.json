@@ -58,5 +58,45 @@
       "chuong_bo": 44000,
       "sau_huu": 55000
     }
+  },
+  {
+    "video_id": "dz-Vlcldtwg",
+    "title": "giá sầu riêng trưa nay ngày 8/11/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=dz-Vlcldtwg",
+    "published_at": "2026-11-08T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng cắt xô tại vườn trưa ngày 08/11/2026. Ri6 miền Tây dao động từ 50.000 đến 55.000 đ/kg, sầu Thái từ 70.000 đến 75.000 đ/kg.",
+    "prices": {
+      "ri6_a": 55000,
+      "ri6_b": 50000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "pC5PlohX1Tg",
+    "title": "giá sầu riêng hôm nay ngày 8/11/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=pC5PlohX1Tg",
+    "published_at": "2026-11-08T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng hôm nay ngày 8/11/2026 tại Miền Tây, Tây Nguyên và Miền Đông với các mức giá xô cắt vườn theo tỉ lệ 7/3, 8/2 cho Ri6, Thái, Musang King và Black Thorn.",
+    "prices": {
+      "ri6_a": 58000,
+      "ri6_b": 55000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 55000,
+      "sau_huu": null
+    }
   }
 ]
