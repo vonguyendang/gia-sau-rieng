@@ -108,5 +108,49 @@
     },
     "market_sentiment": "giam",
     "forecast_notes": "Sầu riêng Thái ghi nhận giảm giá trên diện rộng do nguồn cung tăng và áp lực điều chỉnh cung cầu thị trường."
+  },
+  {
+    "video_id": "tZ7AgHkiZ5Y",
+    "title": "giá sầu riêng trưa nay ngày 14/12/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=tZ7AgHkiZ5Y",
+    "published_at": "2026-12-14T11:38:50+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng ngày 14/12/2026 tại Miền Tây: Ri6 xô từ 68.000 - 70.000 đ/kg, Thái từ 110.000 - 115.000 đ/kg, giá đang duy trì ở mức cao và xu hướng tiếp tục tăng.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 68000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Kho đang gom hàng đi Trung Quốc, nguồn cung khan hiếm, dự báo giá sầu riêng tiếp tục tăng"
+  },
+  {
+    "video_id": "c0iv3C5eR8A",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ HAI NGÀY /14/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=c0iv3C5eR8A",
+    "published_at": "2026-12-14T09:58:18+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng tiếp tục duy trì đà tăng cao kỷ lục tại Miền Tây và các vùng lân cận. Sầu Ri6 dao động từ 68.000 - 70.000 đ/kg, Thái từ 110.000 - 115.000 đ/kg.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 68000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 53000,
+      "sau_huu": 65000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sức mua tăng mạnh, nhu cầu xuất khẩu cao trong khi nguồn cung khan hiếm giúp giá sầu riêng neo ở mức kỷ lục."
   }
 ]
