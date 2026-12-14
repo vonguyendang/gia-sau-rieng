@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T02:28:59.843896+07:00",
+  "last_updated": "2026-12-14T10:02:31.574818+07:00",
   "latest_day": "2026-12-14",
   "available_days": [
     "2026-12-14",
@@ -301,7 +301,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 3,
+      "source_count": 5,
       "sources": [
         {
           "video_id": "Hq5YjDNUR10",
@@ -368,6 +368,50 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Thị trường sầu riêng tại Cai Lậy, Cái Bè (Tiền Giang) ổn định, hàng đạt chuẩn được thu mua đều đặn."
+        },
+        {
+          "video_id": "MzsIcDe7Kl4",
+          "title": "Giá sầu riêng hôm nay tại kho #shorts",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/shorts/MzsIcDe7Kl4",
+          "published_at": "2026-12-14T09:00:29+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật bảng giá sầu riêng tại kho ngày 14/12/2026 với Thái đẹp 110k-130k, Ri6 từ 40k-85k, Chuồng Bò 49k-64k và Musang King 115k-135k.",
+          "prices": {
+            "ri6_a": 45000,
+            "ri6_b": 40000,
+            "monthong_a": 110000,
+            "monthong_b": 130000,
+            "musang_king": 115000,
+            "black_thorn": null,
+            "chuong_bo": 49000,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng ngày 14/12 ổn định, Thái đẹp từ 110k-130k và Ri6 dao động từ 40k-85k."
+        },
+        {
+          "video_id": "Cn8OrOlzTLQ",
+          "title": "Giá Sầu Riêng Hôm Nay 14/12: Sầu Thái Bất Ngờ Giảm Giá Trên Diện Rộng!",
+          "channel_name": "VTC Nông Nghiệp Xanh",
+          "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+          "video_url": "https://www.youtube.com/watch?v=Cn8OrOlzTLQ",
+          "published_at": "2026-12-14T07:21:18+07:00",
+          "region": "Chung",
+          "summary": "Cập nhật giá sầu riêng ngày 14/12/2026, trong đó sầu riêng Thái giảm khoảng 5.000 đồng/kg, còn các giống Ri6, Musang King và Black Thorn duy trì ổn định.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 68000,
+            "monthong_a": 100000,
+            "monthong_b": 91000,
+            "musang_king": 115000,
+            "black_thorn": 130000,
+            "chuong_bo": null,
+            "sau_huu": null
+          },
+          "market_sentiment": "giam",
+          "forecast_notes": "Sầu riêng Thái ghi nhận giảm giá trên diện rộng do nguồn cung tăng và áp lực điều chỉnh cung cầu thị trường."
         }
       ]
     },
