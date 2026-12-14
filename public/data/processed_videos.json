@@ -26721,5 +26721,302 @@
       "sau_huu": 65000
     },
     "market_sentiment": "tang"
+  },
+  "f04MnXQNWsU": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "tình hình sầu riêng ri6 tăng giá, xuất khẩu trung quốc",
+    "processed_at": "2026-12-14T15:19:08.978177+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 56000,
+      "ri6_b": 51000,
+      "monthong_a": 90000,
+      "monthong_b": 85000,
+      "musang_king": 110000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "9H6FIEsLOxM": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "unexpectedly the guy is picking durian extremely cool #shorts #saurieng",
+    "processed_at": "2026-12-14T15:19:18.287188+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "pxqcryC95aE": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "Sau Huu durian price surpasses ri6 #news #saurieng",
+    "processed_at": "2026-12-14T15:19:37.170259+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 72000,
+      "ri6_b": 72000,
+      "monthong_a": null,
+      "monthong_b": null,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": 55000
+    }
+  },
+  "KUbphm98M9M": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng miền tây mới nhất tại phú khang #shorts",
+    "processed_at": "2026-12-14T15:19:53.721646+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 80000,
+      "ri6_b": 80000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "FbJ4pxsiQSw": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "tình hình sầu riêng xuất khẩu trung quốc tại kho",
+    "processed_at": "2026-12-14T15:20:21.268678+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 71000,
+      "ri6_b": 65000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 140000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "fIMCTdhb2G4": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "kho sầu riêng gia việt cập nhật mới #shorts",
+    "processed_at": "2026-12-14T15:20:33.983518+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": 91000,
+      "monthong_b": null,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "oxje3eHAAL0": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 14/10/2026: Sầu Thái ở Đắk Lắk cao nhất 95.000 đồng/kg.",
+    "processed_at": "2026-12-14T15:20:57.913254+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 61000,
+      "ri6_b": 56000,
+      "monthong_a": 68000,
+      "monthong_b": 63000,
+      "musang_king": 56000,
+      "black_thorn": null,
+      "chuong_bo": 34000,
+      "sau_huu": null
+    }
+  },
+  "LVNT4tz1WoE": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 13/10/2026: Ổn định tại nhiều địa phương trên cả nước.",
+    "processed_at": "2026-12-14T15:21:19.729708+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 58000,
+      "ri6_b": 58000,
+      "monthong_a": 63000,
+      "monthong_b": 63000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "2LrfJ9OL13k": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 12/10/2026: Sầu Thái loại A cơm chuẩn giá 105.000 đồng/kg",
+    "processed_at": "2026-12-14T15:21:38.594476+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 67000,
+      "monthong_b": 62000,
+      "musang_king": 56000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "SvFDmWUOvYM": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 10/10/2026: Sầu riêng Ri6 miền Tây đạt mốc 70.000 đồng/kg.",
+    "processed_at": "2026-12-14T15:21:56.427600+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 70000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "PTlBL2t3MP8": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 9/10/2026: Sầu Thái chạm mốc 100.000 đồng/kg.",
+    "processed_at": "2026-12-14T15:22:46.449229+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 83000,
+      "monthong_b": 78000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "QHN9-61HA1U": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 8/10/2026: Thị trường tăng tại nhiều địa phương",
+    "processed_at": "2026-12-14T15:23:06.877051+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "XPxDP6X8Qd8": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA NGÀY /03/11/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-14T15:24:22.295374+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 90000,
+      "monthong_b": 78000,
+      "musang_king": 100000,
+      "black_thorn": 110000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
+  },
+  "TMm8YLg61Pg": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI NGÀY /02/11/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-14T15:25:28.119968+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 85000,
+      "ri6_b": 75000,
+      "monthong_a": 82000,
+      "monthong_b": 77000,
+      "musang_king": 100000,
+      "black_thorn": 100000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
+  },
+  "sfpIwhZQUNY": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ HAI NGÀY /02/11/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-14T15:26:40.935783+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 68000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 121000,
+      "black_thorn": 108000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "tsGNIuzB43c": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY CHỦ NHẬT NGÀY /01/11/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-14T15:27:28.069344+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 68000,
+      "monthong_a": 82000,
+      "monthong_b": 77000,
+      "musang_king": 120000,
+      "black_thorn": 108000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "2ZZJLQfILp8": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY CHỦ NHẬT NGÀY /01/11/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-14T15:32:11.227873+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 68000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 110000,
+      "black_thorn": 130000,
+      "chuong_bo": 45000,
+      "sau_huu": null
+    }
+  },
+  "GW5nU3xLWj0": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY NGÀY /31/10/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-14T15:32:34.830957+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 68000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 110000,
+      "black_thorn": 130000,
+      "chuong_bo": 40000,
+      "sau_huu": null
+    }
   }
 }

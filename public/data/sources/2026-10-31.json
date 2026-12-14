@@ -40,5 +40,25 @@
     },
     "market_sentiment": "chua_ro",
     "forecast_notes": "Nhu cầu thu mua đang tập trung vào hàng loại A khu vực Tây Nguyên, trong khi hàng loại B Miền Tây chịu áp lực giảm nhẹ."
+  },
+  {
+    "video_id": "GW5nU3xLWj0",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY NGÀY /31/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=GW5nU3xLWj0",
+    "published_at": "2026-10-31T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều ngày 31/10/2026 ghi nhận mức tăng mạnh tại vườn và các kho vựa ở Miền Tây và Tây Nguyên, với Monthong loại A từ 95k-105k và Ri6 loại B từ 68k.",
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 68000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 110000,
+      "black_thorn": 130000,
+      "chuong_bo": 40000,
+      "sau_huu": null
+    }
   }
 ]

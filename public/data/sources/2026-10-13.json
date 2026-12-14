@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "LVNT4tz1WoE",
+    "title": "Giá sầu riêng hôm nay ngày 13/10/2026: Ổn định tại nhiều địa phương trên cả nước.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=LVNT4tz1WoE",
+    "published_at": "2026-10-13T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 13/10/2026 ghi nhận mức giá sầu Thái loại A khoảng 83.000đ - 85.000đ/kg và loại B (giá xô) khoảng 63.000đ/kg.",
+    "prices": {
+      "ri6_a": 58000,
+      "ri6_b": 58000,
+      "monthong_a": 63000,
+      "monthong_b": 63000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

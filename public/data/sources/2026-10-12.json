@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "2LrfJ9OL13k",
+    "title": "Giá sầu riêng hôm nay ngày 12/10/2026: Sầu Thái loại A cơm chuẩn giá 105.000 đồng/kg",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=2LrfJ9OL13k",
+    "published_at": "2026-10-12T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 12/10/2026: Sầu Thái loại A cơm chuẩn đạt 105.000 đ/kg, các loại sầu Thái và Ri6 biến động theo từng khu vực và tỷ lệ xô vườn.",
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 67000,
+      "monthong_b": 62000,
+      "musang_king": 56000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

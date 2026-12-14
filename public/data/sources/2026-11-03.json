@@ -78,5 +78,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "XPxDP6X8Qd8",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA NGÀY /03/11/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=XPxDP6X8Qd8",
+    "published_at": "2026-11-03T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng đầu vụ nghịch tại miền Tây và các vùng lân cận neo ở mức cao, lượng hàng khan hiếm khiến thương lái đẩy mạnh thu mua.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 90000,
+      "monthong_b": 78000,
+      "musang_king": 100000,
+      "black_thorn": 110000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
   }
 ]

@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "QHN9-61HA1U",
+    "title": "Giá sầu riêng hôm nay ngày 8/10/2026: Thị trường tăng tại nhiều địa phương",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=QHN9-61HA1U",
+    "published_at": "2026-10-08T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng ngày 8/10/2026 ghi nhận xu hướng tăng tại nhiều địa phương, trong đó sầu Thái loại A tăng lên 72.000 - 78.000 đ/kg và Ri6 loại A dao động từ 35.000 - 40.000 đ/kg.",
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

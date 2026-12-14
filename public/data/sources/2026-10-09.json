@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "PTlBL2t3MP8",
+    "title": "Giá sầu riêng hôm nay ngày 9/10/2026: Sầu Thái chạm mốc 100.000 đồng/kg.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=PTlBL2t3MP8",
+    "published_at": "2026-10-09T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng ngày 09/10/2026 ghi nhận sầu Thái loại A chạm mốc 100.000 đ/kg, sầu Ri6 ổn định ở mức 55.000 - 70.000 đ/kg tùy loại.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 83000,
+      "monthong_b": 78000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

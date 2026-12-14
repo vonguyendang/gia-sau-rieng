@@ -18,5 +18,45 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "tsGNIuzB43c",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY CHỦ NHẬT NGÀY /01/11/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=tsGNIuzB43c",
+    "published_at": "2026-11-01T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 01/11/2026 tại Miền Tây và các vùng lân cận. Giá Ri6 xô loại B khoảng 68.000đ/kg, loại A 83.000đ/kg; Sầu Thái xô loại B khoảng 77.000đ/kg, loại A 92.000đ/kg.",
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 68000,
+      "monthong_a": 82000,
+      "monthong_b": 77000,
+      "musang_king": 120000,
+      "black_thorn": 108000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "2ZZJLQfILp8",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY CHỦ NHẬT NGÀY /01/11/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=2ZZJLQfILp8",
+    "published_at": "2026-11-01T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Bản tin cập nhật giá sầu riêng ngày 01/11/2026 ghi nhận mức giá tại Miền Tây và các vùng lân cận tiếp tục duy trì đà tăng cao. Ri6 loại A từ 83.000đ, loại B từ 68.000đ; Thái loại A từ 95.000đ, loại B từ 75.000đ.",
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 68000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 110000,
+      "black_thorn": 130000,
+      "chuong_bo": 45000,
+      "sau_huu": null
+    }
   }
 ]

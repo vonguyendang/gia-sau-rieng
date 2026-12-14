@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "SvFDmWUOvYM",
+    "title": "Giá sầu riêng hôm nay ngày 10/10/2026: Sầu riêng Ri6 miền Tây đạt mốc 70.000 đồng/kg.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=SvFDmWUOvYM",
+    "published_at": "2026-10-10T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng ngày 10/10/2026: Sầu riêng Ri6 miền Tây đạt 70.000đ/kg, sầu Thái loại A dao động quanh mức 80.000đ/kg.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 70000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
