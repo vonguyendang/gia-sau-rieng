@@ -152,5 +152,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Sức mua tăng mạnh, nhu cầu xuất khẩu cao trong khi nguồn cung khan hiếm giúp giá sầu riêng neo ở mức kỷ lục."
+  },
+  {
+    "video_id": "8hnr0Ou9e_s",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI NGÀY /14/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=8hnr0Ou9e_s",
+    "published_at": "2026-12-14T16:00:16+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 14/12/2026 ghi nhận mức giá duy trì ổn định ở vùng đỉnh cao, Ri6 từ 68-83k/kg, Thái từ 90-120k/kg.",
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 68000,
+      "monthong_a": 95000,
+      "monthong_b": 90000,
+      "musang_king": 130000,
+      "black_thorn": 150000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Kho đang gom hàng đi Trung Quốc và tiêu thụ cuối năm, nguồn cung khan hiếm nên giá sầu riêng tiếp tục duy trì ở mức cao kỷ lục."
   }
 ]
