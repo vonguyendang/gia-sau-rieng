@@ -158,5 +158,25 @@
       "chuong_bo": 50000,
       "sau_huu": 60000
     }
+  },
+  {
+    "video_id": "UI4p4xKqk0w",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY NGÀY /28/11/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=UI4p4xKqk0w",
+    "published_at": "2026-11-28T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều ngày 28/11/2026 ghi nhận mức tăng mạnh ở nhiều giống, đặc biệt là sầu riêng Thái và Black Thorn do nguồn cung khan hiếm.",
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 70000,
+      "monthong_a": 125000,
+      "monthong_b": 120000,
+      "musang_king": 130000,
+      "black_thorn": 160000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
   }
 ]

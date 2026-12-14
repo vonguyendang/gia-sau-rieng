@@ -60,5 +60,25 @@
       "chuong_bo": 40000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "hhvUc4zYiUw",
+    "title": "giá sầu riêng kho gia việt 31/10 #shorts",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=hhvUc4zYiUw",
+    "published_at": "2026-10-31T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Kho gia việt cập nhật giá sầu riêng Thái (Monthong) ngày 31/10 với mức giá thu mua 91.000 đ/kg.",
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": 91000,
+      "monthong_b": 91000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

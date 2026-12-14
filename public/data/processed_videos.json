@@ -4115,9 +4115,19 @@
   "irqmo_U5BXs": {
     "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
     "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA NGÀY /17/11/2026|Giải Trí Miền Tây",
-    "processed_at": "2026-11-21T07:56:26.610072+07:00",
-    "has_transcript": false,
-    "is_price_video": false
+    "processed_at": "2026-12-15T02:27:54.627302+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 53000,
+      "ri6_b": 48000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 128000,
+      "black_thorn": 130000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
   },
   "YLkKRoZ2WBs": {
     "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
@@ -4228,9 +4238,19 @@
   "_CC8yI6fDOg": {
     "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
     "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /18/11/2026|Giải Trí Miền Tây",
-    "processed_at": "2026-11-22T06:50:17.210971+07:00",
-    "has_transcript": false,
-    "is_price_video": false
+    "processed_at": "2026-12-15T02:27:29.889886+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 53000,
+      "ri6_b": 48000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 128000,
+      "black_thorn": 130000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
   },
   "aGp18KqAntw": {
     "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
@@ -10785,10 +10805,19 @@
   "UI4p4xKqk0w": {
     "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
     "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY NGÀY /28/11/2026|Giải Trí Miền Tây",
-    "processed_at": "2026-12-01T02:16:02.919538+07:00",
-    "has_transcript": null,
-    "transcript_retries": 2,
-    "is_price_video": false
+    "processed_at": "2026-12-15T02:27:03.321005+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 70000,
+      "monthong_a": 125000,
+      "monthong_b": 120000,
+      "musang_king": 130000,
+      "black_thorn": 160000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
   },
   "fonuNxMzrg4": {
     "channel_id": "UCzfqlsxE_qx7YWT8Q7836IA",
@@ -11442,10 +11471,19 @@
   "mrs5Aa4cJUQ": {
     "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
     "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI NGÀY /30/11/2026|Giải Trí Miền Tây",
-    "processed_at": "2026-12-01T04:24:20.782503+07:00",
-    "has_transcript": null,
-    "transcript_retries": 2,
-    "is_price_video": false
+    "processed_at": "2026-12-15T02:26:38.453375+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 105000,
+      "monthong_b": 97000,
+      "musang_king": 110000,
+      "black_thorn": 130000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    }
   },
   "rlyrOay4eRg": {
     "channel_id": "UCFuTqN6ubcdekDcTa64Dk-g",
@@ -11949,10 +11987,19 @@
   "kAammjTxedg": {
     "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
     "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA NGÀY /01/12/2026|Giải Trí Miền Tây",
-    "processed_at": "2026-12-01T19:26:31.440297+07:00",
-    "has_transcript": false,
-    "transcript_retries": 2,
-    "is_price_video": false
+    "processed_at": "2026-12-15T02:24:37.565693+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 107000,
+      "monthong_b": 100000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 53000,
+      "sau_huu": 65000
+    }
   },
   "7yPf8k8eEDM": {
     "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
@@ -27167,5 +27214,107 @@
     "processed_at": "2026-12-14T19:04:17.774843+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "hhvUc4zYiUw": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng kho gia việt 31/10 #shorts",
+    "processed_at": "2026-12-15T02:19:27.528036+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": 91000,
+      "monthong_b": 91000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "iSQrGiJYbXE": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "lái mua sầu riêng cơm chuẩn giá 40k , cái kết bị đuổi",
+    "processed_at": "2026-12-15T02:19:50.744626+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 65000,
+      "monthong_a": 70000,
+      "monthong_b": 70000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "DiQ87Gv-Teg": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "lái sầu riêng tung tin là sầu chung , sầu riêng xuất khẩu tq",
+    "processed_at": "2026-12-15T02:20:18.037287+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 140000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "3EkDN6HAJxc": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay sầu riêng miền tây tăng giá",
+    "processed_at": "2026-12-15T02:20:37.057944+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 71000,
+      "ri6_b": 86000,
+      "monthong_a": 75000,
+      "monthong_b": 95000,
+      "musang_king": 110000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "RsYN7OVPcsY": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "driving durian herd in the western region #garden #saurieng",
+    "processed_at": "2026-12-15T02:20:49.983145+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 65000,
+      "monthong_a": null,
+      "monthong_b": null,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "NjWbSoouVDU": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "Latest price at Gia Viet warehouse #saurieng #shorts",
+    "processed_at": "2026-12-15T02:21:11.550930+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": 102000,
+      "monthong_b": 102000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }

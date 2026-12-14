@@ -152,5 +152,25 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Nguồn cung trong nước và Thái Lan khan hiếm trong khi sức mua tại chợ biên giới và xưởng chế biến cao, dự báo giá duy trì vùng cao và vững chắc."
+  },
+  {
+    "video_id": "kAammjTxedg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA NGÀY /01/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=kAammjTxedg",
+    "published_at": "2026-12-01T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều ngày 01/12/2026 ghi nhận mức tăng sốt, đặc biệt là sầu riêng Thái và các dòng đặc sản tại miền Tây khi nhu cầu xuất khẩu tăng mạnh đầu tháng 12.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 107000,
+      "monthong_b": 100000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 53000,
+      "sau_huu": 65000
+    }
   }
 ]

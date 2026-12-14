@@ -138,5 +138,25 @@
       "chuong_bo": 50000,
       "sau_huu": 53000
     }
+  },
+  {
+    "video_id": "_CC8yI6fDOg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /18/11/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=_CC8yI6fDOg",
+    "published_at": "2026-11-18T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng sáng ngày 18/11/2026 tại các khu vực Miền Tây, Miền Đông và Tây Nguyên. Thị trường duy trì đà tăng giá tốt với các giống Ri6, Thái, Musang King và Black Thorn.",
+    "prices": {
+      "ri6_a": 53000,
+      "ri6_b": 48000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 128000,
+      "black_thorn": 130000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
   }
 ]

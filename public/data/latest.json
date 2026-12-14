@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T19:04:43.883079+07:00",
+  "last_updated": "2026-12-15T02:27:54.645697+07:00",
   "latest_day": "2026-12-15",
   "available_days": [
     "2026-12-15",
@@ -1055,7 +1055,7 @@
           "sau_huu": 60000
         }
       },
-      "source_count": 7,
+      "source_count": 8,
       "sources": []
     },
     "2026-11-30": {
@@ -1104,7 +1104,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 8,
+      "source_count": 9,
       "sources": []
     },
     "2026-11-29": {
@@ -1202,7 +1202,7 @@
           "sau_huu": 60000
         }
       },
-      "source_count": 8,
+      "source_count": 9,
       "sources": []
     },
     "2026-11-27": {
@@ -1692,7 +1692,7 @@
           "sau_huu": 55000
         }
       },
-      "source_count": 7,
+      "source_count": 8,
       "sources": []
     },
     "2026-11-17": {
@@ -1741,7 +1741,7 @@
           "sau_huu": 55000
         }
       },
-      "source_count": 6,
+      "source_count": 7,
       "sources": []
     },
     "2026-11-16": {
@@ -2532,8 +2532,8 @@
       "daily_average": {
         "ri6_a": 69333,
         "ri6_b": 67000,
-        "monthong_a": 77333,
-        "monthong_b": 73333,
+        "monthong_a": 80750,
+        "monthong_b": 77750,
         "musang_king": 116000,
         "black_thorn": 132500,
         "chuong_bo": 45000,
@@ -2544,8 +2544,8 @@
           "name": "Miền Tây",
           "ri6_a": 69333,
           "ri6_b": 67000,
-          "monthong_a": 77333,
-          "monthong_b": 73333,
+          "monthong_a": 80750,
+          "monthong_b": 77750,
           "musang_king": 116000,
           "black_thorn": 132500,
           "chuong_bo": 45000,
@@ -2555,8 +2555,8 @@
           "name": "Miền Đông",
           "ri6_a": 66000,
           "ri6_b": 64000,
-          "monthong_a": 73000,
-          "monthong_b": 70000,
+          "monthong_a": 77000,
+          "monthong_b": 74000,
           "musang_king": 110000,
           "black_thorn": 126000,
           "chuong_bo": 43000,
@@ -2566,15 +2566,15 @@
           "name": "Tây Nguyên",
           "ri6_a": 59000,
           "ri6_b": 57000,
-          "monthong_a": 85000,
-          "monthong_b": 81000,
+          "monthong_a": 89000,
+          "monthong_b": 86000,
           "musang_king": 128000,
           "black_thorn": 132000,
           "chuong_bo": 45000,
           "sau_huu": null
         }
       },
-      "source_count": 3,
+      "source_count": 4,
       "sources": []
     },
     "2026-10-30": {

@@ -174,5 +174,25 @@
     },
     "market_sentiment": "chua_ro",
     "forecast_notes": "Video cập nhật giá thu mua tại kho Gia Việt cho sầu riêng Thái và Musang King."
+  },
+  {
+    "video_id": "mrs5Aa4cJUQ",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI NGÀY /30/11/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=mrs5Aa4cJUQ",
+    "published_at": "2026-11-30T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng cắt xô tại vườn Miền Tây neo ở mức cao: Ri6 xô đạt 55.000 - 60.000 đ/kg, Thái xô 97.000 - 105.000 đ/kg, các dòng Black Thorn và Musang King tiếp tục lập đỉnh mới.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 105000,
+      "monthong_b": 97000,
+      "musang_king": 110000,
+      "black_thorn": 130000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    }
   }
 ]
