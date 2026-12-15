@@ -18,5 +18,25 @@
       "chuong_bo": 50000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "fmedxEdBqUE",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /26/08/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=fmedxEdBqUE",
+    "published_at": "2026-08-26T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng sáng ngày 26/08/2026 ghi nhận Ri6 xô miền Tây dao động 23.000 - 25.000 đ/kg, Thái xô miền Tây từ 45.000 - 50.000 đ/kg. Các kho tại Đăk Lăk cập nhật đa dạng phân loại với Thái xô từ 42.000 đến 85.000 đ/kg tùy mẫu.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": 45000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

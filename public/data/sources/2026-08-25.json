@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "gAabFX_5QYU",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA NGÀY /25/08/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=gAabFX_5QYU",
+    "published_at": "2026-08-25T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng tại các khu vực Miền Tây, Tây Nguyên và Đông Nam Bộ với nhiều mức giá phong phú theo từng loại trái.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 45000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T10:02:51.834908+07:00",
+  "last_updated": "2026-12-15T12:10:25.717126+07:00",
   "latest_day": "2026-12-15",
   "available_days": [
     "2026-12-15",
@@ -5124,8 +5124,8 @@
       "daily_average": {
         "ri6_a": 25000,
         "ri6_b": 20000,
-        "monthong_a": 65000,
-        "monthong_b": 60000,
+        "monthong_a": 74000,
+        "monthong_b": 71500,
         "musang_king": null,
         "black_thorn": null,
         "chuong_bo": null,
@@ -5136,8 +5136,8 @@
           "name": "Miền Tây",
           "ri6_a": 26000,
           "ri6_b": 21000,
-          "monthong_a": 65000,
-          "monthong_b": 60000,
+          "monthong_a": 83000,
+          "monthong_b": 83000,
           "musang_king": null,
           "black_thorn": null,
           "chuong_bo": null,
@@ -5147,8 +5147,8 @@
           "name": "Miền Đông",
           "ri6_a": 24000,
           "ri6_b": 19000,
-          "monthong_a": 62000,
-          "monthong_b": 57000,
+          "monthong_a": 70000,
+          "monthong_b": 68000,
           "musang_king": null,
           "black_thorn": null,
           "chuong_bo": null,
@@ -5166,7 +5166,7 @@
           "sau_huu": null
         }
       },
-      "source_count": 1,
+      "source_count": 2,
       "sources": []
     },
     "2026-09-05": {
@@ -5516,8 +5516,8 @@
       "daily_average": {
         "ri6_a": 25000,
         "ri6_b": 23000,
-        "monthong_a": 50000,
-        "monthong_b": 45000,
+        "monthong_a": 55000,
+        "monthong_b": 50000,
         "musang_king": 45000,
         "black_thorn": null,
         "chuong_bo": null,
@@ -5528,8 +5528,8 @@
           "name": "Miền Tây",
           "ri6_a": 25000,
           "ri6_b": 23000,
-          "monthong_a": 50000,
-          "monthong_b": 45000,
+          "monthong_a": 55000,
+          "monthong_b": 50000,
           "musang_king": 45000,
           "black_thorn": null,
           "chuong_bo": null,
@@ -5539,8 +5539,8 @@
           "name": "Miền Đông",
           "ri6_a": 24000,
           "ri6_b": 22000,
-          "monthong_a": 48000,
-          "monthong_b": 43000,
+          "monthong_a": 52000,
+          "monthong_b": 48000,
           "musang_king": 43000,
           "black_thorn": null,
           "chuong_bo": null,
@@ -5550,15 +5550,15 @@
           "name": "Tây Nguyên",
           "ri6_a": 21000,
           "ri6_b": 20000,
-          "monthong_a": 55000,
-          "monthong_b": 50000,
+          "monthong_a": 61000,
+          "monthong_b": 55000,
           "musang_king": 50000,
           "black_thorn": null,
           "chuong_bo": null,
           "sau_huu": null
         }
       },
-      "source_count": 1,
+      "source_count": 2,
       "sources": []
     },
     "2026-08-28": {
@@ -5663,8 +5663,8 @@
       "daily_average": {
         "ri6_a": 25000,
         "ri6_b": 23000,
-        "monthong_a": 80000,
-        "monthong_b": 70000,
+        "monthong_a": 65000,
+        "monthong_b": 57500,
         "musang_king": 45000,
         "black_thorn": 80000,
         "chuong_bo": 50000,
@@ -5675,8 +5675,8 @@
           "name": "Miền Tây",
           "ri6_a": 25000,
           "ri6_b": 23000,
-          "monthong_a": 80000,
-          "monthong_b": 70000,
+          "monthong_a": 65000,
+          "monthong_b": 57500,
           "musang_king": 45000,
           "black_thorn": 80000,
           "chuong_bo": 50000,
@@ -5686,8 +5686,8 @@
           "name": "Miền Đông",
           "ri6_a": 24000,
           "ri6_b": 22000,
-          "monthong_a": 76000,
-          "monthong_b": 66000,
+          "monthong_a": 62000,
+          "monthong_b": 55000,
           "musang_king": 43000,
           "black_thorn": 76000,
           "chuong_bo": 48000,
@@ -5697,15 +5697,15 @@
           "name": "Tây Nguyên",
           "ri6_a": 21000,
           "ri6_b": 20000,
-          "monthong_a": 88000,
-          "monthong_b": 77000,
+          "monthong_a": 72000,
+          "monthong_b": 63000,
           "musang_king": 50000,
           "black_thorn": 80000,
           "chuong_bo": 50000,
           "sau_huu": null
         }
       },
-      "source_count": 1,
+      "source_count": 2,
       "sources": []
     },
     "2026-08-25": {
@@ -5754,7 +5754,7 @@
           "sau_huu": null
         }
       },
-      "source_count": 1,
+      "source_count": 2,
       "sources": []
     },
     "2026-08-24": {

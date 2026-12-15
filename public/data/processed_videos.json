@@ -27552,5 +27552,98 @@
     "processed_at": "2026-12-15T10:02:25.853540+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "F3Jtw9cevrQ": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "Farmers abandon rice to grow durian, extremely good #garden #saurieng",
+    "processed_at": "2026-12-15T12:06:25.760488+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "GwqdhVYyB6I": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "Giá sầu riêng hôm nay giá kho đạt mức 120k mẫu đài",
+    "processed_at": "2026-12-15T12:06:51.020744+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "O6d4CHYsrX0": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "Gia Viet durian warehouse, price 7/9 #garden #saurieng",
+    "processed_at": "2026-12-15T12:07:07.005052+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": 83000,
+      "monthong_b": 83000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "-oj2WPBweBw": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BẢY NGÀY /29/08/2026| Giải Trí Miền Tây",
+    "processed_at": "2026-12-15T12:09:35.626555+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 45000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "fmedxEdBqUE": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /26/08/2026| Giải Trí Miền Tây",
+    "processed_at": "2026-12-15T12:09:58.298982+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": 45000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "gAabFX_5QYU": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA NGÀY /25/08/2026| Giải Trí Miền Tây",
+    "processed_at": "2026-12-15T12:10:25.693303+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 23000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 45000,
+      "black_thorn": 80000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }
