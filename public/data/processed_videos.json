@@ -28116,5 +28116,89 @@
     "processed_at": "2026-12-15T19:03:11.576790+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "lyFUIkgaO-I": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "This is the ultimate durian catching game #videoviral #saurieng",
+    "processed_at": "2026-12-16T02:19:40.118460+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "PYEFEVczvbY": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "kho sầu riêng vân anh có gai là có tiền #videoviral",
+    "processed_at": "2026-12-16T02:20:02.395059+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "IU50dfN63d0": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "Gia Viet durian warehouse has good price #saurieng #fypシ",
+    "processed_at": "2026-12-16T02:20:20.480027+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": 88000,
+      "monthong_b": 88000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "DQtE794VhYE": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "Gia Viet durian warehouse price increase #videoviral #saurieng",
+    "processed_at": "2026-12-16T02:20:32.683970+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": 89000,
+      "monthong_b": 89000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "SzKWB1E59Vs": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "Sầu riêng tây nguyên ngon hơn miền tây sao",
+    "processed_at": "2026-12-16T02:22:12.955060+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": null,
+      "monthong_b": null,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "EQDB2WqDHOY": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "Trung Kien durian warehouse #videoviral #saurieng",
+    "processed_at": "2026-12-16T02:22:39.242149+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 62000,
+      "ri6_b": 62000,
+      "monthong_a": 78000,
+      "monthong_b": 78000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }
