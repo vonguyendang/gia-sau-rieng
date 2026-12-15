@@ -1,0 +1,22 @@
+[
+  {
+    "video_id": "NOh2UpHUUD8",
+    "title": "Giá sầu riêng hôm nay 11/1/2026 nhiều tin đồn sầu riêng bất ổn",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=NOh2UpHUUD8",
+    "published_at": "2026-01-11T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật giá sầu riêng tại vườn ở khu vực Miền Tây với Ri6 loại B khoảng 60.000 đ/kg, Thái loại B khoảng 90.000 đ/kg và bác bỏ các tin đồn thất thiệt về việc kho đóng cửa hay giá sầu riêng rớt mạnh.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 60000,
+      "monthong_a": 90000,
+      "monthong_b": 90000,
+      "musang_king": 80000,
+      "black_thorn": null,
+      "chuong_bo": 54000,
+      "sau_huu": null
+    }
+  }
+]

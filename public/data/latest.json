@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T15:02:46.541185+07:00",
+  "last_updated": "2026-12-15T15:19:25.206407+07:00",
   "latest_day": "2026-12-15",
   "available_days": [
     "2026-12-15",
@@ -253,7 +253,8 @@
     "2026-02-24",
     "2026-02-21",
     "2026-02-14",
-    "2026-02-12"
+    "2026-02-12",
+    "2026-01-11"
   ],
   "days": {
     "2026-12-15": {
@@ -12775,6 +12776,55 @@
           "musang_king": 110000,
           "black_thorn": null,
           "chuong_bo": 57000,
+          "sau_huu": null
+        }
+      },
+      "source_count": 1,
+      "sources": []
+    },
+    "2026-01-11": {
+      "daily_average": {
+        "ri6_a": 60000,
+        "ri6_b": 60000,
+        "monthong_a": 90000,
+        "monthong_b": 90000,
+        "musang_king": 80000,
+        "black_thorn": null,
+        "chuong_bo": 54000,
+        "sau_huu": null
+      },
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 60000,
+          "ri6_b": 60000,
+          "monthong_a": 90000,
+          "monthong_b": 90000,
+          "musang_king": 80000,
+          "black_thorn": null,
+          "chuong_bo": 54000,
+          "sau_huu": null
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 57000,
+          "ri6_b": 57000,
+          "monthong_a": 86000,
+          "monthong_b": 86000,
+          "musang_king": 76000,
+          "black_thorn": null,
+          "chuong_bo": 51000,
+          "sau_huu": null
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 51000,
+          "ri6_b": 51000,
+          "monthong_a": 99000,
+          "monthong_b": 99000,
+          "musang_king": 88000,
+          "black_thorn": null,
+          "chuong_bo": 54000,
           "sau_huu": null
         }
       },

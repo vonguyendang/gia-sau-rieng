@@ -1,6 +1,75 @@
 {
-  "last_updated": "2026-12-15T15:02:46.541185+07:00",
+  "last_updated": "2026-12-15T15:19:25.206407+07:00",
   "days": {
+    "2026-01-11": {
+      "daily_average": {
+        "ri6_a": 60000,
+        "ri6_b": 60000,
+        "monthong_a": 90000,
+        "monthong_b": 90000,
+        "musang_king": 80000,
+        "black_thorn": null,
+        "chuong_bo": 54000,
+        "sau_huu": null
+      },
+      "sources": [
+        {
+          "video_id": "NOh2UpHUUD8",
+          "title": "Giá sầu riêng hôm nay 11/1/2026 nhiều tin đồn sầu riêng bất ổn",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/watch?v=NOh2UpHUUD8",
+          "published_at": "2026-01-11T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Video cập nhật giá sầu riêng tại vườn ở khu vực Miền Tây với Ri6 loại B khoảng 60.000 đ/kg, Thái loại B khoảng 90.000 đ/kg và bác bỏ các tin đồn thất thiệt về việc kho đóng cửa hay giá sầu riêng rớt mạnh.",
+          "prices": {
+            "ri6_a": 60000,
+            "ri6_b": 60000,
+            "monthong_a": 90000,
+            "monthong_b": 90000,
+            "musang_king": 80000,
+            "black_thorn": null,
+            "chuong_bo": 54000,
+            "sau_huu": null
+          }
+        }
+      ],
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 60000,
+          "ri6_b": 60000,
+          "monthong_a": 90000,
+          "monthong_b": 90000,
+          "musang_king": 80000,
+          "black_thorn": null,
+          "chuong_bo": 54000,
+          "sau_huu": null
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 57000,
+          "ri6_b": 57000,
+          "monthong_a": 86000,
+          "monthong_b": 86000,
+          "musang_king": 76000,
+          "black_thorn": null,
+          "chuong_bo": 51000,
+          "sau_huu": null
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 51000,
+          "ri6_b": 51000,
+          "monthong_a": 99000,
+          "monthong_b": 99000,
+          "musang_king": 88000,
+          "black_thorn": null,
+          "chuong_bo": 54000,
+          "sau_huu": null
+        }
+      }
+    },
     "2026-02-12": {
       "daily_average": {
         "ri6_a": 68000,

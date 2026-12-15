@@ -27797,5 +27797,98 @@
       "sau_huu": 65000
     },
     "market_sentiment": "tang"
+  },
+  "H1yEu8szSFY": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "tình hình giá sầu riêng hôm nay #videoviral",
+    "processed_at": "2026-12-15T15:18:47.198967+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 75000,
+      "ri6_b": 75000,
+      "monthong_a": 110000,
+      "monthong_b": 108000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "tCGgvkQLWJo": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "tình hình sầu riêng giá đang trầm trầm, thị trường sầu riêng",
+    "processed_at": "2026-12-15T15:19:00.124008+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 58000,
+      "ri6_b": 57000,
+      "monthong_a": 90000,
+      "monthong_b": 86000,
+      "musang_king": 85000,
+      "black_thorn": null,
+      "chuong_bo": 55000,
+      "sau_huu": null
+    }
+  },
+  "NOh2UpHUUD8": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "Giá sầu riêng hôm nay 11/1/2026 nhiều tin đồn sầu riêng bất ổn",
+    "processed_at": "2026-12-15T15:19:25.191101+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 60000,
+      "monthong_a": 90000,
+      "monthong_b": 90000,
+      "musang_king": 80000,
+      "black_thorn": null,
+      "chuong_bo": 54000,
+      "sau_huu": null
+    }
+  },
+  "lechj5ogLxI": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng tại kho gia việt mới nhất #videoviral",
+    "processed_at": "2026-12-15T15:19:39.733285+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 73000,
+      "monthong_a": 108000,
+      "monthong_b": 108000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "4y_Q7bQDizs": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "cưa sầu riêng bỏ vì điều này #videoviral #fyp",
+    "processed_at": "2026-12-15T15:19:49.300171+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "Zt0S96f764w": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng tại kho hồng gấm #tinnong #fyp",
+    "processed_at": "2026-12-15T15:20:04.402456+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 75000,
+      "ri6_b": 70000,
+      "monthong_a": 115000,
+      "monthong_b": 115000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }
