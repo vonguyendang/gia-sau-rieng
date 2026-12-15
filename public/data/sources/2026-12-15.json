@@ -174,5 +174,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Thị trường sầu riêng tiếp tục duy trì mức giá cao kỷ lục do nguồn cung thiếu hụt và sức mua mạnh từ các kho."
+  },
+  {
+    "video_id": "82A0sO6hZEE",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA NGÀY /15/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=82A0sO6hZEE",
+    "published_at": "2026-12-15T16:56:22+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 15/12/2026 tại Miền Tây. Ri6 loại B từ 70.000đ/kg, loại A từ 85.000đ/kg; Thái loại B từ 115.000đ/kg, loại A từ 135.000đ/kg. Thị trường tiếp tục duy trì mức giá cao do cung cầu khan hiếm.",
+    "prices": {
+      "ri6_a": 75000,
+      "ri6_b": 70000,
+      "monthong_a": 120000,
+      "monthong_b": 115000,
+      "musang_king": 135000,
+      "black_thorn": 150000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sức mua tăng mạnh phục vụ cao điểm cuối năm, nguồn cung khan hiếm giúp giá sầu riêng neo ở mức cao."
   }
 ]
