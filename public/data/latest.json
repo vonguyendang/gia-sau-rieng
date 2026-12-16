@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T19:03:39.923870+07:00",
+  "last_updated": "2026-12-16T07:42:53.022095+07:00",
   "latest_day": "2026-12-16",
   "available_days": [
     "2026-12-16",
@@ -304,7 +304,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         {
           "video_id": "5boLU8rcUYk",
@@ -371,6 +371,28 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Thị trường đang có sức mua tốt, dự báo giá sầu riêng sẽ tiếp tục ổn định trong những ngày tới."
+        },
+        {
+          "video_id": "jhFWA0XbBnw",
+          "title": "Giá Sầu Riêng Hôm Nay 16/12/2026: Ri6 Tăng Giá, Black Thorn Bất Ngờ Giảm!",
+          "channel_name": "VTC Nông Nghiệp Xanh",
+          "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+          "video_url": "https://www.youtube.com/watch?v=jhFWA0XbBnw",
+          "published_at": "2026-12-16T07:23:08+07:00",
+          "region": "Chung",
+          "summary": "Cập nhật giá sầu riêng ngày 16/12/2026 cho thấy sự phân hóa rõ rệt giữa các giống và khu vực. Ri6 tăng nhẹ, Thái duy trì mức giá cao, trong khi Black Thorn giảm nhẹ.",
+          "prices": {
+            "ri6_a": 76000,
+            "ri6_b": 71000,
+            "monthong_a": 125000,
+            "monthong_b": 120000,
+            "musang_king": 125000,
+            "black_thorn": 135000,
+            "chuong_bo": null,
+            "sau_huu": null
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Sầu riêng Ri6 ghi nhận tín hiệu tăng giá nhẹ tại miền Tây, trong khi dòng sầu riêng cao cấp như Black Thorn điều chỉnh giảm nhẹ."
         }
       ]
     },
