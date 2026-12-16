@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T10:49:42.297913+07:00",
+  "last_updated": "2026-12-16T15:02:19.939064+07:00",
   "latest_day": "2026-12-16",
   "available_days": [
     "2026-12-16",
@@ -304,7 +304,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         {
           "video_id": "5boLU8rcUYk",
@@ -435,6 +435,28 @@
             "chuong_bo": 50000,
             "sau_huu": 55000
           }
+        },
+        {
+          "video_id": "0TcJl3a8gU8",
+          "title": "giá sầu riêng trưa nay ngày 16/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=0TcJl3a8gU8",
+          "published_at": "2026-12-16T12:01:25+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng trưa ngày 16/12/2026 tại miền Tây và các vùng lân cận. Giá Ri6 xô từ 68.000 - 70.000 đ/kg, Thái từ 110.000 - 115.000 đ/kg.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 68000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Nguồn cung sầu riêng khan hiếm, giá tiếp tục duy trì ổn định ở mức cao."
         }
       ]
     },
