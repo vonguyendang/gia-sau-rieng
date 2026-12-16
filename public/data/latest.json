@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T10:01:59.743389+07:00",
+  "last_updated": "2026-12-16T10:49:42.297913+07:00",
   "latest_day": "2026-12-16",
   "available_days": [
     "2026-12-16",
@@ -304,7 +304,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         {
           "video_id": "5boLU8rcUYk",
@@ -415,6 +415,26 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Giá sầu riêng các loại ổn định tại kho khu vực miền Tây."
+        },
+        {
+          "video_id": "MtcjUNZClk8",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /16/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=MtcjUNZClk8",
+          "published_at": "2026-12-16T10:17:23+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng sáng ngày 16/12/2026 tiếp tục duy trì mức cao kỷ lục ở cả Miền Tây, Miền Đông và Tây Nguyên. Ri6 loại A dao động từ 84.000 - 85.000đ/kg, loại B (giá xô) từ 69.000đ/kg; sầu Thái loại A từ 128.000 - 135.000đ/kg, loại B (giá xô) từ 110.000đ/kg.",
+          "prices": {
+            "ri6_a": 74000,
+            "ri6_b": 69000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 115000,
+            "black_thorn": 125000,
+            "chuong_bo": 50000,
+            "sau_huu": 55000
+          }
         }
       ]
     },

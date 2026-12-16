@@ -28364,5 +28364,22 @@
     "processed_at": "2026-12-16T10:01:39.029104+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "MtcjUNZClk8": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /16/12/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-16T10:49:42.273069+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 74000,
+      "ri6_b": 69000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 125000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
   }
 }
