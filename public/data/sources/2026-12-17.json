@@ -1,0 +1,68 @@
+[
+  {
+    "video_id": "G8MBgcTXy4g",
+    "title": "giá sầu riêng hôm nay ngày 17/12/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=G8MBgcTXy4g",
+    "published_at": "2026-12-16T16:39:38+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng ngày 17/12/2026 tại Miền Tây: Ri6 xô 68k-70k, Thái xô 110k-115k, Musang King 115k, Black Thorn 135k, Chuồng Bò 50k-53k, Sáu Hữu 60k-65k.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 68000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 53000,
+      "sau_huu": 65000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Nguồn cung khan hiếm, nhu cầu thu mua xuất khẩu cao giúp giá sầu riêng duy trì ở mức kỷ lục và có thể tăng thêm."
+  },
+  {
+    "video_id": "U5r4dmQTP9Q",
+    "title": "Giá sầu riêng hôm nay 17/12/2026 giá sầu riêng miền tây, giá sầu riêng mới nhất",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=U5r4dmQTP9Q",
+    "published_at": "2026-12-16T16:40:14+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng tại vườn Miền Tây ổn định: Ri6 xô từ 62.000 - 65.000 đ/kg, Thái xô từ 95.000 - 108.000 đ/kg, Black Thorn tại vườn quanh mức 115.000 đ/kg. Các giống Musang King, Chuồng Bò, Sáu Hữu quy đổi theo giá xô loại B tại các vựa Cái Bè - Cai Lậy.",
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 62000,
+      "monthong_a": 100000,
+      "monthong_b": 95000,
+      "musang_king": 115000,
+      "black_thorn": 115000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Giá sầu riêng duy trì xu hướng đi ngang ổn định suốt cả tuần qua tại khu vực Miền Tây."
+  },
+  {
+    "video_id": "7EpeCIBEbWc",
+    "title": "Giá sầu riêng hôm nay ngày 17/12/2026, thị trường sầu riêng, sầu riêng miền tây",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=7EpeCIBEbWc",
+    "published_at": "2026-12-16T18:05:15+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng ngày 17/12 tại khu vực Cai Lậy, Cái Bè (Tiền Giang) ghi nhận mức cao. Giá xô tại vườn quy đổi theo hàng B cho Thái dao động từ 110.000 - 120.000 đ/kg, Ri6 xô khoảng 69.000 đ/kg, Black Thorn 133.000 đ/kg, Musang King 115.000 đ/kg và Chuồng Bò 49.000 đ/kg.",
+    "prices": {
+      "ri6_a": 69000,
+      "ri6_b": 69000,
+      "monthong_a": 120000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 133000,
+      "chuong_bo": 49000,
+      "sau_huu": null
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Thị trường thu mua tại Tiền Giang duy trì tích cực ở mức giá cao, đặc biệt hút hàng đối với giống Monthong đẹp và Black Thorn."
+  }
+]
