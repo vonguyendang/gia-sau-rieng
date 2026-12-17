@@ -42,5 +42,25 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Giá sầu riêng ổn định, có giảm nhẹ một chút vào dịp Tết âm lịch nhưng không ảnh hưởng nhiều."
+  },
+  {
+    "video_id": "2jNQpBnq__8",
+    "title": "Giá sầu riêng hôm nay ngày 18/12/2026 , thị trường sầu riêng, sầu riêng miền tây",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=2jNQpBnq__8",
+    "published_at": "2026-12-17T20:00:21+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại Cai Lậy và Cái Bè, Tiền Giang. Sầu riêng Thái đẹp 128-130k, Ri6 loại B 67-70k, Chuồng Bò loại B 50k.",
+    "prices": {
+      "ri6_a": 75000,
+      "ri6_b": 70000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
   }
 ]

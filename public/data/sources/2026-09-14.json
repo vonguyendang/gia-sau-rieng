@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "-5Tse0u4ce8",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI NGÀY /14/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=-5Tse0u4ce8",
+    "published_at": "2026-09-14T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng đồng loạt tăng mạnh trên diện rộng ở cả Miền Tây, Miền Đông và Tây Nguyên. Giá Ri6 xô vườn dao động từ 27k - 32k, Thái xô vườn đạt từ 60k - 75k/kg, Musang King đạt 50k - 55k/kg.",
+    "prices": {
+      "ri6_a": 32000,
+      "ri6_b": 27000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": 50000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

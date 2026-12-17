@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "81kLUla3icQ",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY NGÀY /12/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=81kLUla3icQ",
+    "published_at": "2026-09-12T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng cắt xô tại vườn khu vực Miền Tây ghi nhận xu hướng tăng: Ri6 xô dao động từ 25.000 - 27.000 đ/kg, Thái xô đạt 50.000 - 55.000 đ/kg và Musang King xô từ 45.000 - 50.000 đ/kg.",
+    "prices": {
+      "ri6_a": 27000,
+      "ri6_b": 25000,
+      "monthong_a": 55000,
+      "monthong_b": 50000,
+      "musang_king": 50000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

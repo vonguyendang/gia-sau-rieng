@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "hOYnYw6sjXg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY CHỦ NHẬT NGÀY /13/09/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=hOYnYw6sjXg",
+    "published_at": "2026-09-13T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều ngày 13/09/2026 tại Miền Tây ghi nhận xu hướng tăng: Sầu Thái xô 55.000 - 60.000 đ/kg, Ri6 xô 25.000 - 27.000 đ/kg, Musang King giữ ổn định ở mức 50.000 đ/kg.",
+    "prices": {
+      "ri6_a": 27000,
+      "ri6_b": 25000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 50000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
