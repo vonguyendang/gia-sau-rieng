@@ -1,0 +1,46 @@
+[
+  {
+    "video_id": "5VtYt1Iar1g",
+    "title": "giá sầu riêng hôm nay ngày 18/12/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=5VtYt1Iar1g",
+    "published_at": "2026-12-17T15:34:31+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng cắt xô tại vườn ngày 18/12/2026 tại Miền Tây. Ri6 xô từ 68.000 - 70.000 đ/kg, Thái xô từ 110.000 - 115.000 đ/kg, cùng các giống đặc sản duy trì mức giá rất cao do nguồn cung khan hiếm.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 68000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 53000,
+      "sau_huu": 65000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Nguồn cung sầu riêng khan hiếm trong khi các kho thu mua mạnh để xuất khẩu, dự báo giá tiếp tục giữ ở mức cao hoặc tăng thêm."
+  },
+  {
+    "video_id": "ieKb8Fj5npI",
+    "title": "Giá sầu riêng hôm nay 18/12/2026 giá sầu riêng xô lùa, giá sầu riêng miền tây",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=ieKb8Fj5npI",
+    "published_at": "2026-12-17T16:40:24+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật bảng giá sầu riêng tại các kho (Laika, Minh Dũng, Tân Tân, Thuận Thiện, Tiệp, Lâm Anh, Hoàng Hiệp) ở Miền Tây. Giá Ri6 dao động từ 70.000 đến 87.000 đ/kg, Thái (Monthong) từ 115.000 đến 155.000 đ/kg.",
+    "prices": {
+      "ri6_a": 75000,
+      "ri6_b": 70000,
+      "monthong_a": 120000,
+      "monthong_b": 115000,
+      "musang_king": 140000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Giá sầu riêng ổn định, có giảm nhẹ một chút vào dịp Tết âm lịch nhưng không ảnh hưởng nhiều."
+  }
+]
