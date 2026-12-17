@@ -28660,5 +28660,38 @@
     "processed_at": "2026-12-16T22:37:08.962548+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "nU89LZpR6iQ": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "Đành cưa bỏ sầu riêng thật tiết #videoviral #fyp",
+    "processed_at": "2026-12-17T08:00:10.699153+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "jCiy5ru4GQg": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "trồng sầu riêng mới làm giàu được thôi #videoviral #shortsviral",
+    "processed_at": "2026-12-17T08:00:47.556175+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "nq3bMOjD_XE": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay  lân dưỡng chất, thị trường sầu riêng",
+    "processed_at": "2026-12-17T08:01:29.124128+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 63000,
+      "ri6_b": 58000,
+      "monthong_a": 100000,
+      "monthong_b": 95000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
   }
 }
