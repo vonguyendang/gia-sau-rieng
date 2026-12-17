@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "70e75kD4gco",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ SÁU NGÀY /25/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=70e75kD4gco",
+    "published_at": "2026-09-25T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Thị trường sầu riêng chiều 25/09/2026 ghi nhận sự chững lại và điều chỉnh nhẹ ở một số dòng do ảnh hưởng của thời tiết mưa bão. Ri6 xô vườn Miền Tây dao động từ 45.000 đến 48.000 đ/kg, sầu Thái xô dao động từ 70.000 đến 75.000 đ/kg.",
+    "prices": {
+      "ri6_a": 48000,
+      "ri6_b": 45000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
   }
 ]
