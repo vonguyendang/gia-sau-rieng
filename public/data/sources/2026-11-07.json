@@ -69,5 +69,45 @@
       "chuong_bo": 55000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "GR978Pepgf0",
+    "title": "giá sầu riêng trưa nay ngày 7/11/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=GR978Pepgf0",
+    "published_at": "2026-11-07T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa 7/11/2026 tại Miền Tây, Tây Nguyên và Đông Nam Bộ. Giá sầu riêng có xu hướng giảm nhẹ, Ri6 xô từ 55.000 - 58.000 đ/kg, Thái xô từ 70.000 - 75.000 đ/kg.",
+    "prices": {
+      "ri6_a": 58000,
+      "ri6_b": 55000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 57000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "AeTBzbEVQgU",
+    "title": "giá sầu riêng hôm nay ngày 7/11/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=AeTBzbEVQgU",
+    "published_at": "2026-11-07T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại vườn ngày 7/11/2026: Ri6 miền Tây dao động 55.000 - 60.000 đ/kg, Thái (Monthong) 75.000 - 80.000 đ/kg, Chuồng bò 60.000 đ/kg, Musang King 100.000 - 105.000 đ/kg và Black Thorn 110.000 đ/kg.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 60000,
+      "sau_huu": null
+    }
   }
 ]

@@ -29234,5 +29234,107 @@
     "processed_at": "2026-12-18T00:20:28.176145+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "GR978Pepgf0": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng trưa nay ngày 7/11/2026",
+    "processed_at": "2026-12-18T02:17:07.429976+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 58000,
+      "ri6_b": 55000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 57000,
+      "sau_huu": null
+    }
+  },
+  "AeTBzbEVQgU": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng hôm nay ngày 7/11/2026",
+    "processed_at": "2026-12-18T02:17:42.996656+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 60000,
+      "sau_huu": null
+    }
+  },
+  "6AZJYnyNk6s": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng hôm nay ngày 6/11/2026",
+    "processed_at": "2026-12-18T02:18:09.158874+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 60000,
+      "sau_huu": null
+    }
+  },
+  "8AHMHitAdBI": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng trưa nay ngày 5/11/2026",
+    "processed_at": "2026-12-18T02:18:32.900684+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 60000,
+      "sau_huu": null
+    }
+  },
+  "IiFZvEUkDnk": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng hôm nay ngày 5/11/2026",
+    "processed_at": "2026-12-18T02:19:03.536475+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 55000,
+      "sau_huu": null
+    }
+  },
+  "LEJ6ec8qttY": {
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "title": "giá sầu riêng trưa nay ngày 4/11/2026",
+    "processed_at": "2026-12-18T02:19:32.132531+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 55000,
+      "sau_huu": null
+    }
   }
 }

@@ -60,5 +60,45 @@
     },
     "market_sentiment": "giam",
     "forecast_notes": "Thị trường nghiêng về phía giảm do hàng Thái Đắk Lắk giảm mạnh, cần theo dõi thêm vài phiên về nhịp thu mua của các kho vựa."
+  },
+  {
+    "video_id": "8AHMHitAdBI",
+    "title": "giá sầu riêng trưa nay ngày 5/11/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=8AHMHitAdBI",
+    "published_at": "2026-11-05T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 5/11/2026: Ri6 Miền Tây dao động từ 60.000 - 65.000 đ/kg, Thái từ 75.000 - 80.000 đ/kg, Chuồng Bò 55.000 - 60.000 đ/kg, Musang King 100.000 - 105.000 đ/kg và Black Thorn 110.000 đ/kg.",
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 60000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "IiFZvEUkDnk",
+    "title": "giá sầu riêng hôm nay ngày 5/11/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=IiFZvEUkDnk",
+    "published_at": "2026-11-05T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng ngày 5/11/2026 tại Miền Tây và các khu vực khác: Ri6 xô từ 65.000 - 70.000 đ/kg, Thái xô từ 75.000 - 80.000 đ/kg, Chuồng bò 50.000 - 55.000 đ/kg, Musang King 100.000 - 105.000 đ/kg, Black Thorn 110.000 đ/kg.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 105000,
+      "black_thorn": 110000,
+      "chuong_bo": 55000,
+      "sau_huu": null
+    }
   }
 ]

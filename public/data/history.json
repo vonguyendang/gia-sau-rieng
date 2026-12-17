@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T00:20:53.559578+07:00",
+  "last_updated": "2026-12-18T02:19:32.148694+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -17958,13 +17958,13 @@
     },
     "2026-11-04": {
       "daily_average": {
-        "ri6_a": 67200,
-        "ri6_b": 63600,
-        "monthong_a": 77800,
-        "monthong_b": 74200,
-        "musang_king": 109600,
-        "black_thorn": 126000,
-        "chuong_bo": 53333,
+        "ri6_a": 70000,
+        "ri6_b": 65000,
+        "monthong_a": 80000,
+        "monthong_b": 75000,
+        "musang_king": 105000,
+        "black_thorn": 110000,
+        "chuong_bo": 55000,
         "sau_huu": null
       },
       "sources": [
@@ -18069,29 +18069,49 @@
             "chuong_bo": 60000,
             "sau_huu": null
           }
+        },
+        {
+          "video_id": "LEJ6ec8qttY",
+          "title": "giá sầu riêng trưa nay ngày 4/11/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=LEJ6ec8qttY",
+          "published_at": "2026-11-04T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng trưa ngày 4/11/2026 tại vườn: Ri6 miền Tây từ 65.000 - 70.000 đ/kg, Thái từ 75.000 - 80.000 đ/kg theo tỉ lệ xô 8:2 và 7:3.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 80000,
+            "monthong_b": 75000,
+            "musang_king": 105000,
+            "black_thorn": 110000,
+            "chuong_bo": 55000,
+            "sau_huu": null
+          }
         }
       ],
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 67000,
-          "ri6_b": 63500,
-          "monthong_a": 78000,
-          "monthong_b": 74500,
-          "musang_king": 104500,
-          "black_thorn": 121500,
+          "ri6_a": 70000,
+          "ri6_b": 65000,
+          "monthong_a": 80000,
+          "monthong_b": 75000,
+          "musang_king": 105000,
+          "black_thorn": 110000,
           "chuong_bo": 55000,
           "sau_huu": null
         },
         "miendong": {
           "name": "Miền Đông",
-          "ri6_a": 64000,
-          "ri6_b": 60000,
-          "monthong_a": 74000,
-          "monthong_b": 70000,
-          "musang_king": 104000,
-          "black_thorn": 120000,
-          "chuong_bo": 51000,
+          "ri6_a": 66000,
+          "ri6_b": 62000,
+          "monthong_a": 76000,
+          "monthong_b": 71000,
+          "musang_king": 100000,
+          "black_thorn": 104000,
+          "chuong_bo": 52000,
           "sau_huu": null
         },
         "taynguyen": {
@@ -18109,13 +18129,13 @@
     },
     "2026-11-05": {
       "daily_average": {
-        "ri6_a": 69667,
-        "ri6_b": 66000,
-        "monthong_a": 77333,
-        "monthong_b": 70333,
-        "musang_king": 126667,
-        "black_thorn": 135000,
-        "chuong_bo": 50000,
+        "ri6_a": 65000,
+        "ri6_b": 60000,
+        "monthong_a": 80000,
+        "monthong_b": 75000,
+        "musang_king": 105000,
+        "black_thorn": 110000,
+        "chuong_bo": 60000,
         "sau_huu": null
       },
       "sources": [
@@ -18180,40 +18200,80 @@
           },
           "market_sentiment": "giam",
           "forecast_notes": "Thị trường nghiêng về phía giảm do hàng Thái Đắk Lắk giảm mạnh, cần theo dõi thêm vài phiên về nhịp thu mua của các kho vựa."
+        },
+        {
+          "video_id": "8AHMHitAdBI",
+          "title": "giá sầu riêng trưa nay ngày 5/11/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=8AHMHitAdBI",
+          "published_at": "2026-11-05T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng trưa ngày 5/11/2026: Ri6 Miền Tây dao động từ 60.000 - 65.000 đ/kg, Thái từ 75.000 - 80.000 đ/kg, Chuồng Bò 55.000 - 60.000 đ/kg, Musang King 100.000 - 105.000 đ/kg và Black Thorn 110.000 đ/kg.",
+          "prices": {
+            "ri6_a": 65000,
+            "ri6_b": 60000,
+            "monthong_a": 80000,
+            "monthong_b": 75000,
+            "musang_king": 105000,
+            "black_thorn": 110000,
+            "chuong_bo": 60000,
+            "sau_huu": null
+          }
+        },
+        {
+          "video_id": "IiFZvEUkDnk",
+          "title": "giá sầu riêng hôm nay ngày 5/11/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=IiFZvEUkDnk",
+          "published_at": "2026-11-05T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng ngày 5/11/2026 tại Miền Tây và các khu vực khác: Ri6 xô từ 65.000 - 70.000 đ/kg, Thái xô từ 75.000 - 80.000 đ/kg, Chuồng bò 50.000 - 55.000 đ/kg, Musang King 100.000 - 105.000 đ/kg, Black Thorn 110.000 đ/kg.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 80000,
+            "monthong_b": 75000,
+            "musang_king": 105000,
+            "black_thorn": 110000,
+            "chuong_bo": 55000,
+            "sau_huu": null
+          }
         }
       ],
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 69667,
-          "ri6_b": 66000,
-          "monthong_a": 77333,
-          "monthong_b": 70333,
-          "musang_king": 126667,
-          "black_thorn": 135000,
-          "chuong_bo": 50000,
+          "ri6_a": 65000,
+          "ri6_b": 60000,
+          "monthong_a": 80000,
+          "monthong_b": 75000,
+          "musang_king": 105000,
+          "black_thorn": 110000,
+          "chuong_bo": 60000,
           "sau_huu": null
         },
         "miendong": {
           "name": "Miền Đông",
-          "ri6_a": 66000,
-          "ri6_b": 63000,
-          "monthong_a": 73000,
-          "monthong_b": 67000,
-          "musang_king": 120000,
-          "black_thorn": 128000,
-          "chuong_bo": 48000,
+          "ri6_a": 62000,
+          "ri6_b": 57000,
+          "monthong_a": 76000,
+          "monthong_b": 71000,
+          "musang_king": 100000,
+          "black_thorn": 104000,
+          "chuong_bo": 57000,
           "sau_huu": null
         },
         "taynguyen": {
           "name": "Tây Nguyên",
-          "ri6_a": 59000,
-          "ri6_b": 56000,
-          "monthong_a": 85000,
-          "monthong_b": 77000,
-          "musang_king": 139000,
-          "black_thorn": 135000,
-          "chuong_bo": 50000,
+          "ri6_a": 55000,
+          "ri6_b": 51000,
+          "monthong_a": 88000,
+          "monthong_b": 82000,
+          "musang_king": 116000,
+          "black_thorn": 110000,
+          "chuong_bo": 60000,
           "sau_huu": null
         }
       }
@@ -18329,6 +18389,26 @@
             "chuong_bo": 60000,
             "sau_huu": null
           }
+        },
+        {
+          "video_id": "6AZJYnyNk6s",
+          "title": "giá sầu riêng hôm nay ngày 6/11/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=6AZJYnyNk6s",
+          "published_at": "2026-11-06T12:00:00+07:00",
+          "region": "Chung",
+          "summary": "Giá sầu riêng ngày 6/11/2026 ghi nhận sự sụt giảm ở mặt hàng sầu riêng Ri6 tại miền Tây, dao động từ 60.000 - 65.000 đ/kg, trong khi sầu riêng Thái và các giống đặc sản khác vẫn duy trì mức giá tốt.",
+          "prices": {
+            "ri6_a": 65000,
+            "ri6_b": 60000,
+            "monthong_a": 80000,
+            "monthong_b": 75000,
+            "musang_king": 105000,
+            "black_thorn": 110000,
+            "chuong_bo": 60000,
+            "sau_huu": null
+          }
         }
       ],
       "by_region": {
@@ -18369,13 +18449,13 @@
     },
     "2026-11-07": {
       "daily_average": {
-        "ri6_a": 62000,
-        "ri6_b": 59667,
-        "monthong_a": 77667,
-        "monthong_b": 72667,
-        "musang_king": 118333,
-        "black_thorn": 109000,
-        "chuong_bo": 51000,
+        "ri6_a": 58000,
+        "ri6_b": 55000,
+        "monthong_a": 75000,
+        "monthong_b": 70000,
+        "musang_king": 105000,
+        "black_thorn": 110000,
+        "chuong_bo": 57000,
         "sau_huu": null
       },
       "sources": [
@@ -18449,40 +18529,80 @@
             "chuong_bo": 55000,
             "sau_huu": null
           }
+        },
+        {
+          "video_id": "GR978Pepgf0",
+          "title": "giá sầu riêng trưa nay ngày 7/11/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=GR978Pepgf0",
+          "published_at": "2026-11-07T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng trưa 7/11/2026 tại Miền Tây, Tây Nguyên và Đông Nam Bộ. Giá sầu riêng có xu hướng giảm nhẹ, Ri6 xô từ 55.000 - 58.000 đ/kg, Thái xô từ 70.000 - 75.000 đ/kg.",
+          "prices": {
+            "ri6_a": 58000,
+            "ri6_b": 55000,
+            "monthong_a": 75000,
+            "monthong_b": 70000,
+            "musang_king": 105000,
+            "black_thorn": 110000,
+            "chuong_bo": 57000,
+            "sau_huu": null
+          }
+        },
+        {
+          "video_id": "AeTBzbEVQgU",
+          "title": "giá sầu riêng hôm nay ngày 7/11/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=AeTBzbEVQgU",
+          "published_at": "2026-11-07T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại vườn ngày 7/11/2026: Ri6 miền Tây dao động 55.000 - 60.000 đ/kg, Thái (Monthong) 75.000 - 80.000 đ/kg, Chuồng bò 60.000 đ/kg, Musang King 100.000 - 105.000 đ/kg và Black Thorn 110.000 đ/kg.",
+          "prices": {
+            "ri6_a": 60000,
+            "ri6_b": 55000,
+            "monthong_a": 80000,
+            "monthong_b": 75000,
+            "musang_king": 105000,
+            "black_thorn": 110000,
+            "chuong_bo": 60000,
+            "sau_huu": null
+          }
         }
       ],
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 62000,
-          "ri6_b": 59667,
-          "monthong_a": 77667,
-          "monthong_b": 72667,
-          "musang_king": 118333,
-          "black_thorn": 109000,
-          "chuong_bo": 51000,
+          "ri6_a": 58000,
+          "ri6_b": 55000,
+          "monthong_a": 75000,
+          "monthong_b": 70000,
+          "musang_king": 105000,
+          "black_thorn": 110000,
+          "chuong_bo": 57000,
           "sau_huu": null
         },
         "miendong": {
           "name": "Miền Đông",
-          "ri6_a": 59000,
-          "ri6_b": 57000,
-          "monthong_a": 74000,
-          "monthong_b": 69000,
-          "musang_king": 112000,
+          "ri6_a": 55000,
+          "ri6_b": 52000,
+          "monthong_a": 71000,
+          "monthong_b": 66000,
+          "musang_king": 100000,
           "black_thorn": 104000,
-          "chuong_bo": 48000,
+          "chuong_bo": 54000,
           "sau_huu": null
         },
         "taynguyen": {
           "name": "Tây Nguyên",
-          "ri6_a": 53000,
-          "ri6_b": 51000,
-          "monthong_a": 85000,
-          "monthong_b": 80000,
-          "musang_king": 130000,
-          "black_thorn": 109000,
-          "chuong_bo": 51000,
+          "ri6_a": 49000,
+          "ri6_b": 47000,
+          "monthong_a": 82000,
+          "monthong_b": 77000,
+          "musang_king": 116000,
+          "black_thorn": 110000,
+          "chuong_bo": 57000,
           "sau_huu": null
         }
       }
