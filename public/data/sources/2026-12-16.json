@@ -172,5 +172,27 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Nguồn cung khan hiếm trong bối cảnh nhu cầu phục vụ dịp Giáng sinh và Tết tăng mạnh giúp giá sầu riêng giữ vững ở mức cao kỷ lục."
+  },
+  {
+    "video_id": "6ls8dsokM6I",
+    "title": "giá sầu riêng hôm nay 16/12 #shorts",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/shorts/6ls8dsokM6I",
+    "published_at": "2026-12-17T09:08:22+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng ngày 16/12 tại Miền Tây: Thái loại A từ 127k-135k, loại B 107k-115k; Ri6 loại A 82k-85k, loại B 67k-70k; Chuồng bò 58k-60k; Musang King 135k/115k; Blackthorn 160k/140k.",
+    "prices": {
+      "ri6_a": 72000,
+      "ri6_b": 67000,
+      "monthong_a": 112000,
+      "monthong_b": 107000,
+      "musang_king": 115000,
+      "black_thorn": 140000,
+      "chuong_bo": 58000,
+      "sau_huu": null
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Giá sầu riêng ngày 16/12 tại Miền Tây tiếp tục duy trì ở mức cao đối với Thái và các giống đặc sản."
   }
 ]

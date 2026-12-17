@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T22:37:31.750311+07:00",
+  "last_updated": "2026-12-17T10:02:36.408121+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -26960,6 +26960,28 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Nguồn cung khan hiếm trong bối cảnh nhu cầu phục vụ dịp Giáng sinh và Tết tăng mạnh giúp giá sầu riêng giữ vững ở mức cao kỷ lục."
+        },
+        {
+          "video_id": "6ls8dsokM6I",
+          "title": "giá sầu riêng hôm nay 16/12 #shorts",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/shorts/6ls8dsokM6I",
+          "published_at": "2026-12-17T09:08:22+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng ngày 16/12 tại Miền Tây: Thái loại A từ 127k-135k, loại B 107k-115k; Ri6 loại A 82k-85k, loại B 67k-70k; Chuồng bò 58k-60k; Musang King 135k/115k; Blackthorn 160k/140k.",
+          "prices": {
+            "ri6_a": 72000,
+            "ri6_b": 67000,
+            "monthong_a": 112000,
+            "monthong_b": 107000,
+            "musang_king": 115000,
+            "black_thorn": 140000,
+            "chuong_bo": 58000,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng ngày 16/12 tại Miền Tây tiếp tục duy trì ở mức cao đối với Thái và các giống đặc sản."
         }
       ],
       "by_region": {
@@ -27075,6 +27097,28 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Thị trường thu mua tại Tiền Giang duy trì tích cực ở mức giá cao, đặc biệt hút hàng đối với giống Monthong đẹp và Black Thorn."
+        },
+        {
+          "video_id": "1UAkFmJuhg0",
+          "title": "Giá Sầu Riêng Hôm Nay 17/12/2026: Black Thorn Chạm 160.000đ/Kg, Cao Nhất Thị Trường!",
+          "channel_name": "VTC Nông Nghiệp Xanh",
+          "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+          "video_url": "https://www.youtube.com/watch?v=1UAkFmJuhg0",
+          "published_at": "2026-12-17T07:19:03+07:00",
+          "region": "Chung",
+          "summary": "Cập nhật giá sầu riêng ngày 17/12/2026: Black Thorn cao nhất thị trường chạm 160.000đ/kg, sầu Thái Dona ổn định mức cao, Ri6 có dấu hiệu giảm nhẹ ở một số khu vực.",
+          "prices": {
+            "ri6_a": 75000,
+            "ri6_b": 70000,
+            "monthong_a": 125000,
+            "monthong_b": 120000,
+            "musang_king": 135000,
+            "black_thorn": 160000,
+            "chuong_bo": null,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Black Thorn tiếp tục giữ vị thế dẫn đầu về giá, các giống khác có sự phân hóa rõ rệt theo chất lượng và khu vực."
         }
       ],
       "by_region": {
