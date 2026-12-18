@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T10:02:18.071937+07:00",
+  "last_updated": "2026-12-18T15:02:21.419690+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -27602,6 +27602,50 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Giá sầu riêng Ri6 và Musang King có xu hướng tăng nhẹ, trong khi Black Thorn giảm do nguồn cung phân hóa theo chất lượng trái."
+        },
+        {
+          "video_id": "WJ4OE-JH040",
+          "title": "giá sầu riêng trưa nay ngày 18/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=WJ4OE-JH040",
+          "published_at": "2026-12-18T10:36:37+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng ngày 18/12/2026 tại miền Tây và các vùng lân cận. Giá sầu riêng duy trì ở mức cao kỷ lục, Ri6 loại B dao động từ 69-70k, Thái loại B từ 110-115k, nguồn cung khan hiếm và thị trường tiếp đà tăng.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 69000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 115000,
+            "black_thorn": 140000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Nguồn cung sầu riêng khan hiếm, kho tiếp tục gom hàng và giá được dự báo sẽ còn tiếp tục tăng."
+        },
+        {
+          "video_id": "SLRBE73JyBw",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ SÁU NGÀY /18/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=SLRBE73JyBw",
+          "published_at": "2026-12-18T10:03:13+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng hôm nay tại miền Tây tiếp tục duy trì ở mức cao kỷ lục, với Ri6 xô từ 68.000 - 72.000 đ/kg và Thái từ 100.000 - 115.000 đ/kg do nhu cầu thị trường tăng mạnh ăn Tết âm.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 68000,
+            "monthong_a": 105000,
+            "monthong_b": 100000,
+            "musang_king": 115000,
+            "black_thorn": 130000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Nhu cầu thu mua lớn để phục vụ cao điểm cuối năm trong bối cảnh nguồn cung khan hiếm, dự báo giá tiếp tục giữ vững và neo cao."
         }
       ],
       "by_region": {
