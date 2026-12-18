@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "KG3ydT_cC6o",
+    "title": "Giá sầu riêng hôm nay ngày 23/7/2026: Thị trường biến động tại nhiều địa phương.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=KG3ydT_cC6o",
+    "published_at": "2026-07-23T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 23/7/2026 với sầu Thái loại A từ 59.000 - 62.000 đ/kg, Ri6 loại A giá 38.000 đ/kg và Black Thorn loại A giá 110.000 đ/kg.",
+    "prices": {
+      "ri6_a": 28000,
+      "ri6_b": 23000,
+      "monthong_a": 46000,
+      "monthong_b": 41000,
+      "musang_king": 69000,
+      "black_thorn": 110000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

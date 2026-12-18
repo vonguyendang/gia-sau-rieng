@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "JglyBTlmRU8",
+    "title": "Giá sầu riêng hôm nay ngày 18/7/2026: Sầu Thái hạ nhiệt tại nhiều khu vực.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=JglyBTlmRU8",
+    "published_at": "2026-07-18T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng ngày 18/7/2026 ghi nhận sầu Thái hạ nhiệt mạnh ở nhiều nơi, trong khi hàng tuyển và Black Thorn vẫn giữ mức giá cao.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": null,
+      "black_thorn": 90000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

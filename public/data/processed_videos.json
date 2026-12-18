@@ -29732,5 +29732,107 @@
       "sau_huu": 60000
     },
     "market_sentiment": "tang"
+  },
+  "k9MCGfwRg2o": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 24/7/2026: Biến động trái chiều tại nhiều địa phương.",
+    "processed_at": "2026-12-18T15:19:59.131706+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 28000,
+      "ri6_b": 23000,
+      "monthong_a": 48000,
+      "monthong_b": 43000,
+      "musang_king": 69000,
+      "black_thorn": 90000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "KG3ydT_cC6o": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 23/7/2026: Thị trường biến động tại nhiều địa phương.",
+    "processed_at": "2026-12-18T15:20:17.872929+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 28000,
+      "ri6_b": 23000,
+      "monthong_a": 46000,
+      "monthong_b": 41000,
+      "musang_king": 69000,
+      "black_thorn": 110000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "3K2xIfKhgvw": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 22/7/2026: Thị trường khởi sắc tại nhiều địa phương.",
+    "processed_at": "2026-12-18T15:20:34.907119+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 80000,
+      "monthong_b": 68000,
+      "musang_king": 75000,
+      "black_thorn": 110000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "JGJjRIQXXzg": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 21/7/2026: Thị trường ổn định tại nhiều địa phương.",
+    "processed_at": "2026-12-18T15:20:53.017031+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 46000,
+      "monthong_b": 41000,
+      "musang_king": 75000,
+      "black_thorn": 110000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "x1U2YEwwoV8": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 20/7/2026: Sầu Thái dao động mức 70.000 đến 73.000 đồng/kg.",
+    "processed_at": "2026-12-18T15:21:09.361298+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 73000,
+      "monthong_b": 70000,
+      "musang_king": 69000,
+      "black_thorn": 110000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "JglyBTlmRU8": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 18/7/2026: Sầu Thái hạ nhiệt tại nhiều khu vực.",
+    "processed_at": "2026-12-18T15:21:29.567563+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": null,
+      "black_thorn": 90000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }

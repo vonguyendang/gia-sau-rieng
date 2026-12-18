@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "JGJjRIQXXzg",
+    "title": "Giá sầu riêng hôm nay ngày 21/7/2026: Thị trường ổn định tại nhiều địa phương.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=JGJjRIQXXzg",
+    "published_at": "2026-07-21T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng ngày 21/7/2026 ổn định tại nhiều địa phương, sầu Thái loại A dao động 60k-62k đ/kg, Ri6 loại A từ 35k-40k đ/kg.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 46000,
+      "monthong_b": 41000,
+      "musang_king": 75000,
+      "black_thorn": 110000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

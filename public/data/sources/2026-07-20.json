@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "x1U2YEwwoV8",
+    "title": "Giá sầu riêng hôm nay ngày 20/7/2026: Sầu Thái dao động mức 70.000 đến 73.000 đồng/kg.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=x1U2YEwwoV8",
+    "published_at": "2026-07-20T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng ngày 20/7/2026 ghi nhận sầu Thái dao động từ 70.000 đến 73.000 đồng/kg, Ri6 từ 35.000 đến 40.000 đồng/kg tại nhiều khu vực.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 73000,
+      "monthong_b": 70000,
+      "musang_king": 69000,
+      "black_thorn": 110000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

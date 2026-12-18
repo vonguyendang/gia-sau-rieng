@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "k9MCGfwRg2o",
+    "title": "Giá sầu riêng hôm nay ngày 24/7/2026: Biến động trái chiều tại nhiều địa phương.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=k9MCGfwRg2o",
+    "published_at": "2026-07-24T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 24/7/2026 ghi nhận sự biến động trái chiều tại các địa phương, với sầu Thái giảm nhẹ ở ĐBSCL còn Ri6 và các giống khác duy trì ổn định.",
+    "prices": {
+      "ri6_a": 28000,
+      "ri6_b": 23000,
+      "monthong_a": 48000,
+      "monthong_b": 43000,
+      "musang_king": 69000,
+      "black_thorn": 90000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

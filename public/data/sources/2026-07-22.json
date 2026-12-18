@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "3K2xIfKhgvw",
+    "title": "Giá sầu riêng hôm nay ngày 22/7/2026: Thị trường khởi sắc tại nhiều địa phương.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=3K2xIfKhgvw",
+    "published_at": "2026-07-22T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Ngày 22/7/2026, giá sầu riêng Thái tại các tỉnh Đắk Lắk, Tây Ninh, Gia Lai dao động từ 68.000 - 80.000 đ/kg tùy loại, trong khi sầu riêng Ri6 phổ biến ở mức 35.000 - 40.000 đ/kg.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 35000,
+      "monthong_a": 80000,
+      "monthong_b": 68000,
+      "musang_king": 75000,
+      "black_thorn": 110000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
