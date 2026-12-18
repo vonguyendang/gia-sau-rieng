@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:53:38.276146+07:00",
+  "last_updated": "2026-12-18T19:02:32.167521+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -27881,6 +27881,28 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Giá sầu riêng ổn định và đi ngang, thương lái thu mua đều đặn."
+        },
+        {
+          "video_id": "NS1ZQq4CfUk",
+          "title": "Giá sầu riêng hôm nay ngày 19/12/2026, thị trường sầu riêng, sầu riêng miền tây",
+          "channel_name": "Thắm Trần Vlog",
+          "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+          "video_url": "https://www.youtube.com/watch?v=NS1ZQq4CfUk",
+          "published_at": "2026-12-18T18:05:17+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại Miền Tây ngày 19/12/2026 với các giống Ri6, Thái, Musang King, Black Thorn và Chuồng Bò.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 68000,
+            "monthong_a": 110000,
+            "monthong_b": 107000,
+            "musang_king": 112000,
+            "black_thorn": 133000,
+            "chuong_bo": 48000,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Thương lái thu mua ổn định theo các mức giá phân loại A và B tại khu vực Miền Tây."
         }
       ],
       "by_region": {
