@@ -62,5 +62,49 @@
       "chuong_bo": 50000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "fnG0S-Sqw3o",
+    "title": "giá sầu riêng hôm nay 18/12 tại kho",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/shorts/fnG0S-Sqw3o",
+    "published_at": "2026-12-18T09:18:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật bảng giá sầu riêng ngày 18/12 tại khu vực Cai Lậy, Cái Bè, Đồng Tháp với Ri6 xô từ 67k-84k, Thái từ 122k-126k, Chuồng bò 64k, Musang King 134k và Black Thorn 155k.",
+    "prices": {
+      "ri6_a": 72000,
+      "ri6_b": 67000,
+      "monthong_a": 126000,
+      "monthong_b": 122000,
+      "musang_king": 134000,
+      "black_thorn": 155000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Giá sầu riêng các loại ổn định tại khu vực Miền Tây, hàng hóa về đều tại các kho."
+  },
+  {
+    "video_id": "5_K9_C6cSkc",
+    "title": "Giá Sầu Riêng Hôm Nay 18/12/2026: Ri6, Musang King Tăng Giá, Black Thorn Bất Ngờ Giảm!",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=5_K9_C6cSkc",
+    "published_at": "2026-12-18T07:48:10+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 18/12/2026 ghi nhận Ri6 và Musang King tăng 2.000 - 3.000 đồng/kg, còn Black Thorn bất ngờ giảm mạnh ở nhiều tỉnh miền Tây và Tây Nguyên.",
+    "prices": {
+      "ri6_a": 87000,
+      "ri6_b": 85000,
+      "monthong_a": 115000,
+      "monthong_b": 110000,
+      "musang_king": 140000,
+      "black_thorn": 125000,
+      "chuong_bo": 49000,
+      "sau_huu": null
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Giá sầu riêng Ri6 và Musang King có xu hướng tăng nhẹ, trong khi Black Thorn giảm do nguồn cung phân hóa theo chất lượng trái."
   }
 ]
