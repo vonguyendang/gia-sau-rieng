@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T10:02:37.626301+07:00",
+  "last_updated": "2026-12-19T15:02:27.056844+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -27947,6 +27947,50 @@
           },
           "market_sentiment": "giam",
           "forecast_notes": "Giá sầu riêng có xu hướng giảm đồng loạt tại nhiều địa phương do áp lực điều chỉnh cuối năm và sức mua của kho chững lại."
+        },
+        {
+          "video_id": "L_5oyPMPRnY",
+          "title": "giá sầu riêng trưa nay ngày 19/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=L_5oyPMPRnY",
+          "published_at": "2026-12-19T10:32:03+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng trưa ngày 19/12/2026 tại miền Tây và các vùng lân cận. Sầu riêng Ri6 miền Tây dao động 68.000 - 70.000 đ/kg, sầu Thái từ 110.000 - 115.000 đ/kg theo tỉ lệ xô 8:2 và 7:3.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 68000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Nguồn cung sầu riêng khan hiếm và vựa thu mua mạnh, dự báo giá tiếp tục giữ vững hoặc tăng thêm."
+        },
+        {
+          "video_id": "SfO2jSoNcb0",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BẢY NGÀY /19/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=SfO2jSoNcb0",
+          "published_at": "2026-12-19T10:04:21+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng sáng ngày 19/12/2026 tiếp tục duy trì đà tăng cao và giữ vững ở mức kỷ lục do thiếu hụt nguồn cung trên toàn thị trường.",
+          "prices": {
+            "ri6_a": 75000,
+            "ri6_b": 70000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 135000,
+            "black_thorn": 135000,
+            "chuong_bo": 52000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Nguồn cung khan hiếm trong khi các kho đẩy mạnh gom hàng cuối năm, dự báo giá tiếp tục neo cao và giữ vững."
         }
       ],
       "by_region": {
