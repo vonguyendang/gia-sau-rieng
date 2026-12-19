@@ -42,5 +42,27 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Giá sầu riêng ổn định và dao động nhẹ tùy theo kho thu mua."
+  },
+  {
+    "video_id": "lfQwXUOqGmc",
+    "title": "Giá sầu riêng hôm nay ngày 20/12/2026, thị trường sầu riêng, sầu riêng miền tây",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=lfQwXUOqGmc",
+    "published_at": "2026-12-19T19:29:31+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại miền Tây ngày 20/12/2026: Ri6 từ 83.000 - 85.000 đ/kg, Thái từ 128.000 - 130.000 đ/kg, Black Thon 150.000 - 155.000 đ/kg, Musang King 130.000 - 135.000 đ/kg, Sáu Hữu 80.000 đ/kg.",
+    "prices": {
+      "ri6_a": 85000,
+      "ri6_b": 83000,
+      "monthong_a": 130000,
+      "monthong_b": 128000,
+      "musang_king": 130000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": 55000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Thị trường sầu riêng tại miền Tây ổn định, giá cả thuận lợi cho nhà vườn."
   }
 ]
