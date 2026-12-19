@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T23:55:21.895896+07:00",
+  "last_updated": "2026-12-19T10:02:37.626301+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -27903,6 +27903,50 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Thương lái thu mua ổn định theo các mức giá phân loại A và B tại khu vực Miền Tây."
+        },
+        {
+          "video_id": "jLETc96K_f0",
+          "title": "giá sầu riêng tại kho 19/12 #shorts",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/shorts/jLETc96K_f0",
+          "published_at": "2026-12-19T08:57:18+07:00",
+          "region": "Miền Tây",
+          "summary": "Báo giá sầu riêng ngày 19/12 tại kho Miền Tây: Thái đẹp 135-115k, Thái dễ 128k, Ri6 82-85k, Chuồng Bò 65-50k, Musang King 135-115k.",
+          "prices": {
+            "ri6_a": 85000,
+            "ri6_b": 82000,
+            "monthong_a": 120000,
+            "monthong_b": 115000,
+            "musang_king": 135000,
+            "black_thorn": null,
+            "chuong_bo": 50000,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng ngày 19/12 tại miền Tây cập nhật các loại Thái, Ri6, Chuồng Bò và Musang King ở mức ổn định."
+        },
+        {
+          "video_id": "68VVHlPPM04",
+          "title": "Giá Sầu Riêng Hôm Nay 19/12/2026: Đồng Loạt Giảm! Ri6, Sầu Thái Lao Dốc, Nhà Vườn Lo Lắng",
+          "channel_name": "VTC Nông Nghiệp Xanh",
+          "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+          "video_url": "https://www.youtube.com/watch?v=68VVHlPPM04",
+          "published_at": "2026-12-19T07:36:47+07:00",
+          "region": "Chung",
+          "summary": "Cập nhật giá sầu riêng ngày 19/12/2026 ghi nhận mức giảm ở cả Thái, Ri6 và Musang King do áp lực từ thị trường và sức mua cuối năm.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 118000,
+            "monthong_b": 110000,
+            "musang_king": 115000,
+            "black_thorn": 133000,
+            "chuong_bo": 50000,
+            "sau_huu": null
+          },
+          "market_sentiment": "giam",
+          "forecast_notes": "Giá sầu riêng có xu hướng giảm đồng loạt tại nhiều địa phương do áp lực điều chỉnh cuối năm và sức mua của kho chững lại."
         }
       ],
       "by_region": {
