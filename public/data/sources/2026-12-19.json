@@ -152,5 +152,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Nguồn cung khan hiếm trong khi các kho đẩy mạnh gom hàng cuối năm, dự báo giá tiếp tục neo cao và giữ vững."
+  },
+  {
+    "video_id": "eFu-HcqHq_U",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY NGÀY /19/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=eFu-HcqHq_U",
+    "published_at": "2026-12-19T16:14:20+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 19/12/2026 tại các kho khu vực Miền Tây: Ri6 loại B dao động từ 79.000 - 84.000 đ/kg, Thái (Monthong) loại B từ 105.000 - 135.000 đ/kg tuỳ kho, cùng các giống đặc sản như Musang King, Black Thorn duy trì mức giá rất cao.",
+    "prices": {
+      "ri6_a": 84000,
+      "ri6_b": 79000,
+      "monthong_a": 135000,
+      "monthong_b": 125000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Do nhu cầu thu mua gom hàng đi Trung Quốc và cận Tết rất cao trong khi nguồn cung khan hiếm, dự báo giá sầu riêng tiếp tục duy trì ở mức cao và ổn định."
   }
 ]
