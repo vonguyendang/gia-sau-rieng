@@ -18,5 +18,45 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "7xBzTheNVGE",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY CHỦ NHẬT NGÀY /27/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=7xBzTheNVGE",
+    "published_at": "2026-09-27T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Bản tin giá sầu riêng chiều 27/09/2026 tại Miền Tây: Sầu riêng Ri6 xô vườn dao động từ 42.000 - 45.000 đ/kg, sầu riêng Thái xô khoảng 60.000 - 65.000 đ/kg, chuồng bò từ 35.000 - 37.000 đ/kg.",
+    "prices": {
+      "ri6_a": 45000,
+      "ri6_b": 42000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 35000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "7hLINUT5-MM",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY CHỦ NHẬT NGÀY /27/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=7hLINUT5-MM",
+    "published_at": "2026-09-27T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng sáng 27/09/2026 ghi nhận xu hướng điều chỉnh giảm tại nhiều khu vực do ảnh hưởng thời tiết và vận chuyển khó khăn.",
+    "prices": {
+      "ri6_a": 45000,
+      "ri6_b": 42000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
   }
 ]

@@ -38,5 +38,25 @@
       "chuong_bo": 37000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "ji7smiARLIw",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ SÁU NGÀY /25/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=ji7smiARLIw",
+    "published_at": "2026-09-25T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Thị trường sầu riêng sáng 25/09/2026 tiếp đà tăng giá do áp lực gom hàng cuối vụ lớn. Sầu riêng Ri6 miền Tây xô vườn dao động từ 45.000 - 50.000 đ/kg, sầu Thái từ 65.000 - 70.000 đ/kg và chuồng bò từ 35.000 - 37.000 đ/kg.",
+    "prices": {
+      "ri6_a": 50000,
+      "ri6_b": 45000,
+      "monthong_a": 70000,
+      "monthong_b": 65000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
   }
 ]
