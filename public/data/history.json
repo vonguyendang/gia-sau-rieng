@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T19:01:50.947195+07:00",
+  "last_updated": "2026-12-19T21:09:49.325089+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -4440,14 +4440,14 @@
     },
     "2026-05-16": {
       "daily_average": {
-        "ri6_a": 40000,
-        "ri6_b": 35000,
-        "monthong_a": 65000,
-        "monthong_b": 60000,
-        "musang_king": 90000,
-        "black_thorn": null,
-        "chuong_bo": null,
-        "sau_huu": null
+        "ri6_a": 35000,
+        "ri6_b": 32000,
+        "monthong_a": 60000,
+        "monthong_b": 58000,
+        "musang_king": 70000,
+        "black_thorn": 95000,
+        "chuong_bo": 32000,
+        "sau_huu": 55000
       },
       "sources": [
         {
@@ -4469,54 +4469,94 @@
             "chuong_bo": null,
             "sau_huu": null
           }
+        },
+        {
+          "video_id": "tAY51D7wPR4",
+          "title": "giá sầu riêng chiều nay ngày 16/5/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=tAY51D7wPR4",
+          "published_at": "2026-05-16T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng ngày 16/5/2026 tại Miền Tây: Ri6 xô vườn 32.000 - 35.000 đ/kg, Thái xô vườn 58.000 - 60.000 đ/kg, Musang King 65.000 - 70.000 đ/kg, Black Thorn 90.000 - 95.000 đ/kg, Chuồng Bò 30.000 - 32.000 đ/kg, Sáu Hữu 50.000 - 55.000 đ/kg.",
+          "prices": {
+            "ri6_a": 35000,
+            "ri6_b": 32000,
+            "monthong_a": 60000,
+            "monthong_b": 58000,
+            "musang_king": 70000,
+            "black_thorn": 95000,
+            "chuong_bo": 32000,
+            "sau_huu": 55000
+          }
+        },
+        {
+          "video_id": "cd4kvcfQFr8",
+          "title": "giá sầu riêng trưa nay ngày 16/5/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=cd4kvcfQFr8",
+          "published_at": "2026-05-16T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng trưa ngày 16/5/2026 tại Miền Tây: Ri6 xô vườn từ 32.000 - 35.000 đ/kg, Thái từ 58.000 - 60.000 đ/kg, các giống đặc sản khác duy trì mức giá ổn định và xu hướng tiếp tục tăng.",
+          "prices": {
+            "ri6_a": 35000,
+            "ri6_b": 32000,
+            "monthong_a": 60000,
+            "monthong_b": 58000,
+            "musang_king": 70000,
+            "black_thorn": 95000,
+            "chuong_bo": 32000,
+            "sau_huu": 55000
+          }
         }
       ],
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 40000,
-          "ri6_b": 35000,
-          "monthong_a": 65000,
-          "monthong_b": 60000,
-          "musang_king": 90000,
-          "black_thorn": null,
-          "chuong_bo": null,
-          "sau_huu": null
+          "ri6_a": 35000,
+          "ri6_b": 32000,
+          "monthong_a": 60000,
+          "monthong_b": 58000,
+          "musang_king": 70000,
+          "black_thorn": 95000,
+          "chuong_bo": 32000,
+          "sau_huu": 55000
         },
         "miendong": {
           "name": "Miền Đông",
-          "ri6_a": 38000,
-          "ri6_b": 33000,
-          "monthong_a": 62000,
-          "monthong_b": 57000,
-          "musang_king": 86000,
-          "black_thorn": null,
-          "chuong_bo": null,
-          "sau_huu": null
+          "ri6_a": 33000,
+          "ri6_b": 30000,
+          "monthong_a": 57000,
+          "monthong_b": 55000,
+          "musang_king": 66000,
+          "black_thorn": 90000,
+          "chuong_bo": 30000,
+          "sau_huu": 52000
         },
         "taynguyen": {
           "name": "Tây Nguyên",
-          "ri6_a": 34000,
-          "ri6_b": 30000,
-          "monthong_a": 72000,
-          "monthong_b": 66000,
-          "musang_king": 99000,
-          "black_thorn": null,
-          "chuong_bo": null,
-          "sau_huu": null
+          "ri6_a": 30000,
+          "ri6_b": 27000,
+          "monthong_a": 66000,
+          "monthong_b": 64000,
+          "musang_king": 77000,
+          "black_thorn": 95000,
+          "chuong_bo": 32000,
+          "sau_huu": 55000
         }
       }
     },
     "2026-05-17": {
       "daily_average": {
-        "ri6_a": 38000,
-        "ri6_b": 34000,
-        "monthong_a": 67000,
-        "monthong_b": 67000,
-        "musang_king": 68000,
-        "black_thorn": null,
-        "chuong_bo": 45000,
-        "sau_huu": null
+        "ri6_a": 35000,
+        "ri6_b": 32000,
+        "monthong_a": 60000,
+        "monthong_b": 58000,
+        "musang_king": 70000,
+        "black_thorn": 95000,
+        "chuong_bo": 32000,
+        "sau_huu": 55000
       },
       "sources": [
         {
@@ -4538,19 +4578,39 @@
             "chuong_bo": 45000,
             "sau_huu": null
           }
+        },
+        {
+          "video_id": "bLHSaxZdvK4",
+          "title": "giá sầu riêng trưa nay ngày 17/5/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=bLHSaxZdvK4",
+          "published_at": "2026-05-17T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng cập nhật trưa ngày 17/5/2026 tại Miền Tây: Ri6 xô vườn dao động từ 32.000 - 35.000 đ/kg, Thái xô từ 58.000 - 60.000 đ/kg, các kho tiếp tục thu mua số lượng lớn.",
+          "prices": {
+            "ri6_a": 35000,
+            "ri6_b": 32000,
+            "monthong_a": 60000,
+            "monthong_b": 58000,
+            "musang_king": 70000,
+            "black_thorn": 95000,
+            "chuong_bo": 32000,
+            "sau_huu": 55000
+          }
         }
       ],
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 40000,
-          "ri6_b": 36000,
-          "monthong_a": 67000,
-          "monthong_b": 67000,
-          "musang_king": 68000,
-          "black_thorn": null,
-          "chuong_bo": 45000,
-          "sau_huu": null
+          "ri6_a": 35000,
+          "ri6_b": 32000,
+          "monthong_a": 60000,
+          "monthong_b": 58000,
+          "musang_king": 70000,
+          "black_thorn": 95000,
+          "chuong_bo": 32000,
+          "sau_huu": 55000
         },
         "miendong": {
           "name": "Miền Đông",
@@ -4559,20 +4619,20 @@
           "monthong_a": 67000,
           "monthong_b": 67000,
           "musang_king": 68000,
-          "black_thorn": null,
+          "black_thorn": 90000,
           "chuong_bo": 45000,
-          "sau_huu": null
+          "sau_huu": 52000
         },
         "taynguyen": {
           "name": "Tây Nguyên",
-          "ri6_a": 32000,
-          "ri6_b": 29000,
-          "monthong_a": 74000,
-          "monthong_b": 74000,
-          "musang_king": 75000,
-          "black_thorn": null,
-          "chuong_bo": 45000,
-          "sau_huu": null
+          "ri6_a": 30000,
+          "ri6_b": 27000,
+          "monthong_a": 66000,
+          "monthong_b": 64000,
+          "musang_king": 77000,
+          "black_thorn": 95000,
+          "chuong_bo": 32000,
+          "sau_huu": 55000
         }
       }
     },

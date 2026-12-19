@@ -18,5 +18,25 @@
       "chuong_bo": 45000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "bLHSaxZdvK4",
+    "title": "giá sầu riêng trưa nay ngày 17/5/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=bLHSaxZdvK4",
+    "published_at": "2026-05-17T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng cập nhật trưa ngày 17/5/2026 tại Miền Tây: Ri6 xô vườn dao động từ 32.000 - 35.000 đ/kg, Thái xô từ 58.000 - 60.000 đ/kg, các kho tiếp tục thu mua số lượng lớn.",
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 32000,
+      "monthong_a": 60000,
+      "monthong_b": 58000,
+      "musang_king": 70000,
+      "black_thorn": 95000,
+      "chuong_bo": 32000,
+      "sau_huu": 55000
+    }
   }
 ]
