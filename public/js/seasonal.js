@@ -12,6 +12,9 @@ const VARIETY_FLOWER_DAYS = {
   ri6: { label: 'Sầu riêng Ri6', harvestDays: 105, flowerPrepDays: 40, keyA: 'ri6_a', keyB: 'ri6_b' },
   monthong: { label: 'Sầu riêng Thái (Monthong)', harvestDays: 120, flowerPrepDays: 45, keyA: 'monthong_a', keyB: 'monthong_b' },
   musang_king: { label: 'Musang King', harvestDays: 115, flowerPrepDays: 40, keyA: 'musang_king', keyB: 'musang_king' },
+  black_thorn: { label: 'Black Thorn', harvestDays: 115, flowerPrepDays: 40, keyA: 'black_thorn', keyB: 'black_thorn' },
+  chuong_bo: { label: 'Chuồng Bò', harvestDays: 100, flowerPrepDays: 35, keyA: 'chuong_bo', keyB: 'chuong_bo' },
+  sau_huu: { label: 'Sáu Hữu', harvestDays: 105, flowerPrepDays: 40, keyA: 'sau_huu', keyB: 'sau_huu' },
 };
 
 function _getDayPrices(day, region) {
@@ -37,6 +40,9 @@ function _getSeasonalMonthlyStats(days) {
     thaiA: [],
     thaiB: [],
     mk: [],
+    bt: [],
+    cb: [],
+    sh: [],
   }));
 
   if (!Array.isArray(days)) return months;
@@ -56,6 +62,9 @@ function _getSeasonalMonthlyStats(days) {
     if (avg.monthong_a) months[mIdx].thaiA.push(avg.monthong_a);
     if (avg.monthong_b) months[mIdx].thaiB.push(avg.monthong_b);
     if (avg.musang_king) months[mIdx].mk.push(avg.musang_king);
+    if (avg.black_thorn) months[mIdx].bt.push(avg.black_thorn);
+    if (avg.chuong_bo) months[mIdx].cb.push(avg.chuong_bo);
+    if (avg.sau_huu) months[mIdx].sh.push(avg.sau_huu);
   });
 
   const mean = (arr) => (arr.length ? Math.round(arr.reduce((a, b) => a + b, 0) / arr.length) : null);
@@ -67,6 +76,9 @@ function _getSeasonalMonthlyStats(days) {
     thaiA: mean(m.thaiA),
     thaiB: mean(m.thaiB),
     mk: mean(m.mk),
+    bt: mean(m.bt),
+    cb: mean(m.cb),
+    sh: mean(m.sh),
     count: Math.max(m.ri6A.length, m.thaiA.length),
   }));
 }
@@ -113,15 +125,20 @@ function _renderPriceZone90d(days) {
   const latestAvg = _getDayPrices(latestDay, currentRegion) || {};
 
   const items = [
-    { name: 'Ri6 (Hàng A)', val: latestAvg.ri6_a, key: 'ri6_a', color: 'emerald' },
-    { name: 'Thái / Monthong (Hàng A)', val: latestAvg.monthong_a, key: 'monthong_a', color: 'amber' },
+    { name: 'Ri6 (Hàng A)', val: latestAvg.ri6_a, key: 'ri6_a', extra: false },
+    { name: 'Thái / Monthong (Hàng A)', val: latestAvg.monthong_a, key: 'monthong_a', extra: false },
+    { name: 'Musang King', val: latestAvg.musang_king, key: 'musang_king', extra: true },
+    { name: 'Black Thorn', val: latestAvg.black_thorn, key: 'black_thorn', extra: true },
+    { name: 'Chuồng Bò', val: latestAvg.chuong_bo, key: 'chuong_bo', extra: true },
+    { name: 'Sáu Hữu', val: latestAvg.sau_huu, key: 'sau_huu', extra: true },
   ];
 
-  el.innerHTML = items.map((item) => {
+  const cardsHtml = items.map((item) => {
     const vals = recent.map((d) => _getDayPrices(d, currentRegion)?.[item.key]).filter((v) => typeof v === 'number' && v > 0);
+    const extraAttr = item.extra ? 'data-extra-zone="1" style="display:none"' : '';
     if (!vals.length || !item.val) {
       return `
-        <div class="bg-slate-50 dark:bg-slate-800/60 rounded-xl p-3.5 border border-slate-200 dark:border-slate-700/80">
+        <div ${extraAttr} class="bg-slate-50 dark:bg-slate-800/60 rounded-xl p-3.5 border border-slate-200 dark:border-slate-700/80">
           <div class="text-xs font-bold text-slate-700 dark:text-slate-200">${item.name}</div>
           <div class="text-xs text-slate-400 mt-1">Chưa đủ dữ liệu 90 ngày</div>
         </div>`;
@@ -142,7 +159,7 @@ function _renderPriceZone90d(days) {
     }
 
     return `
-      <div class="bg-slate-50/80 dark:bg-slate-800/50 rounded-xl p-3.5 border border-slate-200 dark:border-slate-700/80 space-y-2.5">
+      <div ${extraAttr} class="bg-slate-50/80 dark:bg-slate-800/50 rounded-xl p-3.5 border border-slate-200 dark:border-slate-700/80 space-y-2.5">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <span class="font-bold text-xs sm:text-sm text-slate-800 dark:text-slate-100">${item.name}</span>
           <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full border ${zoneClass}">${zoneLabel}</span>
@@ -157,6 +174,23 @@ function _renderPriceZone90d(days) {
         </div>
       </div>`;
   }).join('');
+
+  el.innerHTML = cardsHtml + `
+    <div class="md:col-span-2 flex justify-center">
+      <button type="button" id="btn-toggle-extra-zones" class="text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:underline cursor-pointer py-1">
+        Xem thêm 4 giống khác (Musang King, Black Thorn, Chuồng Bò, Sáu Hữu)
+      </button>
+    </div>`;
+
+  const toggleBtn = document.getElementById('btn-toggle-extra-zones');
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', () => {
+      const extras = el.querySelectorAll('[data-extra-zone="1"]');
+      const isHidden = extras[0]?.style.display === 'none';
+      extras.forEach((node) => { node.style.display = isHidden ? '' : 'none'; });
+      toggleBtn.textContent = isHidden ? 'Thu gọn 4 giống phụ' : 'Xem thêm 4 giống khác (Musang King, Black Thorn, Chuồng Bò, Sáu Hữu)';
+    });
+  }
 }
 
 function _renderSeasonalChart(stats) {
@@ -189,6 +223,42 @@ function _renderSeasonalChart(stats) {
           borderColor: '#10b981',
           borderWidth: 1,
           borderRadius: 6,
+        },
+        {
+          label: 'Musang King',
+          data: stats.map((s) => s.mk),
+          backgroundColor: 'rgba(168, 85, 247, 0.75)',
+          borderColor: '#a855f7',
+          borderWidth: 1,
+          borderRadius: 6,
+          hidden: true,
+        },
+        {
+          label: 'Black Thorn',
+          data: stats.map((s) => s.bt),
+          backgroundColor: 'rgba(244, 63, 94, 0.75)',
+          borderColor: '#f43f5e',
+          borderWidth: 1,
+          borderRadius: 6,
+          hidden: true,
+        },
+        {
+          label: 'Chuồng Bò',
+          data: stats.map((s) => s.cb),
+          backgroundColor: 'rgba(6, 182, 212, 0.75)',
+          borderColor: '#06b6d4',
+          borderWidth: 1,
+          borderRadius: 6,
+          hidden: true,
+        },
+        {
+          label: 'Sáu Hữu',
+          data: stats.map((s) => s.sh),
+          backgroundColor: 'rgba(249, 115, 22, 0.75)',
+          borderColor: '#f97316',
+          borderWidth: 1,
+          borderRadius: 6,
+          hidden: true,
         },
       ],
     },
@@ -302,7 +372,8 @@ function _initFlowerCalculator(stats) {
 
     const fmt = (d) => `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}/${d.getFullYear()}`;
     const mStat = stats[targetMonth - 1];
-    const histPrice = vKey === 'ri6' ? mStat?.ri6A : vKey === 'monthong' ? mStat?.thaiA : mStat?.mk;
+    const statMap = { ri6: mStat?.ri6A, monthong: mStat?.thaiA, musang_king: mStat?.mk, black_thorn: mStat?.bt, chuong_bo: mStat?.cb, sau_huu: mStat?.sh };
+    const histPrice = statMap[vKey];
 
     resultEl.innerHTML = `
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
