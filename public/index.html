@@ -374,6 +374,78 @@
       </div>
     </section>
 
+    <!-- KHU VỰC 3.5: PHÂN TÍCH MÙA VỤ & CANH LỊCH LÀM BÔNG -->
+    <section id="seasonal-analytics-container" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-xs p-4 sm:p-6 space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-3.5 border-b border-slate-100 dark:border-slate-800 gap-2">
+        <div>
+          <h2 class="text-base sm:text-lg font-bold text-slate-800 dark:text-slate-100 flex items-center gap-2">
+            <i class="fa-solid fa-calendar-days text-emerald-600"></i>
+            Phân Tích Mùa Vụ & Canh Lịch Làm Bông
+          </h2>
+          <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 mt-0.5">Tổng hợp vùng giá theo 12 tháng, vị thế giá 90 ngày, chênh lệch hàng A/Xô và công cụ tính ngược ngày làm bông</p>
+        </div>
+      </div>
+
+      <!-- 1. Chỉ báo Vùng Giá Hôm Nay (90 ngày) -->
+      <div>
+        <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2.5 flex items-center gap-1.5">
+          <i class="fa-solid fa-gauge-high text-amber-500"></i> Vị Thế Giá Hôm Nay (So Với 90 Ngày Qua)
+        </h3>
+        <div id="price-zone-90d" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+      </div>
+
+      <!-- 2. Biểu đồ Vùng Giá Vàng 12 tháng & Chênh lệch Hàng A vs Xô -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="bg-slate-50/70 dark:bg-slate-800/40 rounded-xl p-3.5 border border-slate-200/80 dark:border-slate-700/80">
+          <h3 class="text-xs font-bold text-slate-700 dark:text-slate-200 mb-2 flex items-center gap-1.5">
+            <i class="fa-solid fa-chart-column text-emerald-500"></i> Giá Trung Bình 12 Tháng (Vùng Giá Vàng)
+          </h3>
+          <div class="h-56 sm:h-64">
+            <canvas id="seasonal-chart"></canvas>
+          </div>
+        </div>
+        <div class="bg-slate-50/70 dark:bg-slate-800/40 rounded-xl p-3.5 border border-slate-200/80 dark:border-slate-700/80">
+          <h3 class="text-xs font-bold text-slate-700 dark:text-slate-200 mb-2 flex items-center gap-1.5">
+            <i class="fa-solid fa-arrow-up-right-dots text-amber-500"></i> Chênh Lệch Giá Hàng A So Với Hàng Xô
+          </h3>
+          <div class="h-56 sm:h-64">
+            <canvas id="spread-chart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Công cụ Tính Ngược Lịch Làm Bông -->
+      <div class="bg-emerald-50/60 dark:bg-emerald-950/20 rounded-xl p-4 border border-emerald-200/80 dark:border-emerald-800/50 space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <h3 class="text-xs sm:text-sm font-bold text-emerald-900 dark:text-emerald-200 flex items-center gap-1.5">
+            <i class="fa-solid fa-seedling text-emerald-600"></i> Công Cụ Tính Ngược Lịch Làm Bông
+          </h3>
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <select id="flower-calc-variety" class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-2.5 py-1.5 font-semibold text-slate-700 dark:text-slate-200">
+              <option value="ri6">Ri6 (~105 ngày)</option>
+              <option value="monthong">Thái / Monthong (~120 ngày)</option>
+              <option value="musang_king">Musang King (~115 ngày)</option>
+            </select>
+            <select id="flower-calc-month" class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-2.5 py-1.5 font-semibold text-slate-700 dark:text-slate-200">
+              <option value="1">Thu hoạch Tháng 1</option>
+              <option value="2">Thu hoạch Tháng 2</option>
+              <option value="3">Thu hoạch Tháng 3</option>
+              <option value="4">Thu hoạch Tháng 4</option>
+              <option value="5">Thu hoạch Tháng 5</option>
+              <option value="6">Thu hoạch Tháng 6</option>
+              <option value="7">Thu hoạch Tháng 7</option>
+              <option value="8">Thu hoạch Tháng 8</option>
+              <option value="9">Thu hoạch Tháng 9</option>
+              <option value="10">Thu hoạch Tháng 10</option>
+              <option value="11" selected>Thu hoạch Tháng 11</option>
+              <option value="12">Thu hoạch Tháng 12</option>
+            </select>
+          </div>
+        </div>
+        <div id="flower-calc-result"></div>
+      </div>
+    </section>
+
     <!-- KHU VỰC 4: CHI TIẾT NGUỒN TIN THEO KÊNH (YOUTUBE SOURCES) -->
     <section class="space-y-4">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-3.5">
@@ -590,6 +662,7 @@
   <script src="js/cards.js?v=20261128_v5"></script>
   <script src="js/forecast.js?v=20261128_v5"></script>
   <script src="js/comparison.js?v=20261128_v5"></script>
+  <script src="js/seasonal.js?v=20261220_v1"></script>
   <script src="js/chart.js?v=20261128_v5"></script>
   <script src="js/sources.js?v=20261128_v5"></script>
   <script src="js/share_image.js?v=20261128_v5"></script>

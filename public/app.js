@@ -257,6 +257,7 @@ async function loadData() {
     try { renderPriceCards(); } catch (e) { console.error('Lỗi renderPriceCards:', e); }
     try { if (typeof renderForecastCard === 'function') renderForecastCard(); } catch (e) { console.error('Lỗi renderForecastCard:', e); }
     try { renderComparisonTable(); } catch (e) { console.error('Lỗi renderComparisonTable:', e); }
+    try { if (typeof renderSeasonalSection === 'function') renderSeasonalSection(); } catch (e) { console.error('Lỗi renderSeasonalSection:', e); }
     try { initOrUpdateChart(); } catch (e) { console.error('Lỗi initOrUpdateChart:', e); }
     try { populateDateSelect(); } catch (e) { console.error('Lỗi populateDateSelect:', e); }
     try { if (typeof initCalculator === 'function') initCalculator(); } catch (e) { console.error('Lỗi initCalculator:', e); }
