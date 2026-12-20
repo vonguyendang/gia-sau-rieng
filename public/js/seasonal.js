@@ -14,6 +14,14 @@ const VARIETY_FLOWER_DAYS = {
   musang_king: { label: 'Musang King', harvestDays: 115, flowerPrepDays: 40, keyA: 'musang_king', keyB: 'musang_king' },
 };
 
+function _getDayPrices(day, region) {
+  if (!day) return null;
+  if (region && region !== 'all' && day.regions && day.regions[region]) {
+    return day.regions[region];
+  }
+  return day.average || day;
+}
+
 function _getSortedHistoryDays() {
   if (!historyData || !historyData.days) return [];
   return Object.keys(historyData.days)
@@ -40,7 +48,7 @@ function _getSeasonalMonthlyStats(days) {
     const mIdx = parseInt(parts[1], 10) - 1;
     if (mIdx < 0 || mIdx > 11) return;
 
-    const avg = getRegionAverage(day, currentRegion);
+    const avg = _getDayPrices(day, currentRegion);
     if (!avg) return;
 
     if (avg.ri6_a) months[mIdx].ri6A.push(avg.ri6_a);
@@ -102,7 +110,7 @@ function _renderPriceZone90d(days) {
 
   const recent = days.slice(-90);
   const latestDay = days[days.length - 1];
-  const latestAvg = getRegionAverage(latestDay, currentRegion) || {};
+  const latestAvg = _getDayPrices(latestDay, currentRegion) || {};
 
   const items = [
     { name: 'Ri6 (Hàng A)', val: latestAvg.ri6_a, key: 'ri6_a', color: 'emerald' },
@@ -110,7 +118,7 @@ function _renderPriceZone90d(days) {
   ];
 
   el.innerHTML = items.map((item) => {
-    const vals = recent.map((d) => getRegionAverage(d, currentRegion)?.[item.key]).filter((v) => typeof v === 'number' && v > 0);
+    const vals = recent.map((d) => _getDayPrices(d, currentRegion)?.[item.key]).filter((v) => typeof v === 'number' && v > 0);
     if (!vals.length || !item.val) {
       return `
         <div class="bg-slate-50 dark:bg-slate-800/60 rounded-xl p-3.5 border border-slate-200 dark:border-slate-700/80">
@@ -343,7 +351,7 @@ function _initRegionCompareChart(days) {
 
     const getSeries = (region) =>
       recent.map((d) => {
-        const avg = getRegionAverage(d, region);
+        const avg = _getDayPrices(d, region);
         return avg && avg[vKey] ? avg[vKey] : null;
       });
 
@@ -427,7 +435,7 @@ function _renderAIHistoricalInsights(stats, days) {
   const recent7 = days.slice(-7);
   const prev7 = days.slice(-14, -7);
   const avg7 = (arr, key) => {
-    const vals = arr.map((d) => getRegionAverage(d, currentRegion)?.[key]).filter((v) => typeof v === 'number' && v > 0);
+    const vals = arr.map((d) => _getDayPrices(d, currentRegion)?.[key]).filter((v) => typeof v === 'number' && v > 0);
     return vals.length ? Math.round(vals.reduce((a, b) => a + b, 0) / vals.length) : null;
   };
 
@@ -450,7 +458,7 @@ function _renderAIHistoricalInsights(stats, days) {
   // Tìm vùng đang hút hàng nhất 7 ngày qua
   const regionNames = { mientay: 'Miền Tây', miendong: 'Miền Đông', taynguyen: 'Tây Nguyên' };
   const regionScores = Object.keys(regionNames).map((rk) => {
-    const vals = recent7.map((d) => getRegionAverage(d, rk)?.ri6_a).filter((v) => typeof v === 'number' && v > 0);
+    const vals = recent7.map((d) => _getDayPrices(d, rk)?.ri6_a).filter((v) => typeof v === 'number' && v > 0);
     return { key: rk, name: regionNames[rk], avg: vals.length ? Math.round(vals.reduce((a, b) => a + b, 0) / vals.length) : 0 };
   }).filter((r) => r.avg > 0).sort((a, b) => b.avg - a.avg);
 
