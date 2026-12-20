@@ -61,6 +61,7 @@ function renderSeasonalSection() {
   if (!container || !Array.isArray(historyData) || historyData.length === 0) return;
 
   const stats = _getSeasonalMonthlyStats();
+  _renderAIHistoricalInsights(stats);
   _renderPriceZone90d();
   _renderSeasonalChart(stats);
   _renderSpreadChart(stats);
@@ -383,4 +384,70 @@ function _initRegionCompareChart() {
     selectEl.dataset.bound = '1';
   }
   draw();
+}
+
+function _renderAIHistoricalInsights(stats) {
+  const el = document.getElementById('ai-historical-insights');
+  if (!el || !Array.isArray(historyData) || historyData.length < 7) return;
+
+  const validRi6 = stats.filter((s) => s.ri6A).sort((a, b) => b.ri6A - a.ri6A);
+  const validThai = stats.filter((s) => s.thaiA).sort((a, b) => b.thaiA - a.thaiA);
+
+  const peakRi6 = validRi6[0];
+  const lowRi6 = validRi6[validRi6.length - 1];
+  const peakThai = validThai[0];
+
+  const recent7 = historyData.slice(-7);
+  const prev7 = historyData.slice(-14, -7);
+  const avg7 = (arr, key) => {
+    const vals = arr.map((d) => getRegionAverage(d, currentRegion)?.[key]).filter((v) => typeof v === 'number' && v > 0);
+    return vals.length ? Math.round(vals.reduce((a, b) => a + b, 0) / vals.length) : null;
+  };
+
+  const ri6Now = avg7(recent7, 'ri6_a');
+  const ri6Prev = avg7(prev7, 'ri6_a');
+  const thaiNow = avg7(recent7, 'monthong_a');
+  const thaiPrev = avg7(prev7, 'monthong_a');
+
+  let actionAdvice = 'Thị trường đang đi ngang ổn định. Nhà vườn có thể thu hoạch theo đúng độ chín tự nhiên.';
+  if (ri6Now && ri6Prev && thaiNow && thaiPrev) {
+    const ri6Diff = ri6Now - ri6Prev;
+    const thaiDiff = thaiNow - thaiPrev;
+    if (ri6Diff > 2000 || thaiDiff > 3000) {
+      actionAdvice = 'Đà giá 7 ngày qua đang tăng tốt. Nếu trái chưa quá lứa, có thể cân nhắc neo thêm 2–4 ngày để đón nhịp giá cao hơn.';
+    } else if (ri6Diff < -2000 || thaiDiff < -3000) {
+      actionAdvice = 'Giá đang có nhịp điều chỉnh giảm nhẹ so với tuần trước. Nên ưu tiên cắt bán sớm các vườn đã đủ độ già để tránh rủi ro.';
+    }
+  }
+
+  // Tìm vùng đang hút hàng nhất 7 ngày qua
+  const regionNames = { mientay: 'Miền Tây', miendong: 'Miền Đông', taynguyen: 'Tây Nguyên' };
+  const regionScores = Object.keys(regionNames).map((rk) => {
+    const vals = recent7.map((d) => getRegionAverage(d, rk)?.ri6_a).filter((v) => typeof v === 'number' && v > 0);
+    return { key: rk, name: regionNames[rk], avg: vals.length ? Math.round(vals.reduce((a, b) => a + b, 0) / vals.length) : 0 };
+  }).filter((r) => r.avg > 0).sort((a, b) => b.avg - a.avg);
+
+  const topRegionText = regionScores.length >= 2
+    ? `<strong>${regionScores[0].name}</strong> đang dẫn đầu giá Ri6 (${formatNumber(regionScores[0].avg)} đ/kg), cao hơn ${regionScores[regionScores.length - 1].name} <strong>+${formatNumber(regionScores[0].avg - regionScores[regionScores.length - 1].avg)} đ/kg</strong>.`
+    : 'Đang tích lũy thêm dữ liệu so sánh giữa các vùng.';
+
+  el.innerHTML = `
+    <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-emerald-900 dark:text-emerald-200">
+      <i class="fa-solid fa-wand-magic-sparkles text-amber-500"></i>
+      Đánh Giá & Khuyến Nghị AI Từ ${historyData.length} Ngày Dữ Liệu Lịch Sử
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs text-slate-700 dark:text-slate-300">
+      <div class="bg-white/80 dark:bg-slate-800/70 rounded-lg p-3 border border-slate-200/70 dark:border-slate-700/70">
+        <div class="text-[10px] font-bold uppercase text-emerald-600 dark:text-emerald-400 mb-1">Mùa Vụ Giá Đỉnh</div>
+        <p>${peakRi6 ? `Ri6 cao nhất vào <strong>Tháng ${peakRi6.month}</strong> (~${formatNumber(peakRi6.ri6A)} đ), thấp nhất Tháng ${lowRi6?.month || '-'}.` : ''} ${peakThai ? `Thái đỉnh vào <strong>Tháng ${peakThai.month}</strong> (~${formatNumber(peakThai.thaiA)} đ).` : ''}</p>
+      </div>
+      <div class="bg-white/80 dark:bg-slate-800/70 rounded-lg p-3 border border-slate-200/70 dark:border-slate-700/70">
+        <div class="text-[10px] font-bold uppercase text-sky-600 dark:text-sky-400 mb-1">Vùng Hút Hàng (7 Ngày)</div>
+        <p>${topRegionText}</p>
+      </div>
+      <div class="bg-white/80 dark:bg-slate-800/70 rounded-lg p-3 border border-slate-200/70 dark:border-slate-700/70">
+        <div class="text-[10px] font-bold uppercase text-amber-600 dark:text-amber-400 mb-1">Khuyến Nghị Thu Hoạch</div>
+        <p>${actionAdvice}</p>
+      </div>
+    </div>`;
 }
