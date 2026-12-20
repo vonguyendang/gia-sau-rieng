@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T21:37:48.399446+07:00",
+  "last_updated": "2026-12-20T23:20:33.693421+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -28778,6 +28778,28 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Thị trường sầu riêng ổn định, giá các giống duy trì đi ngang, sầu riêng Thái và Ri6 có lượng mua đều tại các kho."
+        },
+        {
+          "video_id": "jOCjcL8dNb8",
+          "title": "Giá sầu riêng hôm nay ngày 21/12/2026, thị trường sầu riêng, sầu riêng miền tây",
+          "channel_name": "Thắm Trần Vlog",
+          "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+          "video_url": "https://www.youtube.com/watch?v=jOCjcL8dNb8",
+          "published_at": "2026-12-20T20:30:07+07:00",
+          "region": "Miền Tây",
+          "summary": "Bảng giá sầu riêng tại Cai Lậy - Cái Bè (Tiền Giang) ngày 21/12/2026. Giá xô tại vườn quy đổi theo hàng B: Ri6 dao động 68.000 - 71.000 đ/kg, Monthong từ 107.000 - 115.000 đ/kg; Musang King khoảng 112.000 đ/kg, Black Thorn 133.000 đ/kg và Chuồng Bò từ 48.000 - 50.000 đ/kg.",
+          "prices": {
+            "ri6_a": 71000,
+            "ri6_b": 68000,
+            "monthong_a": 115000,
+            "monthong_b": 107000,
+            "musang_king": 112000,
+            "black_thorn": 133000,
+            "chuong_bo": 48000,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá thu mua tại khu vực Tiền Giang duy trì ổn định theo từng phân khúc chất lượng và quy cách tuyển chọn."
         }
       ],
       "by_region": {
