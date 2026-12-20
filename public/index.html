@@ -414,6 +414,22 @@
         </div>
       </div>
 
+      <!-- 2.5. Biểu đồ So sánh Giá theo Vùng Miền (Miền Tây / Miền Đông / Tây Nguyên) -->
+      <div class="bg-slate-50/70 dark:bg-slate-800/40 rounded-xl p-3.5 border border-slate-200/80 dark:border-slate-700/80">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+          <h3 class="text-xs font-bold text-slate-700 dark:text-slate-200 flex items-center gap-1.5">
+            <i class="fa-solid fa-map-location-dot text-sky-500"></i> So Sánh Giá Theo Vùng Miền (30 Ngày Qua)
+          </h3>
+          <select id="region-compare-variety" class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-2.5 py-1 text-xs font-semibold text-slate-700 dark:text-slate-200">
+            <option value="ri6_a">Ri6 (Hàng A)</option>
+            <option value="monthong_a">Thái / Monthong (Hàng A)</option>
+          </select>
+        </div>
+        <div class="h-56 sm:h-64">
+          <canvas id="region-compare-chart"></canvas>
+        </div>
+      </div>
+
       <!-- 3. Công cụ Tính Ngược Lịch Làm Bông -->
       <div class="bg-emerald-50/60 dark:bg-emerald-950/20 rounded-xl p-4 border border-emerald-200/80 dark:border-emerald-800/50 space-y-3">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">

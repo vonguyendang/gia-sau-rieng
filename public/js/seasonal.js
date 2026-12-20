@@ -6,6 +6,7 @@
 
 let seasonalChartInstance = null;
 let spreadChartInstance = null;
+let regionCompareChartInstance = null;
 
 const VARIETY_FLOWER_DAYS = {
   ri6: { label: 'Sầu riêng Ri6', harvestDays: 105, flowerPrepDays: 40, keyA: 'ri6_a', keyB: 'ri6_b' },
@@ -63,6 +64,7 @@ function renderSeasonalSection() {
   _renderPriceZone90d();
   _renderSeasonalChart(stats);
   _renderSpreadChart(stats);
+  _initRegionCompareChart();
   _initFlowerCalculator(stats);
 }
 
@@ -292,4 +294,93 @@ function _initFlowerCalculator(stats) {
     varietyEl.dataset.bound = '1';
   }
   updateCalc();
+}
+
+function _initRegionCompareChart() {
+  const selectEl = document.getElementById('region-compare-variety');
+  const canvas = document.getElementById('region-compare-chart');
+  if (!canvas || typeof Chart === 'undefined') return;
+
+  const draw = () => {
+    const vKey = selectEl ? selectEl.value : 'ri6_a';
+    const recent = historyData.slice(-30);
+    const isDark = document.documentElement.classList.contains('dark');
+    const gridColor = isDark ? 'rgba(148, 163, 184, 0.12)' : 'rgba(148, 163, 184, 0.2)';
+    const textColor = isDark ? '#94a3b8' : '#64748b';
+
+    const labels = recent.map((d) => {
+      const p = (d.date || '').split('-');
+      return p.length === 3 ? `${p[2]}/${p[1]}` : d.date;
+    });
+
+    const getSeries = (region) =>
+      recent.map((d) => {
+        const avg = getRegionAverage(d, region);
+        return avg && avg[vKey] ? avg[vKey] : null;
+      });
+
+    if (regionCompareChartInstance) regionCompareChartInstance.destroy();
+
+    regionCompareChartInstance = new Chart(canvas, {
+      type: 'line',
+      data: {
+        labels,
+        datasets: [
+          {
+            label: 'Miền Tây',
+            data: getSeries('mientay'),
+            borderColor: '#0ea5e9',
+            backgroundColor: 'rgba(14, 165, 233, 0.1)',
+            tension: 0.3,
+            spanGaps: true,
+          },
+          {
+            label: 'Miền Đông',
+            data: getSeries('miendong'),
+            borderColor: '#10b981',
+            backgroundColor: 'rgba(16, 185, 129, 0.1)',
+            tension: 0.3,
+            spanGaps: true,
+          },
+          {
+            label: 'Tây Nguyên',
+            data: getSeries('taynguyen'),
+            borderColor: '#f59e0b',
+            backgroundColor: 'rgba(245, 158, 11, 0.1)',
+            tension: 0.3,
+            spanGaps: true,
+          },
+        ],
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { labels: { color: textColor, font: { size: 11, weight: 'bold' } } },
+          tooltip: {
+            callbacks: {
+              label: (ctx) => `${ctx.dataset.label}: ${ctx.parsed.y ? formatNumber(ctx.parsed.y) + ' đ/kg' : '---'}`,
+            },
+          },
+        },
+        scales: {
+          x: { grid: { display: false }, ticks: { color: textColor, font: { size: 10 }, maxTicksLimit: 10 } },
+          y: {
+            grid: { color: gridColor },
+            ticks: {
+              color: textColor,
+              font: { size: 11 },
+              callback: (v) => (v >= 1000 ? `${Math.round(v / 1000)}k` : v),
+            },
+          },
+        },
+      },
+    });
+  };
+
+  if (selectEl && !selectEl.dataset.bound) {
+    selectEl.addEventListener('change', draw);
+    selectEl.dataset.bound = '1';
+  }
+  draw();
 }
