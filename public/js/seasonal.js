@@ -14,7 +14,14 @@ const VARIETY_FLOWER_DAYS = {
   musang_king: { label: 'Musang King', harvestDays: 115, flowerPrepDays: 40, keyA: 'musang_king', keyB: 'musang_king' },
 };
 
-function _getSeasonalMonthlyStats() {
+function _getSortedHistoryDays() {
+  if (!historyData || !historyData.days) return [];
+  return Object.keys(historyData.days)
+    .sort()
+    .map((date) => ({ date, ...historyData.days[date] }));
+}
+
+function _getSeasonalMonthlyStats(days) {
   const months = Array.from({ length: 12 }, (_, i) => ({
     month: i + 1,
     ri6A: [],
@@ -24,9 +31,9 @@ function _getSeasonalMonthlyStats() {
     mk: [],
   }));
 
-  if (!Array.isArray(historyData)) return months;
+  if (!Array.isArray(days)) return months;
 
-  historyData.forEach((day) => {
+  days.forEach((day) => {
     if (!day || !day.date) return;
     const parts = day.date.split('-');
     if (parts.length < 2) return;
@@ -58,23 +65,24 @@ function _getSeasonalMonthlyStats() {
 
 function renderSeasonalSection() {
   const container = document.getElementById('seasonal-analytics-container');
-  if (!container || !Array.isArray(historyData) || historyData.length === 0) return;
+  const days = _getSortedHistoryDays();
+  if (!container || days.length === 0) return;
 
-  const stats = _getSeasonalMonthlyStats();
-  _renderAIHistoricalInsights(stats);
-  _renderPriceZone90d();
+  const stats = _getSeasonalMonthlyStats(days);
+  _renderAIHistoricalInsights(stats, days);
+  _renderPriceZone90d(days);
   _renderSeasonalChart(stats);
   _renderSpreadChart(stats);
-  _initRegionCompareChart();
+  _initRegionCompareChart(days);
   _initFlowerCalculator(stats);
 }
 
-function _renderPriceZone90d() {
+function _renderPriceZone90d(days) {
   const el = document.getElementById('price-zone-90d');
   if (!el) return;
 
-  const recent = historyData.slice(-90);
-  const latestDay = historyData[historyData.length - 1];
+  const recent = days.slice(-90);
+  const latestDay = days[days.length - 1];
   const latestAvg = getRegionAverage(latestDay, currentRegion) || {};
 
   const items = [
@@ -297,14 +305,14 @@ function _initFlowerCalculator(stats) {
   updateCalc();
 }
 
-function _initRegionCompareChart() {
+function _initRegionCompareChart(days) {
   const selectEl = document.getElementById('region-compare-variety');
   const canvas = document.getElementById('region-compare-chart');
   if (!canvas || typeof Chart === 'undefined') return;
 
   const draw = () => {
     const vKey = selectEl ? selectEl.value : 'ri6_a';
-    const recent = historyData.slice(-30);
+    const recent = days.slice(-30);
     const isDark = document.documentElement.classList.contains('dark');
     const gridColor = isDark ? 'rgba(148, 163, 184, 0.12)' : 'rgba(148, 163, 184, 0.2)';
     const textColor = isDark ? '#94a3b8' : '#64748b';
@@ -386,9 +394,9 @@ function _initRegionCompareChart() {
   draw();
 }
 
-function _renderAIHistoricalInsights(stats) {
+function _renderAIHistoricalInsights(stats, days) {
   const el = document.getElementById('ai-historical-insights');
-  if (!el || !Array.isArray(historyData) || historyData.length < 7) return;
+  if (!el || !Array.isArray(days) || days.length < 7) return;
 
   const validRi6 = stats.filter((s) => s.ri6A).sort((a, b) => b.ri6A - a.ri6A);
   const validThai = stats.filter((s) => s.thaiA).sort((a, b) => b.thaiA - a.thaiA);
@@ -397,8 +405,8 @@ function _renderAIHistoricalInsights(stats) {
   const lowRi6 = validRi6[validRi6.length - 1];
   const peakThai = validThai[0];
 
-  const recent7 = historyData.slice(-7);
-  const prev7 = historyData.slice(-14, -7);
+  const recent7 = days.slice(-7);
+  const prev7 = days.slice(-14, -7);
   const avg7 = (arr, key) => {
     const vals = arr.map((d) => getRegionAverage(d, currentRegion)?.[key]).filter((v) => typeof v === 'number' && v > 0);
     return vals.length ? Math.round(vals.reduce((a, b) => a + b, 0) / vals.length) : null;
@@ -434,7 +442,7 @@ function _renderAIHistoricalInsights(stats) {
   el.innerHTML = `
     <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-emerald-900 dark:text-emerald-200">
       <i class="fa-solid fa-wand-magic-sparkles text-amber-500"></i>
-      Đánh Giá & Khuyến Nghị AI Từ ${historyData.length} Ngày Dữ Liệu Lịch Sử
+      Đánh Giá & Khuyến Nghị AI Từ ${days.length} Ngày Dữ Liệu Lịch Sử
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs text-slate-700 dark:text-slate-300">
       <div class="bg-white/80 dark:bg-slate-800/70 rounded-lg p-3 border border-slate-200/70 dark:border-slate-700/70">
