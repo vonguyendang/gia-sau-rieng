@@ -5,7 +5,7 @@
  * và tối ưu tốc độ tải trên mạng di động 3G/4G yếu tại nhà vườn.
  */
 
-const CACHE_NAME = 'gia-sr-v13';
+const CACHE_NAME = 'gia-sr-v14';
 
 // Danh sách tài nguyên tĩnh cốt lõi cần nạp vào bộ đệm khi cài đặt
 const PRECACHE_ASSETS = [
@@ -18,6 +18,7 @@ const PRECACHE_ASSETS = [
   './js/cards.js',
   './js/forecast.js',
   './js/comparison.js',
+  './js/seasonal.js',
   './js/chart.js',
   './js/sources.js',
   './js/share_image.js',
