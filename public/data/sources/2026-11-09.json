@@ -98,5 +98,65 @@
       "chuong_bo": 50000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "vYfVEgueTTw",
+    "title": "giá sầu riêng backthon miền tây",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=vYfVEgueTTw",
+    "published_at": "2026-11-09T15:17:09+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật giá sầu riêng Black Thorn (Sầu riêng Sáu Hữu / Blackthon) tại miền Tây ở mức 130.000 - 135.000 đồng/kg.",
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": null,
+      "monthong_b": null,
+      "musang_king": null,
+      "black_thorn": 130000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "PmtRgylTdmM",
+    "title": "giá sầu riêng hôm nay 9/11 giá đang tăng",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=PmtRgylTdmM",
+    "published_at": "2026-11-09T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật bảng giá sầu riêng tại kho Định Dũng miền Tây ngày 9/11: Thái loại B 74-78k, Ri6 loại B 53-55k, Musang King loại B 100-108k, Chuồng bò loại B 51-66k.",
+    "prices": {
+      "ri6_a": 58000,
+      "ri6_b": 53000,
+      "monthong_a": 79000,
+      "monthong_b": 74000,
+      "musang_king": 108000,
+      "black_thorn": null,
+      "chuong_bo": 51000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "WLOQFQhkAQ0",
+    "title": "báo giá sầu riêng tại kho 9/11 #shorts",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=WLOQFQhkAQ0",
+    "published_at": "2026-11-09T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật bảng giá sầu riêng tại kho miền Tây ngày 9/11 với Ri6 67-68k/kg, Thái 75-95k/kg, Musang King 120-128k/kg và Chuồng Bò 68-53k/kg.",
+    "prices": {
+      "ri6_a": 68000,
+      "ri6_b": 67000,
+      "monthong_a": 75000,
+      "monthong_b": 75000,
+      "musang_king": 120000,
+      "black_thorn": null,
+      "chuong_bo": 53000,
+      "sau_huu": null
+    }
   }
 ]

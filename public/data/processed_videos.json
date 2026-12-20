@@ -3589,16 +3589,18 @@
   "fdNWOpYPAdU": {
     "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
     "title": "nông dân cắt cỏ mô sầu riêng cực nhanh #garden #fyp",
-    "processed_at": "2026-11-17T15:18:21.163742+07:00",
-    "has_transcript": false,
-    "is_price_video": false
+    "processed_at": "2026-12-21T02:18:24.870245+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
   },
   "MYo7QX7P-GI": {
     "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
     "title": "ri6 hết thời...cưa bỏ ghép sầu riêng thái #shorts",
-    "processed_at": "2026-11-17T15:18:36.167435+07:00",
-    "has_transcript": false,
-    "is_price_video": false
+    "processed_at": "2026-12-21T02:18:41.892588+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
   },
   "FS9Ph2pZgDs": {
     "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
@@ -3919,16 +3921,27 @@
   "R8LDiUE4jAA": {
     "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
     "title": "#excavator vét bùn mương đấp mô sầu riêng và mít",
-    "processed_at": "2026-11-17T15:19:09.540438+07:00",
-    "has_transcript": false,
-    "is_price_video": false
+    "processed_at": "2026-12-21T02:18:56.890483+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
   },
   "vYfVEgueTTw": {
     "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
     "title": "giá sầu riêng backthon miền tây",
-    "processed_at": "2026-11-17T15:19:21.291574+07:00",
-    "has_transcript": false,
-    "is_price_video": false
+    "processed_at": "2026-12-21T02:19:14.652220+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": null,
+      "ri6_b": null,
+      "monthong_a": null,
+      "monthong_b": null,
+      "musang_king": null,
+      "black_thorn": 130000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   },
   "GL47aiG1BpQ": {
     "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
@@ -31437,5 +31450,39 @@
     "processed_at": "2026-12-20T23:20:05.991354+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "PmtRgylTdmM": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay 9/11 giá đang tăng",
+    "processed_at": "2026-12-21T02:19:30.704294+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 58000,
+      "ri6_b": 53000,
+      "monthong_a": 79000,
+      "monthong_b": 74000,
+      "musang_king": 108000,
+      "black_thorn": null,
+      "chuong_bo": 51000,
+      "sau_huu": null
+    }
+  },
+  "WLOQFQhkAQ0": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "báo giá sầu riêng tại kho 9/11 #shorts",
+    "processed_at": "2026-12-21T02:19:48.492806+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 68000,
+      "ri6_b": 67000,
+      "monthong_a": 75000,
+      "monthong_b": 75000,
+      "musang_king": 120000,
+      "black_thorn": null,
+      "chuong_bo": 53000,
+      "sau_huu": null
+    }
   }
 }
