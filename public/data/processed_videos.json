@@ -31226,5 +31226,107 @@
     "processed_at": "2026-12-20T19:01:39.627578+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "4Z0kY4tRqbY": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "giá sầu riêng hôm nay ngày 28 tháng 7 năm 2026 , thị trường giá sầu riêng",
+    "processed_at": "2026-12-20T21:34:50.672779+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 57000,
+      "monthong_b": 52000,
+      "musang_king": 76000,
+      "black_thorn": 112000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "a3UtUldpbZY": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "giá sầu riêng hôm nay ngày 27 tháng 7 năm 2026 , giá thị trường sầu riêng hôm nay",
+    "processed_at": "2026-12-20T21:35:07.068898+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 34000,
+      "monthong_a": 75000,
+      "monthong_b": 72000,
+      "musang_king": 40000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "vBipVavnJRk": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "giá sầu riêng hôm nay ngày 26 tháng 7 năm 2026, giá thị trường sầu riêng",
+    "processed_at": "2026-12-20T21:35:24.117047+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 26000,
+      "ri6_b": 21000,
+      "monthong_a": 57000,
+      "monthong_b": 52000,
+      "musang_king": 73000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "W-MYuKscOgg": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA NGÀY /29/09/2026| Giải Trí Miền Tây",
+    "processed_at": "2026-12-20T21:36:53.548678+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 47000,
+      "ri6_b": 45000,
+      "monthong_a": 55000,
+      "monthong_b": 50000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "fUR6-Lnuw2w": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA NGÀY /29/09/2026| Giải Trí Miền Tây",
+    "processed_at": "2026-12-20T21:37:16.218685+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 45000,
+      "ri6_b": 45000,
+      "monthong_a": 84000,
+      "monthong_b": 79000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "hjAdIs728NQ": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ NĂM NGÀY /24/09/2026| Giải Trí Miền Tây",
+    "processed_at": "2026-12-20T21:37:48.372348+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 52000,
+      "ri6_b": 50000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
   }
 }

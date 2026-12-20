@@ -18,5 +18,45 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "W-MYuKscOgg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA NGÀY /29/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=W-MYuKscOgg",
+    "published_at": "2026-09-29T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 29/09/2026 tại Miền Tây, Miền Đông và Tây Nguyên. Ri6 xô miền Tây dao động 42.000 - 47.000 đ/kg, sầu Thái xô tại vườn dao động 50.000 - 72.000 đ/kg tùy khu vực và chất lượng.",
+    "prices": {
+      "ri6_a": 47000,
+      "ri6_b": 45000,
+      "monthong_a": 55000,
+      "monthong_b": 50000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "fUR6-Lnuw2w",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA NGÀY /29/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=fUR6-Lnuw2w",
+    "published_at": "2026-09-29T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng sáng ngày 29/09/2026 tại Miền Tây, Đông Nam Bộ và Tây Nguyên. Ri6 ổn định quanh 45.000 đ/kg, sầu Thái (Monthong) dao động ở mức cao từ 60.000 đến 95.000 đ/kg tùy khu vực và chất lượng trái.",
+    "prices": {
+      "ri6_a": 45000,
+      "ri6_b": 45000,
+      "monthong_a": 84000,
+      "monthong_b": 79000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

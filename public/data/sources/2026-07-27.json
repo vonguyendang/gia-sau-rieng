@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "a3UtUldpbZY",
+    "title": "giá sầu riêng hôm nay ngày 27 tháng 7 năm 2026 , giá thị trường sầu riêng hôm nay",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=a3UtUldpbZY",
+    "published_at": "2026-07-27T12:00:00+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Cập nhật giá sầu riêng ngày 27/7 tại Đắk Lắk (Thái 72-75k, Ri6 34-35k, Musang King 35-40k) và Khánh Sơn.",
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 34000,
+      "monthong_a": 75000,
+      "monthong_b": 72000,
+      "musang_king": 40000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
