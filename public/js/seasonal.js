@@ -16,10 +16,10 @@ const VARIETY_FLOWER_DAYS = {
 
 function _getDayPrices(day, region) {
   if (!day) return null;
-  if (region && region !== 'all' && day.regions && day.regions[region]) {
-    return day.regions[region];
+  if (region && region !== 'all' && day.by_region && day.by_region[region]) {
+    return day.by_region[region];
   }
-  return day.average || day;
+  return day.daily_average || day;
 }
 
 function _getSortedHistoryDays() {
