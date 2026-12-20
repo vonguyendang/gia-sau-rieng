@@ -69,13 +69,32 @@ function renderSeasonalSection() {
   if (!container || days.length === 0) return;
 
   const stats = _getSeasonalMonthlyStats(days);
-  _renderAIHistoricalInsights(stats, days);
-  _renderPriceZone90d(days);
-  _renderSeasonalChart(stats);
-  _renderSpreadChart(stats);
-  _initRegionCompareChart(days);
-  _initFlowerCalculator(stats);
+  try { _renderAIHistoricalInsights(stats, days); } catch (e) { console.error('Lỗi _renderAIHistoricalInsights:', e); }
+  try { _renderPriceZone90d(days); } catch (e) { console.error('Lỗi _renderPriceZone90d:', e); }
+  try { _renderSeasonalChart(stats); } catch (e) { console.error('Lỗi _renderSeasonalChart:', e); }
+  try { _renderSpreadChart(stats); } catch (e) { console.error('Lỗi _renderSpreadChart:', e); }
+  try { _initRegionCompareChart(days); } catch (e) { console.error('Lỗi _initRegionCompareChart:', e); }
+  try { _initFlowerCalculator(stats); } catch (e) { console.error('Lỗi _initFlowerCalculator:', e); }
 }
+
+// Tự động render nếu app.js bản cũ chưa gọi renderSeasonalSection()
+(function _autoInitSeasonal() {
+  let tries = 0;
+  const timer = setInterval(() => {
+    tries += 1;
+    const el = document.getElementById('ai-historical-insights');
+    if (el && el.innerHTML.trim() !== '' && !el.innerHTML.includes('<!--')) {
+      clearInterval(timer);
+      return;
+    }
+    if (typeof historyData !== 'undefined' && historyData && historyData.days && Object.keys(historyData.days).length > 0) {
+      renderSeasonalSection();
+      clearInterval(timer);
+    } else if (tries >= 20) {
+      clearInterval(timer);
+    }
+  }, 500);
+})();
 
 function _renderPriceZone90d(days) {
   const el = document.getElementById('price-zone-90d');
