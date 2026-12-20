@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T15:02:52.324603+07:00",
+  "last_updated": "2026-12-20T15:22:34.219569+07:00",
   "latest_day": "2026-12-20",
   "available_days": [
     "2026-12-20",
@@ -239,6 +239,7 @@
     "2026-03-30",
     "2026-03-28",
     "2026-03-26",
+    "2026-03-25",
     "2026-03-24",
     "2026-03-23",
     "2026-03-22",
@@ -12005,7 +12006,56 @@
           "sau_huu": null
         }
       },
-      "source_count": 1,
+      "source_count": 3,
+      "sources": []
+    },
+    "2026-03-25": {
+      "daily_average": {
+        "ri6_a": 75000,
+        "ri6_b": 70000,
+        "monthong_a": 105000,
+        "monthong_b": 100000,
+        "musang_king": 135000,
+        "black_thorn": null,
+        "chuong_bo": null,
+        "sau_huu": null
+      },
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 75000,
+          "ri6_b": 70000,
+          "monthong_a": 105000,
+          "monthong_b": 100000,
+          "musang_king": 135000,
+          "black_thorn": null,
+          "chuong_bo": null,
+          "sau_huu": null
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 71000,
+          "ri6_b": 66000,
+          "monthong_a": 100000,
+          "monthong_b": 95000,
+          "musang_king": 128000,
+          "black_thorn": null,
+          "chuong_bo": null,
+          "sau_huu": null
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 64000,
+          "ri6_b": 60000,
+          "monthong_a": 116000,
+          "monthong_b": 110000,
+          "musang_king": 148000,
+          "black_thorn": null,
+          "chuong_bo": null,
+          "sau_huu": null
+        }
+      },
+      "source_count": 2,
       "sources": []
     },
     "2026-03-24": {
@@ -12054,7 +12104,7 @@
           "sau_huu": null
         }
       },
-      "source_count": 1,
+      "source_count": 2,
       "sources": []
     },
     "2026-03-23": {
@@ -12152,7 +12202,7 @@
           "sau_huu": null
         }
       },
-      "source_count": 1,
+      "source_count": 2,
       "sources": []
     },
     "2026-03-21": {

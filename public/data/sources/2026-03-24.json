@@ -18,5 +18,25 @@
       "chuong_bo": 50000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "awTiMIqJxSA",
+    "title": "giá sầu riêng trưa nay ngày 24/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=awTiMIqJxSA",
+    "published_at": "2026-03-24T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa 24/3/2026 tại Miền Tây: Ri6 loại A từ 80k-85k, loại B từ 65k-71k; Thái (Monthong) loại A từ 110k-120k, loại B từ 90k-100k tùy kho.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 95000,
+      "monthong_b": 90000,
+      "musang_king": 140000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
   }
 ]
