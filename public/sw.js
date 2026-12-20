@@ -5,7 +5,7 @@
  * và tối ưu tốc độ tải trên mạng di động 3G/4G yếu tại nhà vườn.
  */
 
-const CACHE_NAME = 'gia-sr-v14';
+const CACHE_NAME = 'gia-sr-v15';
 
 // Danh sách tài nguyên tĩnh cốt lõi cần nạp vào bộ đệm khi cài đặt
 const PRECACHE_ASSETS = [
@@ -58,7 +58,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
 
   // Chỉ xử lý các yêu cầu cùng nguồn gốc (same-origin) và phương thức GET
-  if (event.request.method !== 'GET') return;
+  if (event.request.method !== 'GET' || url.origin !== self.location.origin) return;
 
   // Chiến lược Network-First đối với dữ liệu giá (data/*.json)
   // Ưu tiên lấy dữ liệu mới nhất từ mạng, nếu mất mạng thì dùng dữ liệu đã cache gần nhất
