@@ -130,5 +130,27 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Thị trường sầu riêng tiếp tục duy trì ổn định ở mức cao, nguồn cung khan hiếm nhưng xuất khẩu thuận lợi."
+  },
+  {
+    "video_id": "fkdmvjf_5Pw",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY CHỦ NHẬT NGÀY /20/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=fkdmvjf_5Pw",
+    "published_at": "2026-12-20T16:28:17+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 20/12/2026 tại Miền Tây. Ri6 loại A từ 83-85k, loại B từ 68-70k; Thái loại A từ 125-130k, loại B từ 100-108k; Musang King và Black Thorn duy trì mức giá cao.",
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 68000,
+      "monthong_a": 105000,
+      "monthong_b": 100000,
+      "musang_king": 135000,
+      "black_thorn": 150000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sức mua tại các chợ đầu mối biên giới bùng nổ, nguồn cung thiếu hụt giúp giá sầu riêng neo ở mức cao."
   }
 ]
