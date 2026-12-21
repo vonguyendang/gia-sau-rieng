@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T02:19:48.510206+07:00",
+  "last_updated": "2026-12-21T10:02:41.308906+07:00",
   "latest_day": "2026-12-21",
   "available_days": [
     "2026-12-21",
@@ -310,7 +310,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 3,
+      "source_count": 6,
       "sources": [
         {
           "video_id": "vru4zYCiGnI",
@@ -377,6 +377,72 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Giá thu mua tại khu vực Tiền Giang duy trì ổn định theo từng phân khúc chất lượng và quy cách tuyển chọn."
+        },
+        {
+          "video_id": "qmg2NkKeMZQ",
+          "title": "Cập nhật giá sầu riêng miền tây 21/12/2026 tại kho",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/shorts/qmg2NkKeMZQ",
+          "published_at": "2026-12-21T08:24:52+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại Cai Lậy - Tiền Giang ngày 21/12. Ri6 dao động 67k-84k, Thái 105k-125k, Musang King 130k-135k, Blackthorn 130k-155k.",
+          "prices": {
+            "ri6_a": 72000,
+            "ri6_b": 67000,
+            "monthong_a": 110000,
+            "monthong_b": 105000,
+            "musang_king": 130000,
+            "black_thorn": 150000,
+            "chuong_bo": null,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng tại Miền Tây ổn định, các vựa thu mua ở mức cao cho hàng đẹp."
+        },
+        {
+          "video_id": "D6xghdtknNg",
+          "title": "Giá Sầu Riêng Hôm Nay 21/12/2026: Black Thorn Tăng 5.000đ, Chạm Mốc 160.000 đồng/Kg!",
+          "channel_name": "VTC Nông Nghiệp Xanh",
+          "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+          "video_url": "https://www.youtube.com/watch?v=D6xghdtknNg",
+          "published_at": "2026-12-21T07:26:37+07:00",
+          "region": "Chung",
+          "summary": "Cập nhật giá sầu riêng ngày 21/12/2026: Black Thorn đạt đỉnh 160.000 đồng/kg (tăng 5.000đ), Musang King dao động quanh mức 135.000 - 138.000 đồng/kg, sầu Thái loại A khoảng 100.000 đồng/kg và Ri6 loại A từ 34.000 - 35.000 đồng/kg.",
+          "prices": {
+            "ri6_a": 35000,
+            "ri6_b": 34000,
+            "monthong_a": 85000,
+            "monthong_b": 80000,
+            "musang_king": 138000,
+            "black_thorn": 160000,
+            "chuong_bo": 50000,
+            "sau_huu": null
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Sầu riêng Black Thorn tiếp tục tăng giá mạnh và dẫn đầu thị trường, trong khi các giống khác có sự phân hóa rõ rệt."
+        },
+        {
+          "video_id": "mxBGq1ROOT0",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ HAI NGÀY /21/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=mxBGq1ROOT0",
+          "published_at": "2026-12-21T09:23:17+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng sáng ngày 21/12/2026 tại Miền Tây. Thị trường giữ vững mức giá cao do nguồn cung nghịch vụ khan hiếm và sức mua xuất khẩu mạnh.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 68000,
+            "monthong_a": 115000,
+            "monthong_b": 110000,
+            "musang_king": 115000,
+            "black_thorn": 120000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Sức mua tại các chợ đầu mối biên giới bùng nổ, nguồn cung thiếu hụt giúp giá sầu riêng neo cao vững chắc."
         }
       ]
     },
