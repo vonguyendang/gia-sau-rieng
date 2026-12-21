@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T10:02:41.308906+07:00",
+  "last_updated": "2026-12-21T15:02:36.778050+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -28926,6 +28926,50 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Sức mua tại các chợ đầu mối biên giới bùng nổ, nguồn cung thiếu hụt giúp giá sầu riêng neo cao vững chắc."
+        },
+        {
+          "video_id": "EEm1vLxU4Uo",
+          "title": "giá sầu riêng trưa nay ngày 21/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=EEm1vLxU4Uo",
+          "published_at": "2026-12-21T10:07:19+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng cắt xô tại vườn ngày 21/12/2026. Ri6 miền Tây dao động 68.000 - 70.000 đ/kg, Thái (Monthong) giá 110.000 đ/kg, các giống đặc sản như Musang King, Black Thorn duy trì mức giá cao do nguồn cung hạn chế.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 68000,
+            "monthong_a": 110000,
+            "monthong_b": 110000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Nguồn cung khan hiếm, sản lượng ít, dự báo giá sầu riêng tiếp tục duy trì ổn định ở mức cao."
+        },
+        {
+          "video_id": "rt-IFx9qaqM",
+          "title": "Phải nói sầu riêng vườn này ngon thật #shorts",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/shorts/rt-IFx9qaqM",
+          "published_at": "2026-12-21T10:15:36+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng Thái tại miền Tây ở mức 104.000 đ/kg, giữ giá ổn định trong cả tuần.",
+          "prices": {
+            "ri6_a": null,
+            "ri6_b": null,
+            "monthong_a": 104000,
+            "monthong_b": 104000,
+            "musang_king": null,
+            "black_thorn": null,
+            "chuong_bo": null,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng Thái đang giữ giá ổn định suốt cả tuần nay, chưa có sự thay đổi mới."
         }
       ],
       "by_region": {
