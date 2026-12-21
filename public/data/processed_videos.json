@@ -31793,5 +31793,107 @@
     "processed_at": "2026-12-21T15:02:11.656115+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "OEimtJ11a_w": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "giá sầu riêng hôm nay ngày 25 tháng 7 năm 2026 , giá thị trường sầu riêng",
+    "processed_at": "2026-12-21T15:20:06.485770+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 23000,
+      "ri6_b": 23000,
+      "monthong_a": 49000,
+      "monthong_b": 49000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "klPFJjaoPpM": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "cập nhật giá sầu riêng hôm nay 24 tháng 7 năm 2026 , thị trường giá sầu riêng",
+    "processed_at": "2026-12-21T15:20:20.698495+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 38000,
+      "ri6_b": 37000,
+      "monthong_a": 73000,
+      "monthong_b": 70000,
+      "musang_king": 74000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "lt9Pkk90sxA": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "giá sầu riêng hôm nay ngày 23 tháng 7 năm 2026, thị trường giá sầu riêng",
+    "processed_at": "2026-12-21T15:20:33.719695+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 53000,
+      "ri6_b": 48000,
+      "monthong_a": 78000,
+      "monthong_b": 70000,
+      "musang_king": 120000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "i6BdbxM_JR8": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "giá sầu riêng hôm nay ngày 22 tháng 7 năm 2026, giá thị trường sầu riêng",
+    "processed_at": "2026-12-21T15:20:49.491419+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 58000,
+      "monthong_b": 53000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "99iEkb5xBX4": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "giá sầu riêng hôm nay ngày 21 tháng 7 năm 2026,  giá thị trường sầu riêng",
+    "processed_at": "2026-12-21T15:21:03.285676+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 38000,
+      "monthong_a": 73000,
+      "monthong_b": 70000,
+      "musang_king": 70000,
+      "black_thorn": 112000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "b6FcoOJNCGo": {
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "title": "giá sầu riêng hôm nay ngày 20 tháng 7 năm 2026 , giá thị trường sầu riêng",
+    "processed_at": "2026-12-21T15:21:18.782264+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 23000,
+      "ri6_b": 20000,
+      "monthong_a": 47000,
+      "monthong_b": 47000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }

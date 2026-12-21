@@ -58,5 +58,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "99iEkb5xBX4",
+    "title": "giá sầu riêng hôm nay ngày 21 tháng 7 năm 2026,  giá thị trường sầu riêng",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=99iEkb5xBX4",
+    "published_at": "2026-07-21T12:00:00+07:00",
+    "region": "Tây Nguyên",
+    "summary": "Cập nhật giá sầu riêng ngày 21/7/2026 với Ri6 xô 38-40k, Thái xô 70-73k, Thái VIP 75-80k, Musang King 70k và Backthorn 112k.",
+    "prices": {
+      "ri6_a": 40000,
+      "ri6_b": 38000,
+      "monthong_a": 73000,
+      "monthong_b": 70000,
+      "musang_king": 70000,
+      "black_thorn": 112000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
