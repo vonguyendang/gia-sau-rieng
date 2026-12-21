@@ -174,5 +174,27 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Giá sầu riêng Thái đang giữ giá ổn định suốt cả tuần nay, chưa có sự thay đổi mới."
+  },
+  {
+    "video_id": "jRCryh7DCbE",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI NGÀY /21/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=jRCryh7DCbE",
+    "published_at": "2026-12-21T16:41:20+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều 21/12/2026 tại khu vực Miền Tây, ghi nhận giá các loại tiếp tục neo ở mức cao do nguồn cung khan hiếm.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 68000,
+      "monthong_a": 110000,
+      "monthong_b": 100000,
+      "musang_king": 115000,
+      "black_thorn": 125000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Thị trường sầu riêng tiếp tục duy trì mức giá cao do nguồn cung thiếu hụt và nhu cầu tích trữ cuối năm tăng mạnh."
   }
 ]
