@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T19:16:58.541784+07:00",
+  "last_updated": "2026-12-22T00:59:44.279542+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -19716,6 +19716,46 @@
             "chuong_bo": 53000,
             "sau_huu": null
           }
+        },
+        {
+          "video_id": "Rh424xpiSpQ",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI NGÀY /09/11/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=Rh424xpiSpQ",
+          "published_at": "2026-11-09T12:00:00+07:00",
+          "region": "Chung",
+          "summary": "Thị trường sầu riêng chiều ngày 09/11/2026 ghi nhận sự đảo chiều tăng giá mạnh mẽ đối với dòng sầu riêng Thái và các giống cao cấp tại Miền Tây, Tây Nguyên và Đông Nam Bộ, trong khi Ri6 giữ mức ổn định.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 68000,
+            "monthong_a": 98000,
+            "monthong_b": 94000,
+            "musang_king": 128000,
+            "black_thorn": 135000,
+            "chuong_bo": 55000,
+            "sau_huu": null
+          }
+        },
+        {
+          "video_id": "M0n-FFuO6CQ",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ HAI NGÀY /09/11/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=M0n-FFuO6CQ",
+          "published_at": "2026-11-09T12:00:00+07:00",
+          "region": "Chung",
+          "summary": "Bản tin cập nhật giá sầu riêng sáng 09/11/2026 tại vườn và kho ở các tỉnh miền Tây, miền Đông và Tây Nguyên. Ri6 giảm mạnh xuống mức 53-70k, dòng Thái và cao cấp duy trì ổn định.",
+          "prices": {
+            "ri6_a": 58000,
+            "ri6_b": 53000,
+            "monthong_a": 77000,
+            "monthong_b": 72000,
+            "musang_king": 125000,
+            "black_thorn": 118000,
+            "chuong_bo": 50000,
+            "sau_huu": null
+          }
         }
       ],
       "by_region": {
@@ -19904,6 +19944,26 @@
             "monthong_b": 70000,
             "musang_king": 100000,
             "black_thorn": 110000,
+            "chuong_bo": 51000,
+            "sau_huu": null
+          }
+        },
+        {
+          "video_id": "lcBLGAt2yBI",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA NGÀY /10/11/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=lcBLGAt2yBI",
+          "published_at": "2026-11-10T12:00:00+07:00",
+          "region": "Chung",
+          "summary": "Cập nhật giá sầu riêng sáng ngày 10/11/2026. Sầu Thái miền Tây loại A từ 94k-98k, loại B từ 74k; Ri6 loại A từ 68k-70k; Musang King từ 120k-128k; Black Thorn loại A lên tới 134k-135k, loại B 110k.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 68000,
+            "monthong_a": 98000,
+            "monthong_b": 94000,
+            "musang_king": 128000,
+            "black_thorn": 135000,
             "chuong_bo": 51000,
             "sau_huu": null
           }

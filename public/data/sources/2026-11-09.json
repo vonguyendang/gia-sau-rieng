@@ -158,5 +158,45 @@
       "chuong_bo": 53000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "Rh424xpiSpQ",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI NGÀY /09/11/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=Rh424xpiSpQ",
+    "published_at": "2026-11-09T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Thị trường sầu riêng chiều ngày 09/11/2026 ghi nhận sự đảo chiều tăng giá mạnh mẽ đối với dòng sầu riêng Thái và các giống cao cấp tại Miền Tây, Tây Nguyên và Đông Nam Bộ, trong khi Ri6 giữ mức ổn định.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 68000,
+      "monthong_a": 98000,
+      "monthong_b": 94000,
+      "musang_king": 128000,
+      "black_thorn": 135000,
+      "chuong_bo": 55000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "M0n-FFuO6CQ",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ HAI NGÀY /09/11/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=M0n-FFuO6CQ",
+    "published_at": "2026-11-09T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin cập nhật giá sầu riêng sáng 09/11/2026 tại vườn và kho ở các tỉnh miền Tây, miền Đông và Tây Nguyên. Ri6 giảm mạnh xuống mức 53-70k, dòng Thái và cao cấp duy trì ổn định.",
+    "prices": {
+      "ri6_a": 58000,
+      "ri6_b": 53000,
+      "monthong_a": 77000,
+      "monthong_b": 72000,
+      "musang_king": 125000,
+      "black_thorn": 118000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
   }
 ]
