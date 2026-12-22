@@ -139,18 +139,18 @@
     "video_url": "https://www.youtube.com/watch?v=HIqb1xI0MKU",
     "published_at": "2026-12-22T16:27:15+07:00",
     "region": "Miền Tây",
-    "summary": "Cập nhật giá sầu riêng chiều 22/12/2026 tại khu vực Miền Tây: Ri6 xô loại B từ 67k, loại A 85k; Thái xô loại B từ 98k, loại A 122k. Thị trường giữ vững sức nóng cuối vụ.",
+    "summary": "Cập nhật giá sầu riêng chiều 22/12/2026 tại Miền Tây. Sầu riêng Ri6 xô từ 68.000 - 70.000 đ/kg, Thái xô loại đẹp lên tới 126.000 đ/kg.",
     "prices": {
-      "ri6_a": 72000,
-      "ri6_b": 67000,
-      "monthong_a": 103000,
-      "monthong_b": 98000,
+      "ri6_a": 70000,
+      "ri6_b": 68000,
+      "monthong_a": 126000,
+      "monthong_b": 115000,
       "musang_king": 138000,
-      "black_thorn": 155000,
+      "black_thorn": 130000,
       "chuong_bo": 50000,
       "sau_huu": 60000
     },
     "market_sentiment": "tang",
-    "forecast_notes": "Sản lượng cuối vụ khan hiếm kết hợp nhu cầu cận Tết cao, dự báo giá sầu riêng tiếp tục duy trì ở mức cao."
+    "forecast_notes": "Sức mua tại kho tốt, nguồn cung hạn chế do cuối vụ và thời tiết bất lợi, dự báo giá giữ vững ở mức cao."
   }
 ]
