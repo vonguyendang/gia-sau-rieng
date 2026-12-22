@@ -138,5 +138,25 @@
       "chuong_bo": 50000,
       "sau_huu": 55000
     }
+  },
+  {
+    "video_id": "UOVYSEoJl-k",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA NGÀY /17/11/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=UOVYSEoJl-k",
+    "published_at": "2026-11-17T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Bản tin giá sầu riêng sáng ngày 17/11/2026 ghi nhận đà tăng mạnh trên diện rộng. Ri6 xô vườn dao động từ 47.000 - 63.000 đ/kg, Thái/Monthong từ 72.000 - 98.000 đ/kg, các dòng đặc sản như Musang King, Black Thorn duy trì mức giá rất cao.",
+    "prices": {
+      "ri6_a": 52000,
+      "ri6_b": 47000,
+      "monthong_a": 77000,
+      "monthong_b": 72000,
+      "musang_king": 120000,
+      "black_thorn": 130000,
+      "chuong_bo": 60000,
+      "sau_huu": 55000
+    }
   }
 ]
