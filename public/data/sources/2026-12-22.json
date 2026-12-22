@@ -130,5 +130,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Nguồn cung sầu riêng cực kỳ khan hiếm, dự báo giá tiếp tục giữ vững hoặc tăng sốt."
+  },
+  {
+    "video_id": "HIqb1xI0MKU",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA NGÀY /22/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=HIqb1xI0MKU",
+    "published_at": "2026-12-22T16:27:15+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều 22/12/2026 tại khu vực Miền Tây: Ri6 xô loại B từ 67k, loại A 85k; Thái xô loại B từ 98k, loại A 122k. Thị trường giữ vững sức nóng cuối vụ.",
+    "prices": {
+      "ri6_a": 72000,
+      "ri6_b": 67000,
+      "monthong_a": 103000,
+      "monthong_b": 98000,
+      "musang_king": 138000,
+      "black_thorn": 155000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sản lượng cuối vụ khan hiếm kết hợp nhu cầu cận Tết cao, dự báo giá sầu riêng tiếp tục duy trì ở mức cao."
   }
 ]
