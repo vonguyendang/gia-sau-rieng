@@ -1,0 +1,46 @@
+[
+  {
+    "video_id": "CuHV0T08kH8",
+    "title": "giá sầu riêng hôm nay ngày 24/12/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=CuHV0T08kH8",
+    "published_at": "2026-12-23T15:50:50+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật giá sầu riêng cắt xô tại vườn ngày 24/12/2026 tại khu vực Miền Tây, Tây Nguyên và Miền Đông với Ri6 từ 65.000 - 70.000 đ/kg, Thái từ 100.000 - 105.000 đ/kg.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 105000,
+      "monthong_b": 100000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 53000,
+      "sau_huu": 65000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Nguồn cung sầu riêng hiện tại chưa nhiều, dự báo giá tiếp tục duy trì ổn định và có thể tăng nhẹ."
+  },
+  {
+    "video_id": "jm5LQ8pLuc0",
+    "title": "Giá sầu riêng hôm nay 24/12/2026 giá sầu riêng hôm miền tây, giá sầu riêng thái",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=jm5LQ8pLuc0",
+    "published_at": "2026-12-23T16:40:07+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật giá sầu riêng tại Miền Tây ngày 24/12/2026, ghi nhận giá sầu riêng Thái và Ri6 có xu hướng giảm so với các đợt trước.",
+    "prices": {
+      "ri6_a": 68000,
+      "ri6_b": 68000,
+      "monthong_a": 97000,
+      "monthong_b": 97000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    },
+    "market_sentiment": "giam",
+    "forecast_notes": "Giá sầu riêng có xu hướng giảm nhẹ về quanh mức 95.000 đến 100.000 đồng/kg tùy theo kho và chất lượng trái."
+  }
+]

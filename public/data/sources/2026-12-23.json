@@ -130,5 +130,27 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Thị trường sầu riêng ổn định, các vựa thu mua đều theo tỉ lệ xô 8:2 và 7:3."
+  },
+  {
+    "video_id": "8DAU8axsRRc",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ TƯ NGÀY /23/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=8DAU8axsRRc",
+    "published_at": "2026-12-23T16:31:12+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều 23/12/2026: Thị trường ghi nhận nhịp điều chỉnh hạ nhiệt nhẹ ở phân khúc sầu riêng Thái và ổn định ở dòng Ri6 do các kho cân đối lại tiến độ thu mua cuối tháng.",
+    "prices": {
+      "ri6_a": 84000,
+      "ri6_b": 77000,
+      "monthong_a": 120000,
+      "monthong_b": 110000,
+      "musang_king": 135000,
+      "black_thorn": 130000,
+      "chuong_bo": 53000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "giam",
+    "forecast_notes": "Thị trường chững lại và hạ nhiệt nhẹ do các kho cân đối lại tiến độ đóng hàng cuối tháng."
   }
 ]
