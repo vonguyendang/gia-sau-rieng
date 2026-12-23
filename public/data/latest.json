@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T10:03:54.389004+07:00",
+  "last_updated": "2026-12-23T15:02:34.761506+07:00",
   "latest_day": "2026-12-23",
   "available_days": [
     "2026-12-23",
@@ -312,7 +312,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         {
           "video_id": "Udkf76AXbp4",
@@ -423,6 +423,28 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Nguồn cung quốc tế và nội địa đều thiếu hụt, dự báo giá sầu riêng duy trì ở mức cao."
+        },
+        {
+          "video_id": "3XvYREYKWGQ",
+          "title": "giá sầu riêng trưa nay ngày 23/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=3XvYREYKWGQ",
+          "published_at": "2026-12-23T11:00:54+07:00",
+          "region": "Miền Tây",
+          "summary": "Video cập nhật giá sầu riêng trưa ngày 23/12/2026 tại Miền Tây và các vùng lân cận với các giống Ri6, Thái, Musang King, Black Thorn, Chuồng Bò, Sáu Hữu.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 105000,
+            "monthong_b": 100000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Thị trường sầu riêng ổn định, các vựa thu mua đều theo tỉ lệ xô 8:2 và 7:3."
         }
       ]
     },
