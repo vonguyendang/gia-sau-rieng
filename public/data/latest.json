@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T10:02:57.831976+07:00",
+  "last_updated": "2026-12-24T15:02:51.623764+07:00",
   "latest_day": "2026-12-24",
   "available_days": [
     "2026-12-24",
@@ -313,7 +313,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 5,
+      "source_count": 7,
       "sources": [
         {
           "video_id": "CuHV0T08kH8",
@@ -424,6 +424,50 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Nguồn cung sầu riêng nội địa và quốc tế thiếu hụt, giá sầu riêng duy trì ở mức khá cao và ổn định."
+        },
+        {
+          "video_id": "R9QTt-Qm-Ag",
+          "title": "giá sầu riêng trưa nay ngày 24/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=R9QTt-Qm-Ag",
+          "published_at": "2026-12-24T12:04:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng trưa ngày 24/12/2026 tại Miền Tây và Miền Đông. Ri6 xô vườn 65k-70k, Thái xô vườn 95k-103k, Chuồng Bò 50k-53k, Musang King 115k, Black Thorn 135k, Sáu Hữu 60k-65k.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 103000,
+            "monthong_b": 95000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Nguồn cung sầu riêng không nhiều, giá sầu riêng tại vườn sẽ tiếp tục ổn định và có xu hướng tăng trở lại."
+        },
+        {
+          "video_id": "NDMCjI6ou2Q",
+          "title": "giá sầu riêng hôm nay 24/12 #shorts",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/shorts/NDMCjI6ou2Q",
+          "published_at": "2026-12-24T11:06:58+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại Miền Tây ngày 24/12: Thái đẹp 125k, Thái xô 115-120k, Ri6 xô 83-85k, Musang King 135k.",
+          "prices": {
+            "ri6_a": 85000,
+            "ri6_b": 83000,
+            "monthong_a": 120000,
+            "monthong_b": 115000,
+            "musang_king": 135000,
+            "black_thorn": null,
+            "chuong_bo": null,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Thị trường sầu riêng ổn định tại khu vực Miền Tây với các mức giá tốt cho nông dân."
         }
       ]
     },
