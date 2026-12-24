@@ -40,5 +40,45 @@
     },
     "market_sentiment": "giam",
     "forecast_notes": "Sức mua của thương lái đang chậm lại tạo áp lực lên giá hàng Thái, dự báo thị trường còn dao động trong vài ngày tới."
+  },
+  {
+    "video_id": "Zh0SfRev18A",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BA NGÀY /27/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=Zh0SfRev18A",
+    "published_at": "2026-10-27T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều 27/10/2026: Miền Tây và các khu vực ghi nhận giá sầu riêng Ri6, Thái, Musang King và Black Thorn bứt phá mạnh, giữ mức giá cao.",
+    "prices": {
+      "ri6_a": 75000,
+      "ri6_b": 71000,
+      "monthong_a": 91000,
+      "monthong_b": 88000,
+      "musang_king": 120000,
+      "black_thorn": 130000,
+      "chuong_bo": 35000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "Ze3OWuXyl74",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BA NGÀY /27/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=Ze3OWuXyl74",
+    "published_at": "2026-10-27T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Giá sầu riêng hôm nay tiếp tục xu hướng tăng cao do khan hiếm nguồn cung trên các vùng trồng lớn.",
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 67000,
+      "monthong_a": 78000,
+      "monthong_b": 73000,
+      "musang_king": 130000,
+      "black_thorn": 135000,
+      "chuong_bo": 35000,
+      "sau_huu": null
+    }
   }
 ]

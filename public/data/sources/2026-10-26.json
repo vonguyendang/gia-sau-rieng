@@ -58,5 +58,45 @@
       "chuong_bo": 50000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "WDbmA7I6of8",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI NGÀY /26/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=WDbmA7I6of8",
+    "published_at": "2026-10-26T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều 26/10/2026 ghi nhận mức tăng mạnh trên diện rộng. Sầu riêng Ri6 miền Tây dao động từ 67.000 - 70.000đ/kg, sầu Thái từ 75.000 - 80.000đ/kg, và Black Thorn neo đỉnh từ 130.000 - 135.000đ/kg.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 67000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": 135000,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "iNq1ROM8dFM",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ HAI NGÀY /26/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=iNq1ROM8dFM",
+    "published_at": "2026-10-26T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng sáng nay tại vườn và kho tiếp tục tăng mạnh. Ri6 loại B (xô) dao động từ 65.000 - 67.000đ/kg, loại A từ 80.000 - 82.000đ/kg; Thái loại B từ 71.000 - 72.000đ/kg, loại A từ 88.000 - 92.000đ/kg; Black Thorn giữ mức cao nhất từ 130.000 - 135.000đ/kg.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 76000,
+      "monthong_b": 71000,
+      "musang_king": null,
+      "black_thorn": 135000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
   }
 ]

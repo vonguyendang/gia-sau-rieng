@@ -80,5 +80,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "tGHt_mFdHSw",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BẢY NGÀY /31/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=tGHt_mFdHSw",
+    "published_at": "2026-10-31T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng sáng ngày 31/10/2026 ghi nhận mức giá bùng nổ tăng cao ở nhiều khu vực do nguồn cung khan hiếm.",
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 68000,
+      "monthong_a": 77000,
+      "monthong_b": 72000,
+      "musang_king": 100000,
+      "black_thorn": 120000,
+      "chuong_bo": 45000,
+      "sau_huu": null
+    }
   }
 ]
