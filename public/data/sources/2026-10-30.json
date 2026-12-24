@@ -40,5 +40,45 @@
       "chuong_bo": 50000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "gqFgNkTEN4Q",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ SÁU NGÀY /30/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=gqFgNkTEN4Q",
+    "published_at": "2026-10-30T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều nay ngày 30/10/2026 tiếp tục bật tăng mạnh ở cả miền Tây, miền Đông và Tây Nguyên. Ri6 miền Tây dao động từ 70.000 - 72.000đ/kg, sầu Thái xô từ 77.000 - 83.000đ/kg.",
+    "prices": {
+      "ri6_a": 72000,
+      "ri6_b": 70000,
+      "monthong_a": 83000,
+      "monthong_b": 77000,
+      "musang_king": 100000,
+      "black_thorn": 120000,
+      "chuong_bo": 45000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "adh4id-lXPY",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ SÁU NGÀY /30/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=adh4id-lXPY",
+    "published_at": "2026-10-30T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin sáng 30/10/2026 ghi nhận nguồn cung sầu riêng ngoài vườn khan hiếm, kho bãi đẩy mạnh thu mua với mức giá cao và ổn định ở các vùng miền Tây, Đông Nam Bộ và Tây Nguyên.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 67000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

@@ -80,5 +80,45 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "3TMQFDZ739k",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ TƯ NGÀY /28/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=3TMQFDZ739k",
+    "published_at": "2026-10-28T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 28/10/2026 tại Miền Tây, Tây Nguyên và Đông Nam Bộ. Sầu riêng Thái và Ri6 duy trì mức giá cao, chuồng bò tăng đột biến.",
+    "prices": {
+      "ri6_a": 71000,
+      "ri6_b": 66000,
+      "monthong_a": 77000,
+      "monthong_b": 72000,
+      "musang_king": 98000,
+      "black_thorn": 108000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "xCl95cIqQms",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /28/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=xCl95cIqQms",
+    "published_at": "2026-10-28T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Thị trường sầu riêng tiếp tục tăng giá mạnh trên diện rộng ở cả Miền Tây và Tây Nguyên do nguồn cung khan hiếm và nhu cầu xuất khẩu cao.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 67000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 120000,
+      "black_thorn": 130000,
+      "chuong_bo": 35000,
+      "sau_huu": null
+    }
   }
 ]

@@ -38,5 +38,45 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "CVFxZ0MWrS8",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ NĂM NGÀY /29/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=CVFxZ0MWrS8",
+    "published_at": "2026-10-29T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Bản tin cập nhật giá sầu riêng chiều ngày 29/10/2026 tại các vựa và vườn. Sầu riêng Ri6 xô dao động 67.000 - 70.000 đ/kg, Thái xô từ 75.000 - 80.000 đ/kg, Chuồng bò 40.000 - 45.000 đ/kg, Black Thorn từ 110.000 - 120.000 đ/kg.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 67000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": 120000,
+      "chuong_bo": 45000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "H7LFRKAjgec",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ NĂM NGÀY /29/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=H7LFRKAjgec",
+    "published_at": "2026-10-29T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng sáng 29/10/2026 tại Miền Tây và Đăk Lăk: Ri6 loại B từ 66.000đ/kg, Thái loại B từ 72.000đ/kg, Musang King và Black Thorn duy trì mức giá cao do hút hàng.",
+    "prices": {
+      "ri6_a": 71000,
+      "ri6_b": 66000,
+      "monthong_a": 77000,
+      "monthong_b": 72000,
+      "musang_king": 98000,
+      "black_thorn": 108000,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
   }
 ]
