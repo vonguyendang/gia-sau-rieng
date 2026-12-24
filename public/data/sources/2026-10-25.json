@@ -40,5 +40,25 @@
       "chuong_bo": 37000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "X-7VOHLTRLk",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY CHỦ NHẬT NGÀY /25/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=X-7VOHLTRLk",
+    "published_at": "2026-10-25T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin sáng ngày 25/10/2026 ghi nhận giá sầu riêng tăng mạnh trên diện rộng do khan hiếm hàng. Ri6 miền Tây dao động từ 67.000 đến 73.000 đ/kg, sầu Thái từ 75.000 đến 80.000 đ/kg, Musang King 115.000 đ/kg và Black Thorn lên đến 130.000 - 135.000 đ/kg.",
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 67000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 115000,
+      "black_thorn": 130000,
+      "chuong_bo": 35000,
+      "sau_huu": null
+    }
   }
 ]
