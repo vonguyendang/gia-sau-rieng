@@ -152,5 +152,27 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Thị trường sầu riêng ổn định tại khu vực Miền Tây với các mức giá tốt cho nông dân."
+  },
+  {
+    "video_id": "xEijMTNnm2s",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ NĂM NGÀY /24/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=xEijMTNnm2s",
+    "published_at": "2026-12-24T16:27:16+07:00",
+    "region": "Miền Tây",
+    "summary": "Bản tin cập nhật giá sầu riêng chiều 24/12/2026 tại Miền Tây, miền Đông và Tây Nguyên. Ri6 xô loại B dao động từ 67k-69k, Thái loại B từ 96k-100k, Sáu Hữu từ 60k-65k, Chuồng Bò từ 48k-53k, Musang King từ 110k-115k và Black Thorn đạt 135k/kg.",
+    "prices": {
+      "ri6_a": 72000,
+      "ri6_b": 67000,
+      "monthong_a": 103000,
+      "monthong_b": 98000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 48000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Thị trường duy trì nhịp giá ổn định do nguồn cung cuối vụ không còn nhiều và các vựa thu mua cân đối lượng hàng đều đặn."
   }
 ]
