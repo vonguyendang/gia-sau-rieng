@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T06:33:44.028674+07:00",
+  "last_updated": "2026-12-25T10:03:00.600831+07:00",
   "latest_day": "2026-12-25",
   "available_days": [
     "2026-12-25",
@@ -314,7 +314,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 2,
+      "source_count": 5,
       "sources": [
         {
           "video_id": "mhE6_N_i70g",
@@ -359,6 +359,72 @@
           },
           "market_sentiment": "giam",
           "forecast_notes": "Giá sầu riêng tại các kho thu mua có xu hướng giảm nhẹ nhẹ, lực mua tại vựa chững lại."
+        },
+        {
+          "video_id": "GqiRSTQV3JE",
+          "title": "Giá Sầu Riêng Hôm Nay 25/12/2026: Sầu Thái Bất Ngờ Tăng 9.000đ/Kg, Nhà Vườn Phấn Khởi!",
+          "channel_name": "VTC Nông Nghiệp Xanh",
+          "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+          "video_url": "https://www.youtube.com/watch?v=GqiRSTQV3JE",
+          "published_at": "2026-12-25T08:01:04.540434+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng ngày 25/12/2026 tại khu vực đồng bằng sông Cửu Long ghi nhận sầu Thái tăng mạnh lên mức 125.000 - 132.000đ/kg đối với loại A, trong khi Ri6 có xu hướng giảm nhẹ ở một số phân khúc.",
+          "prices": {
+            "ri6_a": 74000,
+            "ri6_b": 69000,
+            "monthong_a": 117000,
+            "monthong_b": 112000,
+            "musang_king": 115000,
+            "black_thorn": null,
+            "chuong_bo": 50000,
+            "sau_huu": 58000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Sầu Thái bất ngờ tăng 9.000đ/kg do nhu cầu chuẩn bị hàng phục vụ Tết Dương lịch và Tết Nguyên đán 2027."
+        },
+        {
+          "video_id": "vGa-AZ66IL0",
+          "title": "Giá sầu riêng hôm nay ngày 25/12/2026, thị trường sầu riêng, sầu riêng miền tây",
+          "channel_name": "Thắm Trần Vlog",
+          "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+          "video_url": "https://www.youtube.com/watch?v=vGa-AZ66IL0",
+          "published_at": "2026-12-24T20:29:36+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại Miền Tây ngày 25/12/2026: Sầu Thái loại A 114k-118k, loại B 94k-98k; Ri6 loại A 68k-84k, loại B 40k-68k; Black Thorn 150k-155k; Musang King 135k; Sáu Hữu 80k; Chuồng Bò loại A 64k, loại B 49k.",
+          "prices": {
+            "ri6_a": 45000,
+            "ri6_b": 40000,
+            "monthong_a": 99000,
+            "monthong_b": 94000,
+            "musang_king": 135000,
+            "black_thorn": 150000,
+            "chuong_bo": 49000,
+            "sau_huu": 55000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Thị trường sầu riêng ổn định, giá cả phân hóa theo chất lượng và từng giống sầu riêng."
+        },
+        {
+          "video_id": "a-9P9UhqpsE",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ SÁU NGÀY /25/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=a-9P9UhqpsE",
+          "published_at": "2026-12-25T09:02:08.374681+07:00",
+          "region": "Miền Tây",
+          "summary": "Thị trường sầu riêng sáng 25/12/2026 ghi nhận giá xô tại vườn ổn định với Ri6 từ 65.000 - 70.000đ/kg, sầu Thái từ 95.000 - 103.000đ/kg do nguồn cung hạn chế.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 103000,
+            "monthong_b": 95000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Nguồn cung sầu riêng thực tế đang cạn kiệt, áp lực gom hàng giữ vững giá tốt tại vườn."
         }
       ]
     },
