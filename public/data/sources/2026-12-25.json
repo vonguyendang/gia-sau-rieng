@@ -152,5 +152,27 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Giá sầu riêng xô lùa tại vườn duy trì ổn định với Ri6 ở mức 65.000 đồng/kg và Thái ở mức 95.000 đồng/kg."
+  },
+  {
+    "video_id": "LDy7b6lW5no",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ SÁU NGÀY /25/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=LDy7b6lW5no",
+    "published_at": "2026-12-25T16:58:25+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng chiều 25/12/2026 tại Miền Tây, Miền Đông và Tây Nguyên. Ri6 xô vườn dao động từ 65.000 - 70.000 đ/kg, Thái xô từ 95.000 - 103.000 đ/kg, thị trường có xu hướng nhích nhẹ.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 103000,
+      "monthong_b": 95000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 53000,
+      "sau_huu": 65000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sức mua tại các kho đang phục hồi tích cực trước kỳ nghỉ cuối năm, dự báo giá sầu riêng có thể nhích tăng nhẹ."
   }
 ]

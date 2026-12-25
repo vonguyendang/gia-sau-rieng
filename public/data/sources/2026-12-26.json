@@ -1,0 +1,46 @@
+[
+  {
+    "video_id": "U7gITUN0sYE",
+    "title": "giá sầu riêng hôm nay ngày 26/12/20266",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=U7gITUN0sYE",
+    "published_at": "2026-12-25T16:24:41+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng cắt xô tại vườn ngày 26/12/2026: Ri6 miền Tây từ 65.000 - 70.000 đ/kg, Thái (Monthong) từ 95.000 - 103.000 đ/kg, Chuồng bò 50.000 - 53.000 đ/kg, Musang King 115.000 đ/kg, Black Thorn 135.000 đ/kg, Sáu Hữu 60.000 - 65.000 đ/kg.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 103000,
+      "monthong_b": 95000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 53000,
+      "sau_huu": 65000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Cung cầu sầu riêng khan hiếm, kho đang gom hàng dự báo giá tiếp tục giữ vững hoặc tăng nhẹ thời gian tới."
+  },
+  {
+    "video_id": "wgoHULwrfog",
+    "title": "giá sầu riêng hôm nay ngày 26/12/2026 giá sầu riêng miền tây, cập nhật mới nhất",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=wgoHULwrfog",
+    "published_at": "2026-12-25T16:40:16+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật giá thu mua sầu riêng tại các kho thuộc khu vực Miền Tây, trong đó Ri6 loại đẹp dao động quanh mức 82.000 - 84.000 đ/kg và Thái (Monthong) loại đẹp từ 116.000 - 120.000 đ/kg.",
+    "prices": {
+      "ri6_a": 74000,
+      "ri6_b": 69000,
+      "monthong_a": 101000,
+      "monthong_b": 96000,
+      "musang_king": 135000,
+      "black_thorn": 155000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Giá sầu riêng ổn định tại các kho, nguồn cung và giao dịch diễn ra đều đặn."
+  }
+]
