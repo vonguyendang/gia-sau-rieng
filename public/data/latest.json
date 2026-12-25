@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T10:03:00.600831+07:00",
+  "last_updated": "2026-12-25T15:02:50.279185+07:00",
   "latest_day": "2026-12-25",
   "available_days": [
     "2026-12-25",
@@ -314,7 +314,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 5,
+      "source_count": 7,
       "sources": [
         {
           "video_id": "mhE6_N_i70g",
@@ -425,6 +425,50 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Nguồn cung sầu riêng thực tế đang cạn kiệt, áp lực gom hàng giữ vững giá tốt tại vườn."
+        },
+        {
+          "video_id": "O-tnpnqNSxM",
+          "title": "giá sầu riêng trưa nay ngày 25/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=O-tnpnqNSxM",
+          "published_at": "2026-12-25T11:20:31+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng cắt xô tại vườn ngày 25/12/2026: Ri6 miền Tây dao động 65.000 - 70.000 đ/kg, sầu Thái từ 95.000 - 103.000 đ/kg, các giống đặc sản ổn định.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 103000,
+            "monthong_b": 95000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Kho đang gom hàng đi Trung Quốc, dự báo giá giữ vững hoặc tăng nhẹ"
+        },
+        {
+          "video_id": "5GXmdFnEzHU",
+          "title": "sầu riêng xô lùa giá bao nhiêu",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/shorts/5GXmdFnEzHU",
+          "published_at": "2026-12-25T09:20:41+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng xô lùa tại vườn: sầu riêng Thái khoảng 95.000 đồng/kg, sầu riêng Ri6 khoảng 65.000 đồng/kg.",
+          "prices": {
+            "ri6_a": 65000,
+            "ri6_b": 65000,
+            "monthong_a": 95000,
+            "monthong_b": 95000,
+            "musang_king": null,
+            "black_thorn": null,
+            "chuong_bo": null,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng xô lùa tại vườn duy trì ổn định với Ri6 ở mức 65.000 đồng/kg và Thái ở mức 95.000 đồng/kg."
         }
       ]
     },
