@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T19:01:39.170083+07:00",
+  "last_updated": "2026-12-26T06:29:02.474205+07:00",
   "latest_day": "2026-12-26",
   "available_days": [
     "2026-12-26",
@@ -12022,7 +12022,7 @@
           "sau_huu": null
         }
       },
-      "source_count": 2,
+      "source_count": 3,
       "sources": []
     },
     "2026-03-31": {
@@ -12071,7 +12071,7 @@
           "sau_huu": null
         }
       },
-      "source_count": 1,
+      "source_count": 2,
       "sources": []
     },
     "2026-03-30": {
@@ -12082,7 +12082,7 @@
         "monthong_b": 75000,
         "musang_king": 138000,
         "black_thorn": null,
-        "chuong_bo": null,
+        "chuong_bo": 50000,
         "sau_huu": null
       },
       "by_region": {
@@ -12094,7 +12094,7 @@
           "monthong_b": 75000,
           "musang_king": 138000,
           "black_thorn": null,
-          "chuong_bo": null,
+          "chuong_bo": 50000,
           "sau_huu": null
         },
         "miendong": {
@@ -12105,7 +12105,7 @@
           "monthong_b": 71000,
           "musang_king": 131000,
           "black_thorn": null,
-          "chuong_bo": null,
+          "chuong_bo": 48000,
           "sau_huu": null
         },
         "taynguyen": {
@@ -12116,11 +12116,11 @@
           "monthong_b": 82000,
           "musang_king": 152000,
           "black_thorn": null,
-          "chuong_bo": null,
+          "chuong_bo": 50000,
           "sau_huu": null
         }
       },
-      "source_count": 1,
+      "source_count": 2,
       "sources": []
     },
     "2026-03-28": {

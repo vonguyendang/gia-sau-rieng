@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "ckfsCab7kds",
+    "title": "giá sầu riêng trưa nay ngày 31/3/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=ckfsCab7kds",
+    "published_at": "2026-03-31T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng trưa ngày 31/3/2026 tại khu vực Miền Tây ghi nhận xu hướng tăng mạnh ở các loại, đặc biệt là sầu riêng Thái và Musang King.",
+    "prices": {
+      "ri6_a": 65000,
+      "ri6_b": 60000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 145000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

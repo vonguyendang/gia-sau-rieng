@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T19:01:39.170083+07:00",
+  "last_updated": "2026-12-26T06:29:02.474205+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -1985,7 +1985,7 @@
         "monthong_b": 75000,
         "musang_king": 138000,
         "black_thorn": null,
-        "chuong_bo": null,
+        "chuong_bo": 50000,
         "sau_huu": null
       },
       "sources": [
@@ -2008,6 +2008,26 @@
             "chuong_bo": null,
             "sau_huu": null
           }
+        },
+        {
+          "video_id": "8sIjnAr7eVs",
+          "title": "giá sầu riêng hôm nay ngày 30/3/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=8sIjnAr7eVs",
+          "published_at": "2026-03-30T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng hôm nay 30/3/2026 tại Miền Tây có xu hướng bật tăng nhẹ, Thái xô loại B dao động 115k-145k và Ri6 xô loại B khoảng 58k.",
+          "prices": {
+            "ri6_a": 63000,
+            "ri6_b": 58000,
+            "monthong_a": 120000,
+            "monthong_b": 115000,
+            "musang_king": 140000,
+            "black_thorn": null,
+            "chuong_bo": 50000,
+            "sau_huu": null
+          }
         }
       ],
       "by_region": {
@@ -2019,7 +2039,7 @@
           "monthong_b": 75000,
           "musang_king": 138000,
           "black_thorn": null,
-          "chuong_bo": null,
+          "chuong_bo": 50000,
           "sau_huu": null
         },
         "miendong": {
@@ -2030,7 +2050,7 @@
           "monthong_b": 71000,
           "musang_king": 131000,
           "black_thorn": null,
-          "chuong_bo": null,
+          "chuong_bo": 48000,
           "sau_huu": null
         },
         "taynguyen": {
@@ -2041,7 +2061,7 @@
           "monthong_b": 82000,
           "musang_king": 152000,
           "black_thorn": null,
-          "chuong_bo": null,
+          "chuong_bo": 50000,
           "sau_huu": null
         }
       }
@@ -2073,6 +2093,26 @@
             "monthong_a": 80000,
             "monthong_b": 75000,
             "musang_king": 140000,
+            "black_thorn": null,
+            "chuong_bo": null,
+            "sau_huu": null
+          }
+        },
+        {
+          "video_id": "ckfsCab7kds",
+          "title": "giá sầu riêng trưa nay ngày 31/3/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=ckfsCab7kds",
+          "published_at": "2026-03-31T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng trưa ngày 31/3/2026 tại khu vực Miền Tây ghi nhận xu hướng tăng mạnh ở các loại, đặc biệt là sầu riêng Thái và Musang King.",
+          "prices": {
+            "ri6_a": 65000,
+            "ri6_b": 60000,
+            "monthong_a": 80000,
+            "monthong_b": 75000,
+            "musang_king": 145000,
             "black_thorn": null,
             "chuong_bo": null,
             "sau_huu": null
@@ -2161,6 +2201,26 @@
             "ri6_b": 60000,
             "monthong_a": 82000,
             "monthong_b": 77000,
+            "musang_king": 145000,
+            "black_thorn": null,
+            "chuong_bo": null,
+            "sau_huu": null
+          }
+        },
+        {
+          "video_id": "yjwFEGMAO7E",
+          "title": "giá sầu riêng trưa nay ngày 1/4/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=yjwFEGMAO7E",
+          "published_at": "2026-04-01T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại Miền Tây ngày 1/4/2026: Ri6 xô vườn từ 60.000 - 65.000 đ/kg, sầu Thái xô vườn từ 85.000 - 90.000 đ/kg, sầu Musang King hàng đẹp dao động đến 145.000 đ/kg.",
+          "prices": {
+            "ri6_a": 65000,
+            "ri6_b": 60000,
+            "monthong_a": 90000,
+            "monthong_b": 85000,
             "musang_king": 145000,
             "black_thorn": null,
             "chuong_bo": null,
