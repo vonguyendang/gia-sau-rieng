@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T10:04:24.886133+07:00",
+  "last_updated": "2026-12-26T15:02:58.815534+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -30605,6 +30605,50 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Áp lực gom hàng nước rút trước kỳ nghỉ giúp khung giá bảo lãnh đầu ra neo ở mức cao, nguồn cung thực tế cạn kiệt."
+        },
+        {
+          "video_id": "BH8SRmxPxQo",
+          "title": "giá sầu riêng trưa nay ngày 26/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=BH8SRmxPxQo",
+          "published_at": "2026-12-26T11:54:47+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng trưa ngày 26/12/2026 tại vườn: Ri6 Miền Tây từ 65.000 - 70.000 đ/kg, Thái (Monthong) từ 95.000 - 105.000 đ/kg, Chuồng bò 50.000 - 53.000 đ/kg, Musang King 115.000 đ/kg, Black Thorn 135.000 đ/kg, Sáu Hữu 60.000 - 65.000 đ/kg theo tỷ lệ cắt xô 8:2 và 7:3.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 105000,
+            "monthong_b": 95000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Kho đang gom hàng đi Trung Quốc, nguồn cung khan hiếm, giá sầu riêng tiếp tục duy trì mức cao và có xu hướng tăng nhẹ."
+        },
+        {
+          "video_id": "Dh0PwzhlvDY",
+          "title": "giá sầu riêng hôm nay 26/12/2026 tại kho",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/shorts/Dh0PwzhlvDY",
+          "published_at": "2026-12-26T10:24:28+07:00",
+          "region": "Miền Tây",
+          "summary": "Báo giá sầu riêng ngày 26/12/2026 tại Miền Tây: Ri6 từ 68.000 - 83.000 đ/kg, Thái Vip từ 110.000 - 120.000 đ/kg, Musang King 130.000 - 135.000 đ/kg và Chuồng Bò từ 49.000 - 64.000 đ/kg.",
+          "prices": {
+            "ri6_a": 73000,
+            "ri6_b": 68000,
+            "monthong_a": 120000,
+            "monthong_b": 114000,
+            "musang_king": 130000,
+            "black_thorn": null,
+            "chuong_bo": 50000,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng tại khu vực miền Tây ổn định với các mức giá cho Ri6, Thái, Musang King và Chuồng Bò theo báo giá."
         }
       ],
       "by_region": {
