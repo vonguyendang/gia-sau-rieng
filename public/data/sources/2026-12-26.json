@@ -42,5 +42,49 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Giá sầu riêng ổn định tại các kho, nguồn cung và giao dịch diễn ra đều đặn."
+  },
+  {
+    "video_id": "c1aZYWBv5ms",
+    "title": "Giá Sầu Riêng Hôm Nay Ngày 26/12/2026: Sầu Thái Bất Ngờ Giảm 6.000 Đồng/Kg!",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=c1aZYWBv5ms",
+    "published_at": "2026-12-26T08:30:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng Thái tại khu vực Đồng bằng sông Cửu Long quay đầu giảm 5.000 - 6.000 đ/kg (Thái B từ 96.000 - 105.000 đ/kg), trong khi sầu riêng Ri6 giữ mức ổn định với giá Ri6 B từ 68.000 - 69.000 đ/kg.",
+    "prices": {
+      "ri6_a": 69000,
+      "ri6_b": 68000,
+      "monthong_a": 105000,
+      "monthong_b": 96000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    },
+    "market_sentiment": "giam",
+    "forecast_notes": "Giá sầu riêng những ngày tới dự báo tiếp tục biến động tùy thuộc vào sức mua xuất khẩu và chất lượng kiểm soát dư lượng của từng lô hàng."
+  },
+  {
+    "video_id": "wxT3--arJz0",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BẢY NGÀY /26/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=wxT3--arJz0",
+    "published_at": "2026-12-26T09:00:16+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng hôm nay tăng mạnh vững, thị trường tạo lợi thế cho nhà vườn. Các giống như Ri6, Thái, Musang King và Black Thorn đều duy trì mức giá tốt tại vườn và các kho miền Tây.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 103000,
+      "monthong_b": 95000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Áp lực gom hàng nước rút trước kỳ nghỉ giúp khung giá bảo lãnh đầu ra neo ở mức cao, nguồn cung thực tế cạn kiệt."
   }
 ]
