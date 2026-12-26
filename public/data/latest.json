@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T19:02:54.155690+07:00",
+  "last_updated": "2026-12-26T23:59:07.275912+07:00",
   "latest_day": "2026-12-27",
   "available_days": [
     "2026-12-27",
@@ -316,7 +316,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         {
           "video_id": "SfQSJuLG-sc",
@@ -361,6 +361,28 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Giá sầu riêng các giống cơ bản duy trì ổn định, kho tiếp tục gom hàng đều đặn."
+        },
+        {
+          "video_id": "zkfTnae6Iqw",
+          "title": "Giá sầu riêng hôm nay ngày 27/12/2026, thị trường sầu riêng,  miền tây,cai lậy, cá bè, tiền Giang",
+          "channel_name": "Thắm Trần Vlog",
+          "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+          "video_url": "https://www.youtube.com/watch?v=zkfTnae6Iqw",
+          "published_at": "2026-12-26T20:48:27+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại Cai Lậy và Cái Bè, Tiền Giang: Ri6 loại B từ 67k, Thái loại B từ 95k, Musang King và Black Thorn dao động ở mức cao.",
+          "prices": {
+            "ri6_a": 72000,
+            "ri6_b": 67000,
+            "monthong_a": 100000,
+            "monthong_b": 95000,
+            "musang_king": 112000,
+            "black_thorn": 130000,
+            "chuong_bo": 48000,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Thị trường thu mua sầu riêng tại Cai Lậy, Cái Bè, Tiền Giang ổn định, hàng đẹp tuyển chọn được giá cao."
         }
       ]
     },
