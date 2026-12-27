@@ -255,9 +255,9 @@ function renderForecastCard() {
       ? `${formatNumber(item.projectedMax3d)} đ/kg`
       : `${formatNumber(item.projectedMin3d)} - ${formatNumber(item.projectedMax3d)} đ/kg`;
 
-    const deltaSign = item.projectedDelta3d > 0 ? '+' : '';
+    const deltaSign = item.projectedDelta3d > 0 ? '+' : '-';
     const deltaText = item.projectedDelta3d !== 0
-      ? `(${deltaSign}${formatNumber(item.projectedDelta3d)} đ)`
+      ? `(${deltaSign}${formatNumber(Math.abs(item.projectedDelta3d))} đ)`
       : '(Ổn định)';
 
     html += `
