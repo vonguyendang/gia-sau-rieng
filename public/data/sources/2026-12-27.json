@@ -108,5 +108,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Nguồn cung sầu riêng hiện không nhiều, giá tiếp tục duy trì ổn định ở mức cao và có thể tăng thêm."
+  },
+  {
+    "video_id": "qzLSt_-SzXw",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY CHỦ NHẬT NGÀY /27/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=qzLSt_-SzXw",
+    "published_at": "2026-12-27T16:20:21+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 27/12/2026 tại Miền Tây, Miền Đông và Tây Nguyên. Ri6 xô vườn ổn định từ 65.000 - 70.000 đ/kg, Thái đẹp từ 95.000 - 105.000 đ/kg, cùng các dòng đặc sản như Musang King, Black Thorn duy trì mức giá cao.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 105000,
+      "monthong_b": 95000,
+      "musang_king": 135000,
+      "black_thorn": 155000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Thị trường giữ nhịp ổn định bền bỉ từ miền Tây lên miền Đông và Tây Nguyên do nguồn cung hạn chế và nhu cầu dịp cuối năm cao."
   }
 ]
