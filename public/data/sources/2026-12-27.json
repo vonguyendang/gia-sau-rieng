@@ -64,5 +64,27 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Thị trường thu mua sầu riêng tại Cai Lậy, Cái Bè, Tiền Giang ổn định, hàng đẹp tuyển chọn được giá cao."
+  },
+  {
+    "video_id": "If_bVFbK1iM",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY CHỦ NHẬT NGÀY /27/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=If_bVFbK1iM",
+    "published_at": "2026-12-27T09:07:19.244538+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng sáng 27/12/2026 tại Miền Tây, Miền Đông và Tây Nguyên. Sầu riêng Ri6 và Thái tiếp tục giữ giá tốt, hàng xô vườn giao động ổn định theo tỉ lệ 7:3 và 8:2.",
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 68000,
+      "monthong_a": 110000,
+      "monthong_b": 105000,
+      "musang_king": 135000,
+      "black_thorn": 155000,
+      "chuong_bo": 50000,
+      "sau_huu": 62000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sức mua cận Tết tốt, nguồn cung thực tế tại vườn hụt rõ rệt do thời tiết thất thường, dự báo giá giữ vững hoặc neo ở mức cao."
   }
 ]
