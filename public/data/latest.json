@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T10:02:12.149581+07:00",
+  "last_updated": "2026-12-27T15:02:25.513863+07:00",
   "latest_day": "2026-12-27",
   "available_days": [
     "2026-12-27",
@@ -316,7 +316,7 @@
           "sau_huu": 65000
         }
       },
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         {
           "video_id": "SfQSJuLG-sc",
@@ -405,6 +405,28 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Sức mua cận Tết tốt, nguồn cung thực tế tại vườn hụt rõ rệt do thời tiết thất thường, dự báo giá giữ vững hoặc neo ở mức cao."
+        },
+        {
+          "video_id": "mxc4wdz3hmk",
+          "title": "giá sầu riêng trưa nay ngày 27/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=mxc4wdz3hmk",
+          "published_at": "2026-12-27T10:39:26+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại vườn ngày 27/12/2026: Ri6 miền Tây 65-70k, Thái 95-105k, Chuồng bò 50-53k, Musang King 115k, Black Thorn 135k, Sáu Hữu 60-65k.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 105000,
+            "monthong_b": 95000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Nguồn cung sầu riêng hiện không nhiều, giá tiếp tục duy trì ổn định ở mức cao và có thể tăng thêm."
         }
       ]
     },
