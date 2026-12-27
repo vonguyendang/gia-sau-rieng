@@ -8639,10 +8639,10 @@
     },
     "2026-07-14": {
       "daily_average": {
-        "ri6_a": 33,
-        "ri6_b": 18,
-        "monthong_a": 63,
-        "monthong_b": 43,
+        "ri6_a": 33000,
+        "ri6_b": 18000,
+        "monthong_a": 63000,
+        "monthong_b": 43000,
         "musang_king": null,
         "black_thorn": null,
         "chuong_bo": null,
@@ -8673,10 +8673,10 @@
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 33,
-          "ri6_b": 18,
-          "monthong_a": 63,
-          "monthong_b": 43,
+          "ri6_a": 33000,
+          "ri6_b": 18000,
+          "monthong_a": 63000,
+          "monthong_b": 43000,
           "musang_king": null,
           "black_thorn": null,
           "chuong_bo": null,
@@ -26696,7 +26696,7 @@
         },
         "taynguyen": {
           "name": "Tây Nguyên",
-          "ri6_a": 75000,
+          "ri6_a": 56000,
           "ri6_b": 51000,
           "monthong_a": 132000,
           "monthong_b": 121000,
