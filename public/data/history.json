@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T00:30:22.115331+07:00",
+  "last_updated": "2026-12-28T10:02:38.691823+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -30945,6 +30945,50 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Giá sầu riêng tại các kho cơ bản ổn định, hàng xô lùa dao động tùy theo khu vực và chất lượng trái."
+        },
+        {
+          "video_id": "8nKR40qIVsw",
+          "title": "GIÁ SẦU RIÊNG HÔM NAY NGÀY 28/12/2026: GIẢM MẠNH NHIỀU NƠI, MUSANG KING MẤT TỚI 15.000 ĐỒNG/KG!",
+          "channel_name": "VTC Nông Nghiệp Xanh",
+          "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+          "video_url": "https://www.youtube.com/watch?v=8nKR40qIVsw",
+          "published_at": "2026-12-28T07:34:58+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng ngày 28/12/2026 tại khu vực ĐBSCL ghi nhận giảm mạnh ở nhiều giống, trong đó Musang King giảm tới 15.000 đồng/kg do thị trường thắt chặt tiêu chuẩn xuất khẩu.",
+          "prices": {
+            "ri6_a": 55000,
+            "ri6_b": 50000,
+            "monthong_a": 100000,
+            "monthong_b": 95000,
+            "musang_king": 115000,
+            "black_thorn": null,
+            "chuong_bo": 50000,
+            "sau_huu": 58000
+          },
+          "market_sentiment": "giam",
+          "forecast_notes": "Thị trường đang siết chặt chất lượng và điều chỉnh giảm mạnh, nhà vườn nên theo dõi sát giá địa phương và không nên quá nóng vội."
+        },
+        {
+          "video_id": "p0nteppDp_8",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ HAI NGÀY /28/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=p0nteppDp_8",
+          "published_at": "2026-12-28T09:06:49.686261+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại các kho và vườn ngày 28/12/2026. Giá sầu riêng Ri6 xô từ 65.000 - 84.000 đ/kg, Thái (Monthong) từ 95.000 - 125.000 đ/kg, Musang King từ 140.000 đ/kg, Black Thorn từ 160.000 đ/kg, Chuồng Bò từ 65.000 đ/kg, Sáu Hữu từ 80.000 đ/kg.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 100000,
+            "monthong_b": 95000,
+            "musang_king": 140000,
+            "black_thorn": 160000,
+            "chuong_bo": 50000,
+            "sau_huu": 55000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Thị trường sầu riêng tiếp tục khởi sắc và ổn định bền bỉ nhờ nguồn cung thực tế còn hạn chế và nhu cầu dịp cuối năm cao."
         }
       ],
       "by_region": {
