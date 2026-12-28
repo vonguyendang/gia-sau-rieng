@@ -36327,5 +36327,56 @@
     "processed_at": "2026-12-28T20:38:36.248799+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "-5hpnSLmXCg": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "cập nhật mới nhất sầu riêng miền tây, giá lên nhẹ",
+    "processed_at": "2026-12-29T02:02:35.283509+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 75000,
+      "ri6_b": 70000,
+      "monthong_a": 130000,
+      "monthong_b": 125000,
+      "musang_king": 135000,
+      "black_thorn": null,
+      "chuong_bo": 50000,
+      "sau_huu": null
+    }
+  },
+  "PYV0JTisyQ8": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "sầu riêng tại kho hôm nay #trend #durian #shorts",
+    "processed_at": "2026-12-29T02:02:51.450236+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 85000,
+      "ri6_b": 85000,
+      "monthong_a": 140000,
+      "monthong_b": 140000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "V-mwJ-RV_90": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "sầu riêng tại kho cập nhật mới nhất #shorts",
+    "processed_at": "2026-12-29T02:03:01.077155+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 85000,
+      "ri6_b": 85000,
+      "monthong_a": 140000,
+      "monthong_b": 140000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }
