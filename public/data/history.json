@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T15:25:38.066009+07:00",
+  "last_updated": "2026-12-28T19:09:17.152317+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -31469,6 +31469,50 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Thị trường sầu riêng tại Miền Tây cập nhật ngày 28/12/2026 với nguồn hàng đầy đủ, giá cả ổn định."
+        },
+        {
+          "video_id": "s2oi-dayzYw",
+          "title": "Giá sầu riêng hôm nay 30/12/2026 giá sầu riêng miền tây, cập nhật giá sầu riêng",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/watch?v=s2oi-dayzYw",
+          "published_at": "2026-12-28T16:40:07+07:00",
+          "region": "Miền Tây",
+          "summary": "Video cập nhật bảng giá sầu riêng tại các kho khu vực Miền Tây ngày 30/12/2026. Giá Ri6 loại A cao nhất 95.000đ/kg, sầu riêng Thái (Monthong) dao động từ 108.000 đến 128.000đ/kg tùy kho.",
+          "prices": {
+            "ri6_a": 95000,
+            "ri6_b": 87000,
+            "monthong_a": 113000,
+            "monthong_b": 108000,
+            "musang_king": 138000,
+            "black_thorn": 164000,
+            "chuong_bo": 50000,
+            "sau_huu": 55000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng ổn định tuỳ theo từng vựa và tỉ lệ xô tại vườn."
+        },
+        {
+          "video_id": "M8ZO6HdN_sM",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI NGÀY /28/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=M8ZO6HdN_sM",
+          "published_at": "2026-12-28T16:16:11+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng chiều ngày 28/12/2026 tại khu vực Miền Tây và các vùng lân cận. Sầu riêng Ri6 xô vườn dao động từ 66.000 - 69.000 đ/kg, sầu riêng Thái loại B từ 95.000 đ/kg và loại A từ 105.000 đ/kg trở lên.",
+          "prices": {
+            "ri6_a": 69000,
+            "ri6_b": 66000,
+            "monthong_a": 105000,
+            "monthong_b": 95000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Thị trường sầu riêng tiếp tục khởi sắc và giữ vững nhịp ổn định, phân khúc sầu riêng Thái và các giống đặc sản đang có xu hướng nhích tăng nhẹ do nguồn cung hạn chế và nhu cầu gom hàng cuối năm cao."
         }
       ],
       "by_region": {
@@ -31504,6 +31548,77 @@
           "black_thorn": 135000,
           "chuong_bo": 50000,
           "sau_huu": 60000
+        }
+      }
+    },
+    "2026-12-29": {
+      "daily_average": {
+        "ri6_a": 70000,
+        "ri6_b": 65000,
+        "monthong_a": 105000,
+        "monthong_b": 95000,
+        "musang_king": 115000,
+        "black_thorn": 135000,
+        "chuong_bo": 53000,
+        "sau_huu": 65000
+      },
+      "sources": [
+        {
+          "video_id": "C4CKvn_m_0E",
+          "title": "giá sầu riêng hôm nay ngày 29/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=C4CKvn_m_0E",
+          "published_at": "2026-12-28T15:19:39+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng tại vườn ngày 29/12/2026: Ri6 Miền Tây 65.000 - 70.000 đ/kg, Thái (Monthong) 95.000 - 105.000 đ/kg, các giống đặc sản duy trì mức cao do kho gom hàng mạnh.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 105000,
+            "monthong_b": 95000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Kho xưởng đang cần hàng và thiếu hụt nguồn cung cuối vụ, dự báo giá tiếp tục giữ ở mức cao từ nay đến Tết."
+        }
+      ],
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 70000,
+          "ri6_b": 65000,
+          "monthong_a": 105000,
+          "monthong_b": 95000,
+          "musang_king": 115000,
+          "black_thorn": 135000,
+          "chuong_bo": 53000,
+          "sau_huu": 65000
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 66000,
+          "ri6_b": 62000,
+          "monthong_a": 100000,
+          "monthong_b": 90000,
+          "musang_king": 109000,
+          "black_thorn": 128000,
+          "chuong_bo": 50000,
+          "sau_huu": 62000
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 60000,
+          "ri6_b": 55000,
+          "monthong_a": 116000,
+          "monthong_b": 105000,
+          "musang_king": 127000,
+          "black_thorn": 135000,
+          "chuong_bo": 53000,
+          "sau_huu": 65000
         }
       }
     }

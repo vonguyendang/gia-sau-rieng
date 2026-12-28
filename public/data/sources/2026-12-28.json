@@ -130,5 +130,49 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Thị trường sầu riêng tại Miền Tây cập nhật ngày 28/12/2026 với nguồn hàng đầy đủ, giá cả ổn định."
+  },
+  {
+    "video_id": "s2oi-dayzYw",
+    "title": "Giá sầu riêng hôm nay 30/12/2026 giá sầu riêng miền tây, cập nhật giá sầu riêng",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=s2oi-dayzYw",
+    "published_at": "2026-12-28T16:40:07+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật bảng giá sầu riêng tại các kho khu vực Miền Tây ngày 30/12/2026. Giá Ri6 loại A cao nhất 95.000đ/kg, sầu riêng Thái (Monthong) dao động từ 108.000 đến 128.000đ/kg tùy kho.",
+    "prices": {
+      "ri6_a": 95000,
+      "ri6_b": 87000,
+      "monthong_a": 113000,
+      "monthong_b": 108000,
+      "musang_king": 138000,
+      "black_thorn": 164000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Giá sầu riêng ổn định tuỳ theo từng vựa và tỉ lệ xô tại vườn."
+  },
+  {
+    "video_id": "M8ZO6HdN_sM",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ HAI NGÀY /28/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=M8ZO6HdN_sM",
+    "published_at": "2026-12-28T16:16:11+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 28/12/2026 tại khu vực Miền Tây và các vùng lân cận. Sầu riêng Ri6 xô vườn dao động từ 66.000 - 69.000 đ/kg, sầu riêng Thái loại B từ 95.000 đ/kg và loại A từ 105.000 đ/kg trở lên.",
+    "prices": {
+      "ri6_a": 69000,
+      "ri6_b": 66000,
+      "monthong_a": 105000,
+      "monthong_b": 95000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Thị trường sầu riêng tiếp tục khởi sắc và giữ vững nhịp ổn định, phân khúc sầu riêng Thái và các giống đặc sản đang có xu hướng nhích tăng nhẹ do nguồn cung hạn chế và nhu cầu gom hàng cuối năm cao."
   }
 ]
