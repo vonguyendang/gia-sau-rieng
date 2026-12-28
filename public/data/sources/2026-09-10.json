@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "uWL3d0VE0UQ",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ NĂM NGÀY /10/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=uWL3d0VE0UQ",
+    "published_at": "2026-09-10T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 10/09/2026 tại Miền Tây và các khu vực khác. Ri6 xô vườn dao động từ 25.000 - 27.000 đ/kg, sầu riêng Thái (Monthong) xô vườn dao động từ 50.000 - 65.000 đ/kg tùy chất lượng và kho.",
+    "prices": {
+      "ri6_a": 27000,
+      "ri6_b": 25000,
+      "monthong_a": 55000,
+      "monthong_b": 50000,
+      "musang_king": 45000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "iANGs00mVWc",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ NĂM NGÀY /10/09/2026| Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=iANGs00mVWc",
+    "published_at": "2026-09-10T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin cập nhật giá sầu riêng sáng 10/09/2026 ghi nhận sầu riêng Miền Tây đã cạn vụ thuận nên giá Ri6 giữ ở mức khá cao (25.000 - 27.000 đ/kg), trong khi Tây Nguyên bắt đầu bước vào vụ rộ với lượng hàng lớn.",
+    "prices": {
+      "ri6_a": 27000,
+      "ri6_b": 25000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": 45000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

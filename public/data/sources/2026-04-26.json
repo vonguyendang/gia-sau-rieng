@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "vq2dE5lxtaY",
+    "title": "giá sầu riêng trưa nay ngày 26/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=vq2dE5lxtaY",
+    "published_at": "2026-04-26T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại Miền Tây ngày 26/4/2026: Ri6 xô vườn dao động từ 30.000 - 35.000 đ/kg, Thái (Monthong) xô vườn từ 80.000 - 85.000 đ/kg, Musang King khoảng 85.000 đ/kg. Thị trường ổn định, sức mua tốt.",
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 30000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 85000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "b2Wh5841K8U",
+    "title": "giá sầu riêng hôm nay ngày 26/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=b2Wh5841K8U",
+    "published_at": "2026-04-26T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng hôm nay tại miền Tây ổn định, Ri6 xô vườn từ 30.000 - 35.000 đ/kg và Thái (Monthong) xô vườn từ 80.000 - 85.000 đ/kg.",
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 30000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 85000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]
