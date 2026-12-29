@@ -58,5 +58,45 @@
       "chuong_bo": 37000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "hrBUngHpU4Y",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ SÁU NGÀY /23/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=hrBUngHpU4Y",
+    "published_at": "2026-10-23T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều nay ghi nhận đà tăng mạnh tại miền Tây và các vùng khác, Ri6 xô từ 67k-73k, Thái xô từ 75k-80k.",
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 67000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": 120000,
+      "black_thorn": 135000,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "rKvEqAh4nto",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ SÁU NGÀY /23/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=rKvEqAh4nto",
+    "published_at": "2026-10-23T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng xô vườn ngày 23/10/2026 tăng mạnh đồng loạt trên cả nước. Sầu Thái miền Tây dao động 75.000 - 80.000 đ/kg, Ri6 từ 65.000 - 67.000 đ/kg.",
+    "prices": {
+      "ri6_a": 67000,
+      "ri6_b": 65000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": 135000,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
   }
 ]
