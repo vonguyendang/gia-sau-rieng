@@ -58,5 +58,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "7ODjl5dnw8M",
+    "title": "giá sầu riêng trưa nay ngày 17/9/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=7ODjl5dnw8M",
+    "published_at": "2026-09-17T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng trưa 17/9/2026 tại Miền Tây, Miền Đông và Tây Nguyên. Giá sầu riêng Ri6 và Thái duy trì xu hướng tăng nhẹ tại nhiều kho vựa do nguồn cung giảm.",
+    "prices": {
+      "ri6_a": 35000,
+      "ri6_b": 30000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 55000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
