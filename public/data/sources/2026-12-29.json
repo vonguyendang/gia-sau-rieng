@@ -86,5 +86,27 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Thị trường giữ nhịp ổn định bền bỉ, lực thu mua mạnh từ các kho vựa trong bối cảnh nguồn cung thực tế còn hạn chế."
+  },
+  {
+    "video_id": "-0TQ_kq_TL0",
+    "title": "giá sầu riêng trưa nay ngày 29/12/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=-0TQ_kq_TL0",
+    "published_at": "2026-12-29T12:06:36+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 29/12/2026 tại vườn và các kho lớn ở miền Tây và các vùng lân cận, với Ri6 từ 65.000 - 70.000 đ/kg, Thái từ 95.000 - 105.000 đ/kg.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 105000,
+      "monthong_b": 95000,
+      "musang_king": 115000,
+      "black_thorn": 135000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Giá sầu riêng tiếp tục duy trì mức cao và ổn định do nguồn cung không nhiều."
   }
 ]
