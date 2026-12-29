@@ -36920,5 +36920,22 @@
     "processed_at": "2026-12-29T20:00:09.417251+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "gm3t_LeztRw": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay 30/12/2026 đã cập nhật video mới, sầu riêng miền tây",
+    "processed_at": "2026-12-29T23:35:02.758592+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 72000,
+      "ri6_b": 67000,
+      "monthong_a": 110000,
+      "monthong_b": 105000,
+      "musang_king": 135000,
+      "black_thorn": 155000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    }
   }
 }
