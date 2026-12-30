@@ -150,5 +150,27 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Giá thu mua sầu riêng ổn định tại kho Tường Phát."
+  },
+  {
+    "video_id": "_axhl0ISXgA",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ TƯ NGÀY /30/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=_axhl0ISXgA",
+    "published_at": "2026-12-30T16:10:17+07:00",
+    "region": "Miền Tây",
+    "summary": "Bản tin giá sầu riêng chiều ngày 30/12/2026 ghi nhận thị trường ổn định tại các kho và vườn ở Miền Tây. Giá sầu Ri6 loại B dao động từ 65.000 - 70.000đ/kg, hàng Thái loại B từ 95.000 - 98.000đ/kg.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 103000,
+      "monthong_b": 98000,
+      "musang_king": 138000,
+      "black_thorn": 144000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Thị trường chững lại nhẹ trước kỳ nghỉ Tết Dương lịch nhưng giá đáy vẫn vững chắc do nguồn cung cuối vụ hạn chế."
   }
 ]
