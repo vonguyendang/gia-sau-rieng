@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T10:03:11.281631+07:00",
+  "last_updated": "2026-12-30T15:03:09.625862+07:00",
   "latest_day": "2026-12-30",
   "available_days": [
     "2026-12-30",
@@ -323,7 +323,7 @@
           "sau_huu": 60000
         }
       },
-      "source_count": 5,
+      "source_count": 7,
       "sources": [
         {
           "video_id": "wqufuK2tfnU",
@@ -432,6 +432,50 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Nguồn cung thực tế còn hạn chế và nhu cầu dịp cuối năm cao giúp thị trường duy trì ổn định, khó có khả năng lùi sâu."
+        },
+        {
+          "video_id": "8XlFf5j6BFM",
+          "title": "giá sầu riêng trưa nay ngày 30/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=8XlFf5j6BFM",
+          "published_at": "2026-12-30T11:29:09+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng ngày 30/12/2026 tại miền Tây ổn định, Ri6 xô từ 65.000 - 68.000 đ/kg, Thái xô từ 95.000 - 100.000 đ/kg.",
+          "prices": {
+            "ri6_a": 68000,
+            "ri6_b": 65000,
+            "monthong_a": 100000,
+            "monthong_b": 95000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Sắp bước vào tết Tây, nguồn cung sầu riêng khan hiếm nên giá duy trì ở mức cao và ổn định."
+        },
+        {
+          "video_id": "MxjD7yf5aYw",
+          "title": "kho sầu riêng tương phát gửi giá 30/12 #shorts",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/shorts/MxjD7yf5aYw",
+          "published_at": "2026-12-30T09:34:01+07:00",
+          "region": "Miền Tây",
+          "summary": "Kho Tường Phát cập nhật giá sầu riêng Ri6 loại A từ 82-83k, loại B từ 67-68k; sầu riêng Thái loại A từ 115-120k, loại B từ 95-100k.",
+          "prices": {
+            "ri6_a": 68000,
+            "ri6_b": 67000,
+            "monthong_a": 100000,
+            "monthong_b": 95000,
+            "musang_king": null,
+            "black_thorn": null,
+            "chuong_bo": null,
+            "sau_huu": null
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá thu mua sầu riêng ổn định tại kho Tường Phát."
         }
       ]
     },
