@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T02:19:01.360715+07:00",
+  "last_updated": "2026-12-30T10:03:11.281631+07:00",
   "latest_day": "2026-12-30",
   "available_days": [
     "2026-12-30",
@@ -323,7 +323,7 @@
           "sau_huu": 60000
         }
       },
-      "source_count": 3,
+      "source_count": 5,
       "sources": [
         {
           "video_id": "wqufuK2tfnU",
@@ -388,6 +388,50 @@
             "chuong_bo": 50000,
             "sau_huu": 55000
           }
+        },
+        {
+          "video_id": "YJfx_9GP_AY",
+          "title": "Giá Sầu Riêng Hôm Nay 30/12/2026: Sầu Thái Tăng Mạnh, Ri6 Bất Ngờ Giảm Giá!",
+          "channel_name": "VTC Nông Nghiệp Xanh",
+          "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+          "video_url": "https://www.youtube.com/watch?v=YJfx_9GP_AY",
+          "published_at": "2026-12-30T08:01:27.070162+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng ngày 30/12/2026 tại Đồng bằng sông Cửu Long ghi nhận sầu Thái tăng mạnh quanh mức 125.000 đ/kg cho loại A, trong khi sầu Ri6 giảm giá với loại A dao động từ 81.000 đến 85.000 đ/kg và loại B từ 67.000 đến 69.000 đ/kg.",
+          "prices": {
+            "ri6_a": 85000,
+            "ri6_b": 81000,
+            "monthong_a": 110000,
+            "monthong_b": 105000,
+            "musang_king": 118000,
+            "black_thorn": null,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "chua_ro",
+          "forecast_notes": "Sầu Thái tăng mạnh nhờ nguồn cung hạn chế, trong khi Ri6 giảm giá do sức mua chưa đồng đều."
+        },
+        {
+          "video_id": "eXM6_WzHPBY",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ TƯ NGÀY /30/12/2026|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=eXM6_WzHPBY",
+          "published_at": "2026-12-30T08:00:21+07:00",
+          "region": "Miền Tây",
+          "summary": "Giá sầu riêng sáng ngày 30/12/2026 tiếp tục duy trì ổn định ở mức cao tại vườn và các kho khu vực Miền Tây, Miền Đông và Tây Nguyên.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 105000,
+            "monthong_b": 95000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Nguồn cung thực tế còn hạn chế và nhu cầu dịp cuối năm cao giúp thị trường duy trì ổn định, khó có khả năng lùi sâu."
         }
       ]
     },
