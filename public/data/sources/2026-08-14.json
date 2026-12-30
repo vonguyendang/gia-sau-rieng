@@ -38,5 +38,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "bBJa5-YLziA",
+    "title": "Giá sầu riêng hôm nay ngày 14/8/2026: Cao nhất 85.000 đồng/kg tại nhiều nơi ở Tây Nguyên.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=bBJa5-YLziA",
+    "published_at": "2026-08-14T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 14/08/2026: Sầu Thái loại A cao nhất 85.000 đồng/kg tại Tây Nguyên, Ri6 loại A dao động từ 35.000 đến 40.000 đồng/kg tùy khu vực.",
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": 55000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

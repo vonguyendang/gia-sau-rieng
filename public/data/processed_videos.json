@@ -37498,5 +37498,56 @@
     "processed_at": "2026-12-30T19:12:55.444276+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "bBJa5-YLziA": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 14/8/2026: Cao nhất 85.000 đồng/kg tại nhiều nơi ở Tây Nguyên.",
+    "processed_at": "2026-12-31T00:05:22.683633+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": 55000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "zKU5t-u7KMk": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 13/8/2026: Thị trường ổn định tại nhiều địa phương.",
+    "processed_at": "2026-12-31T00:05:45.881134+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": 55000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "cKmkxvge7BM": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay ngày 12/8/2026: Hàng đẹp tại Đắk Lắk lên 85.000 đồng/kg.",
+    "processed_at": "2026-12-31T00:06:07.416341+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 70000,
+      "monthong_b": 65000,
+      "musang_king": 70000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }

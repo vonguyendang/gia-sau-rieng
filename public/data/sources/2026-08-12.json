@@ -78,5 +78,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "cKmkxvge7BM",
+    "title": "Giá sầu riêng hôm nay ngày 12/8/2026: Hàng đẹp tại Đắk Lắk lên 85.000 đồng/kg.",
+    "channel_name": "VTC Nông Nghiệp Xanh",
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "video_url": "https://www.youtube.com/watch?v=cKmkxvge7BM",
+    "published_at": "2026-08-12T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng ngày 12/8/2026 tại Đắk Lắk và các vùng trọng điểm. Sầu Thái loại đẹp đạt 85.000 đồng/kg trong bối cảnh sản lượng tăng mạnh.",
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 70000,
+      "monthong_b": 65000,
+      "musang_king": 70000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
