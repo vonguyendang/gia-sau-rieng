@@ -37615,5 +37615,56 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  "CKVeTHf58vo": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay  sầu riêng đang tăng trở lại đặc biệt bình phước",
+    "processed_at": "2026-12-31T07:30:48.652214+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 32000,
+      "ri6_b": 48000,
+      "monthong_a": 62000,
+      "monthong_b": 82000,
+      "musang_king": 68000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": 50000
+    }
+  },
+  "uYIecc7S52U": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "tình hình sầu riêng cũng đang tăng giá 💥",
+    "processed_at": "2026-12-31T07:31:02.079215+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 42000,
+      "ri6_b": 37000,
+      "monthong_a": 72000,
+      "monthong_b": 67000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "3BSk99lqVQo": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng tại Bình Phước đang TĂNG mạnh 💥",
+    "processed_at": "2026-12-31T07:31:11.047947+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 50000,
+      "ri6_b": 50000,
+      "monthong_a": 90000,
+      "monthong_b": 88000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }
