@@ -120,5 +120,25 @@
       "chuong_bo": 35000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "bvgfpzO14cA",
+    "title": "Giá Sầu riêng hôm nay ngày 28/10/2026 , sầu riêng miền tây, thị trường sầu riêng",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=bvgfpzO14cA",
+    "published_at": "2026-10-28T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại Miền Tây (Phước An, Bù Hồ, Bảo Lộc) với sầu Thái loại A 91.000đ/kg, loại B 71.000đ/kg và sầu Ri6 loại A 81.000đ/kg, loại B 66.000đ/kg.",
+    "prices": {
+      "ri6_a": 71000,
+      "ri6_b": 66000,
+      "monthong_a": 76000,
+      "monthong_b": 71000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

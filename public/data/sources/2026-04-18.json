@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "J1PqRfmEDZA",
+    "title": "giá sầu riêng trưa nay ngày 18/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=J1PqRfmEDZA",
+    "published_at": "2026-04-18T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 18/4/2026 tại Miền Tây: Ri6 xô loại B dao động 50.000 - 55.000 đ/kg, hàng A 65.000 - 66.000 đ/kg; Thái (Monthong) hàng A 100.000 đ/kg, hàng B 80.000 đ/kg; Musang King xô ổn định từ 118.000 - 120.000 đ/kg.",
+    "prices": {
+      "ri6_a": 55000,
+      "ri6_b": 50000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 118000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "GwL7NlQBy2w",
+    "title": "giá sầu riêng hôm nay ngày 18/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=GwL7NlQBy2w",
+    "published_at": "2026-04-18T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại các kho khu vực Miền Tây ngày 18/4/2026: Ri6 xô loại B dao động 51.000 - 54.000 đ/kg, loại A 66.000 - 70.000 đ/kg; Thái hàng đẹp 100.000 - 105.000 đ/kg, hàng B 80.000 - 85.000 đ/kg; Musang King và Black Thorn duy trì mức giá cao.",
+    "prices": {
+      "ri6_a": 56000,
+      "ri6_b": 51000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 120000,
+      "black_thorn": 133000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

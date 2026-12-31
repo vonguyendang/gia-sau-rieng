@@ -100,5 +100,25 @@
       "chuong_bo": 45000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "3vPPcVIpNl8",
+    "title": "Giá sầu riêng hôm nay ngày 31/10/2026 , thị trường sầu riêng, sầu riêng miền tây",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=3vPPcVIpNl8",
+    "published_at": "2026-10-31T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại miền Tây ngày 31/10/2026: Sầu riêng Thái loại A dao động 93.000 - 95.000 đ/kg, loại B 73.000 - 75.000 đ/kg; Ri6 loại A giá 83.000 đ/kg, loại B 68.000 đ/kg; Musang King loại A giá 110.000 đ/kg, loại B 75.000 đ/kg.",
+    "prices": {
+      "ri6_a": 73000,
+      "ri6_b": 68000,
+      "monthong_a": 78000,
+      "monthong_b": 73000,
+      "musang_king": 110000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

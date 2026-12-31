@@ -78,5 +78,25 @@
       "chuong_bo": 50000,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "F1BwDzFAmrM",
+    "title": "Giá sầu riêng hôm nay 29/10/2026 giá sầu riêng miền tây, cập nhật giá sầu riêng",
+    "channel_name": "Thắm Trần Vlog",
+    "channel_id": "UCRU7pwfZ72gOW5aG_Fj7ESw",
+    "video_url": "https://www.youtube.com/watch?v=F1BwDzFAmrM",
+    "published_at": "2026-10-29T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại Phước An, Buôn Hồ, Bảo Lọc và Miền Tây với các mức giá chi tiết cho từng loại hàng Thái và Ri6.",
+    "prices": {
+      "ri6_a": 66000,
+      "ri6_b": 81000,
+      "monthong_a": 72000,
+      "monthong_b": 92000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]

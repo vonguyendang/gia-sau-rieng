@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "KB8vJWPZQnI",
+    "title": "giá sầu riêng trưa nay ngày 19/4/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=KB8vJWPZQnI",
+    "published_at": "2026-04-19T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng tại Miền Tây ngày 19/4/2026: Sầu riêng Ri6 xô vườn dao động từ 45.000 - 48.000 đ/kg, sầu riêng Thái (Monthong/Dona) từ 80.000 - 85.000 đ/kg (tỉ lệ 8:2, 7:3). Thị trường đang giảm do vựa chậm lấy mẫu kiểm tra.",
+    "prices": {
+      "ri6_a": 48000,
+      "ri6_b": 45000,
+      "monthong_a": 85000,
+      "monthong_b": 80000,
+      "musang_king": 105000,
+      "black_thorn": 125000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
