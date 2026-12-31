@@ -38,5 +38,45 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "dx7yU8mW3zQ",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY NGÀY /10/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=dx7yU8mW3zQ",
+    "published_at": "2026-10-10T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng chiều 10/10/2026: Miền Tây và miền Đông ghi nhận giá sầu Ri6 và Thái tăng nhẹ, nguồn cung khan hiếm đẩy giá chốt xô lên cao.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "8kjIxEbC-DU",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BẢY NGÀY /10/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=8kjIxEbC-DU",
+    "published_at": "2026-10-10T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Thị trường sầu riêng hôm nay ghi nhận xu hướng tăng do nguồn hàng đạt chuẩn xuất khẩu khan hiếm trong khi nhu cầu thu mua của các kho rất cao.",
+    "prices": {
+      "ri6_a": 57000,
+      "ri6_b": 55000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
   }
 ]

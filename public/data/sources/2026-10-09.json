@@ -38,5 +38,45 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "zwqdjm-nuNA",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ SÁU NGÀY /09/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=zwqdjm-nuNA",
+    "published_at": "2026-10-09T12:00:00+07:00",
+    "region": "Miền Tây",
+    "summary": "Giá sầu riêng chiều nay tiếp tục tăng sốt. Ri6 dao động 55.000 - 60.000 đ/kg, Thái (Monthong) từ 75.000 - 80.000 đ/kg, Chuồng bò từ 35.000 - 37.000 đ/kg.",
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "qgfSZCJKkCo",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ SÁU NGÀY /09/10/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=qgfSZCJKkCo",
+    "published_at": "2026-10-09T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Bản tin cập nhật giá sầu riêng ngày 09/10/2026 tại vườn và các kho vựa. Giá sầu riêng Thái và Ri6 duy trì ở mức cao và có xu hướng tăng do nguồn cung khan hiếm.",
+    "prices": {
+      "ri6_a": 67000,
+      "ri6_b": 66000,
+      "monthong_a": 77000,
+      "monthong_b": 75000,
+      "musang_king": 100000,
+      "black_thorn": null,
+      "chuong_bo": 35000,
+      "sau_huu": null
+    }
   }
 ]

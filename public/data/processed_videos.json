@@ -37955,5 +37955,107 @@
     "processed_at": "2026-12-31T15:02:05.243894+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "dx7yU8mW3zQ": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY NGÀY /10/10/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-31T15:21:04.924927+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
+  },
+  "8kjIxEbC-DU": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ BẢY NGÀY /10/10/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-31T15:21:29.442569+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 57000,
+      "ri6_b": 55000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
+  },
+  "zwqdjm-nuNA": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ SÁU NGÀY /09/10/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-31T15:21:54.656329+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 60000,
+      "ri6_b": 55000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 37000,
+      "sau_huu": null
+    }
+  },
+  "qgfSZCJKkCo": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ SÁU NGÀY /09/10/2026|Giải Trí Miền Tây",
+    "processed_at": "2026-12-31T15:22:17.730620+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 67000,
+      "ri6_b": 66000,
+      "monthong_a": 77000,
+      "monthong_b": 75000,
+      "musang_king": 100000,
+      "black_thorn": null,
+      "chuong_bo": 35000,
+      "sau_huu": null
+    }
+  },
+  "_ckMAFmfH5s": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ NĂM NGÀY /08/10/2026| Giải Trí Miền Tây",
+    "processed_at": "2026-12-31T15:22:41.513965+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 52000,
+      "ri6_b": 50000,
+      "monthong_a": 75000,
+      "monthong_b": 70000,
+      "musang_king": 100000,
+      "black_thorn": null,
+      "chuong_bo": 35000,
+      "sau_huu": null
+    }
+  },
+  "OfQ9tOhNNi4": {
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ NĂM NGÀY /08/10/2026| Giải Trí Miền Tây",
+    "processed_at": "2026-12-31T15:23:10.020355+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 55000,
+      "ri6_b": 50000,
+      "monthong_a": 78000,
+      "monthong_b": 70000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }
