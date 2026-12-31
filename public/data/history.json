@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T19:41:02.384828+07:00",
+  "last_updated": "2026-12-31T23:26:24.561166+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -8676,6 +8676,26 @@
             "monthong_b": 40000,
             "musang_king": 55000,
             "black_thorn": 75000,
+            "chuong_bo": null,
+            "sau_huu": null
+          }
+        },
+        {
+          "video_id": "2kP5Q_bfY6c",
+          "title": "giá sầu riêng hôm nay tại kho chi tiết 7/7",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/watch?v=2kP5Q_bfY6c",
+          "published_at": "2026-07-07T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Video cập nhật giá sầu riêng Thái và Ri6 tại Miền Tây và các tỉnh thành ngày 7/7/2026, trong đó Ri6 miền Tây dao động 36-37k và Thái 58-60k.",
+          "prices": {
+            "ri6_a": 37000,
+            "ri6_b": 36000,
+            "monthong_a": 60000,
+            "monthong_b": 58000,
+            "musang_king": null,
+            "black_thorn": null,
             "chuong_bo": null,
             "sau_huu": null
           }

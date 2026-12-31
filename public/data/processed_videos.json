@@ -38246,5 +38246,47 @@
     "processed_at": "2026-12-31T19:40:39.686375+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "yf2RgJJLySE": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "kỹ năng chụp sầu riêng siêu nhanh khiến ai cũng trầm trồ #shorts",
+    "processed_at": "2026-12-31T23:25:58.257280+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "9hI1k0okf48": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng tại kho hoàng tiến #shorts #viral #saurieng",
+    "processed_at": "2026-12-31T23:26:16.002085+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 22000,
+      "ri6_b": 20000,
+      "monthong_a": 51000,
+      "monthong_b": 46000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "2kP5Q_bfY6c": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay tại kho chi tiết 7/7",
+    "processed_at": "2026-12-31T23:26:24.533388+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 37000,
+      "ri6_b": 36000,
+      "monthong_a": 60000,
+      "monthong_b": 58000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }
