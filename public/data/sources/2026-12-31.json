@@ -130,5 +130,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Giá sầu riêng tiếp tục duy trì đà tăng cao và ổn định do nguồn cung khan hiếm."
+  },
+  {
+    "video_id": "4joQ4fKwM_M",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ NĂM NGÀY /31/12/2026|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=4joQ4fKwM_M",
+    "published_at": "2026-12-31T16:40:25+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 31/12/2026 tại Miền Tây và các khu vực, ghi nhận giá xô các giống ổn định ở mức cao do kho gom hàng đóng container đầu năm mới.",
+    "prices": {
+      "ri6_a": 70000,
+      "ri6_b": 65000,
+      "monthong_a": 100000,
+      "monthong_b": 95000,
+      "musang_king": 140000,
+      "black_thorn": 160000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Thị trường giữ nhịp ổn định bền bỉ qua Tết dương lịch, nguồn cung hạn chế và nhu cầu cận Tết Nguyên đán cao giúp giá duy trì tốt."
   }
 ]
