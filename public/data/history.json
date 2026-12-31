@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T10:03:11.075444+07:00",
+  "last_updated": "2026-12-31T15:02:23.382305+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -32296,6 +32296,28 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Thị trường sầu riêng ghi nhận nhịp chững nhẹ trước kỳ nghỉ Tết dương lịch, các kho chủ động cân đối thu mua nhưng vẫn giữ nền giá cao để giữ mối và chuẩn bị nguồn hàng cho những ngày sau lễ."
+        },
+        {
+          "video_id": "-bG6W8kvnOo",
+          "title": "giá sầu riêng trưa nay ngày 31/12/2026",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=-bG6W8kvnOo",
+          "published_at": "2026-12-31T10:11:31+07:00",
+          "region": "Chung",
+          "summary": "Cập nhật giá sầu riêng trưa ngày 31/12/2026 tại Miền Tây, Miền Đông và Tây Nguyên với mức giá xô tại vườn ở mức cao kỷ lục.",
+          "prices": {
+            "ri6_a": 68000,
+            "ri6_b": 65000,
+            "monthong_a": 100000,
+            "monthong_b": 95000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Giá sầu riêng tiếp tục duy trì đà tăng cao và ổn định do nguồn cung khan hiếm."
         }
       ],
       "by_region": {
