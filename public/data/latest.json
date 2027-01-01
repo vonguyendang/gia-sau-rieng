@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T07:33:11.207850+07:00",
+  "last_updated": "2027-01-01T10:04:22.880943+07:00",
   "latest_day": "2027-01-01",
   "available_days": [
     "2027-01-01",
@@ -327,7 +327,7 @@
           "sau_huu": 60000
         }
       },
-      "source_count": 2,
+      "source_count": 4,
       "sources": [
         {
           "video_id": "h8Q1xWA4Nd0",
@@ -372,6 +372,50 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Giá sầu riêng có xu hướng tăng nhẹ tại nhiều kho, đặc biệt là các loại sầu riêng Thái và Ri6 đẹp."
+        },
+        {
+          "video_id": "ZrJQJTPS9bk",
+          "title": "Giá Sầu Riêng Hôm Nay Ngày 1/1/2027: Sầu Thái, Ri6 Tăng Mạnh – Nhà Vườn Vui Mừng Đầu Năm!",
+          "channel_name": "VTC Nông Nghiệp Xanh",
+          "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+          "video_url": "https://www.youtube.com/watch?v=ZrJQJTPS9bk",
+          "published_at": "2027-01-01T09:13:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Ngày 1/1/2027, giá sầu riêng tại Đồng bằng sông Cửu Long ghi nhận mức tăng tích cực. Sầu Thái loại A đạt 132k/kg, loại B 108k/kg; Ri6 loại A lên 90k/kg, loại B 75k/kg. Các giống đặc sản như Chuồng Bò và Sáu Hữu cũng duy trì mức giá khá tốt.",
+          "prices": {
+            "ri6_a": 80000,
+            "ri6_b": 75000,
+            "monthong_a": 113000,
+            "monthong_b": 108000,
+            "musang_king": 135000,
+            "black_thorn": null,
+            "chuong_bo": 50000,
+            "sau_huu": 55000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Sầu Thái và Ri6 tăng mạnh ngày đầu năm mới do nhu cầu thu mua cải thiện trong khi nguồn cung chưa tăng nhanh."
+        },
+        {
+          "video_id": "iP5iD0jKv2k",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|SÁNG HÔM NAY THỨ SÁU NGÀY /01/01/2027|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=iP5iD0jKv2k",
+          "published_at": "2027-01-01T07:47:22+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng sáng ngày 01/01/2027 tại Miền Tây, Đông Nam Bộ và Tây Nguyên. Giá sầu riêng Ri6 xô từ 65.000 - 84.000đ/kg, Thái/Monthong từ 95.000 - 119.000đ/kg, cùng các giống đặc sản khác duy trì mức giá cao.",
+          "prices": {
+            "ri6_a": 70000,
+            "ri6_b": 65000,
+            "monthong_a": 100000,
+            "monthong_b": 95000,
+            "musang_king": 140000,
+            "black_thorn": 165000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Thị trường sầu riêng mở màn năm mới với nhịp ổn định tích cực, nguồn cung hạn chế và nhu cầu Tết Nguyên Đán cao giúp giá duy trì mức tốt."
         }
       ]
     },
