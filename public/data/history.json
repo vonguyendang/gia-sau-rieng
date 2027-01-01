@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T15:02:49.480794+07:00",
+  "last_updated": "2027-01-01T19:03:14.597967+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -33019,6 +33019,28 @@
           },
           "market_sentiment": "on_dinh",
           "forecast_notes": "Giá sầu riêng Thái tầm 100k, Ri6 từ 70 đến 72k tùy vườn đẹp."
+        },
+        {
+          "video_id": "uZ53jcL3GGo",
+          "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ SÁU NGÀY /01/01/2027|Giải Trí Miền Tây",
+          "channel_name": "Giải Trí Miền Tây",
+          "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+          "video_url": "https://www.youtube.com/watch?v=uZ53jcL3GGo",
+          "published_at": "2027-01-01T15:44:13+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng chiều ngày 01/01/2027 tại miền Tây với Ri6 xô từ 66.000 - 69.000 đ/kg, Thái từ 95.000 - 100.000 đ/kg, cùng các giống đặc sản duy trì mức giá cao ổn định.",
+          "prices": {
+            "ri6_a": 69000,
+            "ri6_b": 66000,
+            "monthong_a": 100000,
+            "monthong_b": 95000,
+            "musang_king": 115000,
+            "black_thorn": 130000,
+            "chuong_bo": 50000,
+            "sau_huu": 60000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Thị trường sầu riêng giữ nhịp ổn định bền bỉ nhờ nguồn cung hạn chế và nhu cầu cận Tết cao."
         }
       ],
       "by_region": {
@@ -33054,6 +33076,99 @@
           "black_thorn": 135000,
           "chuong_bo": 50000,
           "sau_huu": 60000
+        }
+      }
+    },
+    "2027-01-02": {
+      "daily_average": {
+        "ri6_a": 68000,
+        "ri6_b": 65000,
+        "monthong_a": 100000,
+        "monthong_b": 95000,
+        "musang_king": 115000,
+        "black_thorn": 135000,
+        "chuong_bo": 53000,
+        "sau_huu": 65000
+      },
+      "sources": [
+        {
+          "video_id": "9L8_8xqsNDU",
+          "title": "giá sầu riêng hôm nay ngày 2/1/2027",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=9L8_8xqsNDU",
+          "published_at": "2027-01-01T16:30:19+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng cắt xô tại vườn Miền Tây: Ri6 từ 65.000 - 68.000 đ/kg, Thái (Monthong) từ 95.000 - 100.000 đ/kg, Chuồng Bò 50.000 - 53.000 đ/kg, Musang King 115.000 đ/kg, Black Thorn 135.000 đ/kg, Sáu Hữu 60.000 - 65.000 đ/kg.",
+          "prices": {
+            "ri6_a": 68000,
+            "ri6_b": 65000,
+            "monthong_a": 100000,
+            "monthong_b": 95000,
+            "musang_king": 115000,
+            "black_thorn": 135000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng đang duy trì ở mức cao kỷ lục, ổn định trong thời gian nghỉ Tết Tây."
+        },
+        {
+          "video_id": "ojt4zItuV2g",
+          "title": "Giá sầu riêng hôm nay ngày 2/1/2027 miền tây xô lùa ổn định, miền tây",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/watch?v=ojt4zItuV2g",
+          "published_at": "2027-01-01T16:40:06+07:00",
+          "region": "Miền Tây",
+          "summary": "Video cập nhật bảng giá sầu riêng tại các kho ở miền Tây với Ri6 loại A 86k, loại B 79k; Thái (Monthong) loại A 120k, loại B 113k; sầu riêng Chuồng Bò 64k và Sáu Hữu 82k.",
+          "prices": {
+            "ri6_a": 86000,
+            "ri6_b": 79000,
+            "monthong_a": 120000,
+            "monthong_b": 113000,
+            "musang_king": 135000,
+            "black_thorn": 155000,
+            "chuong_bo": 50000,
+            "sau_huu": 55000
+          },
+          "market_sentiment": "on_dinh",
+          "forecast_notes": "Giá sầu riêng tại các kho miền Tây ổn định, hàng xô lùa được thu mua đều đặn."
+        }
+      ],
+      "by_region": {
+        "mientay": {
+          "name": "Miền Tây",
+          "ri6_a": 68000,
+          "ri6_b": 65000,
+          "monthong_a": 100000,
+          "monthong_b": 95000,
+          "musang_king": 115000,
+          "black_thorn": 135000,
+          "chuong_bo": 53000,
+          "sau_huu": 65000
+        },
+        "miendong": {
+          "name": "Miền Đông",
+          "ri6_a": 65000,
+          "ri6_b": 62000,
+          "monthong_a": 95000,
+          "monthong_b": 90000,
+          "musang_king": 109000,
+          "black_thorn": 128000,
+          "chuong_bo": 50000,
+          "sau_huu": 62000
+        },
+        "taynguyen": {
+          "name": "Tây Nguyên",
+          "ri6_a": 58000,
+          "ri6_b": 55000,
+          "monthong_a": 110000,
+          "monthong_b": 105000,
+          "musang_king": 127000,
+          "black_thorn": 135000,
+          "chuong_bo": 53000,
+          "sau_huu": 65000
         }
       }
     }

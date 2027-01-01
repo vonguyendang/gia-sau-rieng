@@ -130,5 +130,27 @@
     },
     "market_sentiment": "on_dinh",
     "forecast_notes": "Giá sầu riêng Thái tầm 100k, Ri6 từ 70 đến 72k tùy vườn đẹp."
+  },
+  {
+    "video_id": "uZ53jcL3GGo",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ SÁU NGÀY /01/01/2027|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=uZ53jcL3GGo",
+    "published_at": "2027-01-01T15:44:13+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng chiều ngày 01/01/2027 tại miền Tây với Ri6 xô từ 66.000 - 69.000 đ/kg, Thái từ 95.000 - 100.000 đ/kg, cùng các giống đặc sản duy trì mức giá cao ổn định.",
+    "prices": {
+      "ri6_a": 69000,
+      "ri6_b": 66000,
+      "monthong_a": 100000,
+      "monthong_b": 95000,
+      "musang_king": 115000,
+      "black_thorn": 130000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Thị trường sầu riêng giữ nhịp ổn định bền bỉ nhờ nguồn cung hạn chế và nhu cầu cận Tết cao."
   }
 ]
