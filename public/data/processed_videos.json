@@ -39357,5 +39357,89 @@
     "processed_at": "2027-01-01T20:08:30.962283+07:00",
     "has_transcript": null,
     "is_price_video": false
+  },
+  "a68UTQUxyNQ": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay bất ngờ giảm",
+    "processed_at": "2027-01-01T23:44:09.125877+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 43000,
+      "ri6_b": 40000,
+      "monthong_a": 63000,
+      "monthong_b": 58000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "ajDttkTjSCM": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "xem em gái gõ sầu riêng tại vườn #videoviral #tinnong",
+    "processed_at": "2027-01-01T23:44:17.763759+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "64xPnpjRbgU": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "bắt sầu riêng phân loại tại kho lớn #videoviral",
+    "processed_at": "2027-01-01T23:44:30.712605+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "BD-8GjN3WwE": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay 3/8/2025: Sầu riêng Thái loại VIP lập đỉnh, Gia Lai vào vụ rộ.",
+    "processed_at": "2027-01-01T23:45:16.266686+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 42000,
+      "ri6_b": 40000,
+      "monthong_a": 80000,
+      "monthong_b": 75000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "-lh4HRElNrs": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay 2/8/2025: Sầu Thái tăng tại Đồng Nai.",
+    "processed_at": "2027-01-01T23:45:31.382578+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 60000,
+      "monthong_b": 55000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "cXOPIWrm_rM": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay 1/8/2025: Tăng nhẹ, chờ động lực từ thị trường Trung Quốc.",
+    "processed_at": "2027-01-01T23:45:44.313495+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 25000,
+      "ri6_b": 20000,
+      "monthong_a": 43000,
+      "monthong_b": 38000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }
