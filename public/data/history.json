@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T02:27:04.959261+07:00",
+  "last_updated": "2027-01-01T07:33:11.207850+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -16439,13 +16439,13 @@
     },
     "2026-10-01": {
       "daily_average": {
-        "ri6_a": 54000,
-        "ri6_b": 47000,
-        "monthong_a": 52000,
-        "monthong_b": 47000,
+        "ri6_a": 54500,
+        "ri6_b": 48500,
+        "monthong_a": 58500,
+        "monthong_b": 53500,
         "musang_king": 65000,
         "black_thorn": null,
-        "chuong_bo": null,
+        "chuong_bo": 35000,
         "sau_huu": null
       },
       "sources": [
@@ -16468,29 +16468,49 @@
             "chuong_bo": null,
             "sau_huu": null
           }
+        },
+        {
+          "video_id": "JVOswWwfDg0",
+          "title": "giá sầu riêng hôm nay 1/10/2026 giá sầu riêng miền tây, giá sầu riêng xuất khẩu",
+          "channel_name": "Vườn Nhà Tôi Vlog",
+          "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+          "video_url": "https://www.youtube.com/watch?v=JVOswWwfDg0",
+          "published_at": "2026-10-01T12:00:00+07:00",
+          "region": "Miền Tây",
+          "summary": "Video cập nhật giá sầu riêng tại các kho khu vực Miền Tây, trong đó Ri6 loại A 65k, loại B 50k; Thái loại A 80k, loại B 60k; Chuồng Bò loại B 35k.",
+          "prices": {
+            "ri6_a": 55000,
+            "ri6_b": 50000,
+            "monthong_a": 65000,
+            "monthong_b": 60000,
+            "musang_king": null,
+            "black_thorn": null,
+            "chuong_bo": 35000,
+            "sau_huu": null
+          }
         }
       ],
       "by_region": {
         "mientay": {
           "name": "Miền Tây",
-          "ri6_a": 57000,
-          "ri6_b": 49000,
-          "monthong_a": 52000,
-          "monthong_b": 47000,
+          "ri6_a": 55000,
+          "ri6_b": 50000,
+          "monthong_a": 65000,
+          "monthong_b": 60000,
           "musang_king": 65000,
           "black_thorn": null,
-          "chuong_bo": null,
+          "chuong_bo": 35000,
           "sau_huu": null
         },
         "miendong": {
           "name": "Miền Đông",
-          "ri6_a": 51000,
-          "ri6_b": 45000,
-          "monthong_a": 49000,
-          "monthong_b": 45000,
+          "ri6_a": 52000,
+          "ri6_b": 46000,
+          "monthong_a": 56000,
+          "monthong_b": 51000,
           "musang_king": 62000,
           "black_thorn": null,
-          "chuong_bo": null,
+          "chuong_bo": 33000,
           "sau_huu": null
         },
         "taynguyen": {
@@ -16501,7 +16521,7 @@
           "monthong_b": 47000,
           "musang_king": 65000,
           "black_thorn": null,
-          "chuong_bo": null,
+          "chuong_bo": 35000,
           "sau_huu": null
         }
       }

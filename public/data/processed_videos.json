@@ -38644,5 +38644,89 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  "6I-cMif-9DM": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "cắt cỏ vườn sầu riêng cực nhanh #durian #cleaning",
+    "processed_at": "2027-01-01T07:32:36.595812+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "DUWEGfqi16I": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "cận cảnh em gái chụp sầu riêng #durian #saurieng",
+    "processed_at": "2027-01-01T07:32:51.263382+07:00",
+    "has_transcript": true,
+    "is_price_video": false,
+    "prices": null
+  },
+  "JVOswWwfDg0": {
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "title": "giá sầu riêng hôm nay 1/10/2026 giá sầu riêng miền tây, giá sầu riêng xuất khẩu",
+    "processed_at": "2027-01-01T07:33:11.181003+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 55000,
+      "ri6_b": 50000,
+      "monthong_a": 65000,
+      "monthong_b": 60000,
+      "musang_king": null,
+      "black_thorn": null,
+      "chuong_bo": 35000,
+      "sau_huu": null
+    }
+  },
+  "agLfl8xPfbE": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay 14/8/2025: RI6, Sầu Thái vẫn “nóng” ở phân khúc đẹp lựa.",
+    "processed_at": "2027-01-01T07:33:58.124725+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 31000,
+      "ri6_b": 26000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": 80000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "ekFzzvVu4nA": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay 12/8/2025: Thái loại đẹp neo cao, Campuchia lần đầu bán bằng đường hàng không.",
+    "processed_at": "2027-01-01T07:34:16.008510+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 31000,
+      "ri6_b": 26000,
+      "monthong_a": 50000,
+      "monthong_b": 45000,
+      "musang_king": 80000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  "2VKH6e5RV7I": {
+    "channel_id": "UC2ncEdenGMK0nTqOqjQZVSg",
+    "title": "Giá sầu riêng hôm nay 11/8/2025: Thị trường giảm mạnh, Musang King vẫn \"nóng\".",
+    "processed_at": "2027-01-01T07:34:32.555352+07:00",
+    "has_transcript": true,
+    "is_price_video": true,
+    "prices": {
+      "ri6_a": 30000,
+      "ri6_b": 25000,
+      "monthong_a": 57000,
+      "monthong_b": 52000,
+      "musang_king": 80000,
+      "black_thorn": null,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 }
