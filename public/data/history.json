@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T10:02:46.952787+07:00",
+  "last_updated": "2027-01-02T15:02:24.952510+07:00",
   "days": {
     "2026-01-11": {
       "daily_average": {
@@ -33309,6 +33309,28 @@
           },
           "market_sentiment": "tang",
           "forecast_notes": "Nhu cầu gom hàng Tết Nguyên Đán tăng cao trong khi nguồn cung hạn chế, dự báo giá tiếp tục giữ vững hoặc tăng nhẹ."
+        },
+        {
+          "video_id": "MJpRNOgoWdc",
+          "title": "giá sầu riêng trưa nay ngày 2/1/2027",
+          "channel_name": "Giá Nông Sản Hôm Nay Channel",
+          "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+          "video_url": "https://www.youtube.com/watch?v=MJpRNOgoWdc",
+          "published_at": "2027-01-02T11:48:08+07:00",
+          "region": "Miền Tây",
+          "summary": "Cập nhật giá sầu riêng trưa 2/1/2027 tại Miền Tây và các vùng lân cận; giá các loại sầu riêng tiếp tục đà tăng do nguồn cung ít.",
+          "prices": {
+            "ri6_a": 68000,
+            "ri6_b": 65000,
+            "monthong_a": 100000,
+            "monthong_b": 95000,
+            "musang_king": 115000,
+            "black_thorn": 140000,
+            "chuong_bo": 53000,
+            "sau_huu": 65000
+          },
+          "market_sentiment": "tang",
+          "forecast_notes": "Nguồn cung sầu riêng khan hiếm, dự báo giá tiếp tục duy trì đà tăng hoặc ổn định."
         }
       ],
       "by_region": {
