@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "F8xf1PGnY30",
+    "title": "giá sầu riêng trưa nay ngày 29/6/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=F8xf1PGnY30",
+    "published_at": "2026-06-29T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng trưa ngày 29/6/2026: Ri6 xô vườn dao động từ 22.000 đến 24.000 đ/kg, Thái xô từ 50.000 đến 55.000 đ/kg, Musang King 57.000 - 60.000 đ/kg và Black Thorn 85.000 - 90.000 đ/kg.",
+    "prices": {
+      "ri6_a": 24000,
+      "ri6_b": 22000,
+      "monthong_a": 55000,
+      "monthong_b": 50000,
+      "musang_king": 60000,
+      "black_thorn": 90000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  },
+  {
+    "video_id": "qA5k4pLlhiM",
+    "title": "giá sầu riêng hôm nay ngày 29/6/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=qA5k4pLlhiM",
+    "published_at": "2026-06-29T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng cắt xô tại vườn ngày 29/6/2026: Ri6 xô vườn miền Tây dao động từ 22.000 - 24.000 đ/kg, sầu Thái từ 45.000 - 52.000 đ/kg tùy khu vực với tỉ lệ xô khoảng 8:2.",
+    "prices": {
+      "ri6_a": 24000,
+      "ri6_b": 22000,
+      "monthong_a": 52000,
+      "monthong_b": 45000,
+      "musang_king": 55000,
+      "black_thorn": 85000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
+  }
+]

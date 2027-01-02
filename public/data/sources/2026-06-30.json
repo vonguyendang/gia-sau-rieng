@@ -18,5 +18,25 @@
       "chuong_bo": null,
       "sau_huu": null
     }
+  },
+  {
+    "video_id": "BrbqqopvrXo",
+    "title": "giá sầu riêng hôm nay ngày 30/6/2026",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=BrbqqopvrXo",
+    "published_at": "2026-06-30T12:00:00+07:00",
+    "region": "Chung",
+    "summary": "Cập nhật giá sầu riêng tại vườn ngày 30/6/2026 cho thấy Ri6 dao động từ 22.000 - 24.000 đ/kg, sầu riêng Thái từ 50.000 - 52.000 đ/kg và Black Thorn từ 85.000 - 90.000 đ/kg.",
+    "prices": {
+      "ri6_a": 24000,
+      "ri6_b": 22000,
+      "monthong_a": 52000,
+      "monthong_b": 50000,
+      "musang_king": 60000,
+      "black_thorn": 90000,
+      "chuong_bo": null,
+      "sau_huu": null
+    }
   }
 ]
