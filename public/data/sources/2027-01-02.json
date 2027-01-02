@@ -130,5 +130,27 @@
     },
     "market_sentiment": "tang",
     "forecast_notes": "Nguồn cung sầu riêng khan hiếm, dự báo giá tiếp tục duy trì đà tăng hoặc ổn định."
+  },
+  {
+    "video_id": "7RYwFoXvgT0",
+    "title": "GIÁ SẦU RIÊNG MỖI NGÀY|CHIỀU HÔM NAY THỨ BẢY NGÀY /02/01/2027|Giải Trí Miền Tây",
+    "channel_name": "Giải Trí Miền Tây",
+    "channel_id": "UCktWknL-GEFGSX3hsJTMpxg",
+    "video_url": "https://www.youtube.com/watch?v=7RYwFoXvgT0",
+    "published_at": "2027-01-02T15:52:13+07:00",
+    "region": "Miền Tây",
+    "summary": "Thị trường sầu riêng tiếp tục giữ vững đà tăng tích cực ngay sau kỳ nghỉ Tết dương lịch, phân khúc hàng cao cấp tăng mạnh do nguồn cung hạn chế.",
+    "prices": {
+      "ri6_a": 72000,
+      "ri6_b": 67000,
+      "monthong_a": 110000,
+      "monthong_b": 105000,
+      "musang_king": 135000,
+      "black_thorn": 162000,
+      "chuong_bo": 50000,
+      "sau_huu": 60000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Cung cầu chênh lệch kéo dài và nhu cầu cận Tết nguyên đán cao giúp thị trường sầu riêng neo ở vùng giá cao."
   }
 ]

@@ -1,0 +1,46 @@
+[
+  {
+    "video_id": "OCr2vF-wmII",
+    "title": "giá sầu riêng hôm nay 3/1/2027",
+    "channel_name": "Giá Nông Sản Hôm Nay Channel",
+    "channel_id": "UCX11-9EVu6AzLYorQNoLzRA",
+    "video_url": "https://www.youtube.com/watch?v=OCr2vF-wmII",
+    "published_at": "2027-01-02T16:29:29+07:00",
+    "region": "Miền Tây",
+    "summary": "Cập nhật giá sầu riêng cắt xô tại vườn: Ri6 miền Tây 65.000 - 68.000 đ/kg, Thái 95.000 - 100.000 đ/kg, Black Thorn tăng mạnh lên 140.000 đ/kg.",
+    "prices": {
+      "ri6_a": 68000,
+      "ri6_b": 65000,
+      "monthong_a": 100000,
+      "monthong_b": 95000,
+      "musang_king": 115000,
+      "black_thorn": 140000,
+      "chuong_bo": 53000,
+      "sau_huu": 65000
+    },
+    "market_sentiment": "tang",
+    "forecast_notes": "Sầu riêng khan hiếm do mất mùa đầu vụ, giá thu mua tại vườn dự báo tiếp tục giữ vững và tăng."
+  },
+  {
+    "video_id": "xemy42Mz1wg",
+    "title": "giá sầu riêng hôm nay 3/1/2027 giá sầu riêng miền tây",
+    "channel_name": "Vườn Nhà Tôi Vlog",
+    "channel_id": "UCXB5t1jh4VowmGxz_FqyWJA",
+    "video_url": "https://www.youtube.com/watch?v=xemy42Mz1wg",
+    "published_at": "2027-01-02T16:40:10+07:00",
+    "region": "Miền Tây",
+    "summary": "Video cập nhật giá sầu riêng tại các kho ở Miền Tây ngày 3/1/2027. Ri6 xô từ 83k - 90k, Thái xô từ 105k - 125k, các giống đặc sản như Musang King và Black Thorn dao động ở mức cao.",
+    "prices": {
+      "ri6_a": 90000,
+      "ri6_b": 83000,
+      "monthong_a": 110000,
+      "monthong_b": 105000,
+      "musang_king": 135000,
+      "black_thorn": 155000,
+      "chuong_bo": 50000,
+      "sau_huu": 55000
+    },
+    "market_sentiment": "on_dinh",
+    "forecast_notes": "Nhiều kho thay đổi giá liên tục do cạnh tranh nhưng nhìn chung giá sầu riêng đi ngang, ổn định ở mức cao."
+  }
+]
